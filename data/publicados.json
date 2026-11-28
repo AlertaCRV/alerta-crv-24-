@@ -6,13 +6,6 @@
     "fecha_evento_temprana": "2026-11-25T19:55:39+00:00",
     "municipio": "Maturín"
   },
-  "vialidad::Distrito Capital::2026-11-25": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-25T20:44:31.314845+00:00",
-    "fecha_evento_temprana": "2026-11-25T20:11:06+00:00",
-    "municipio": null
-  },
   "orden_publico::Distrito Capital::2026-11-25": {
     "severidad": "bajo",
     "confirmado": false,
@@ -113,9 +106,23 @@
   },
   "salud_publica::Tachira::2026-11-28": {
     "severidad": "alto",
+    "confirmado": true,
+    "fecha_deteccion": "2026-11-28T20:52:36.482398+00:00",
+    "fecha_evento_temprana": "2026-11-28T13:58:04+00:00",
+    "municipio": "Independencia"
+  },
+  "inundacion::Distrito Capital::2026-11-28": {
+    "severidad": "alto",
     "confirmado": false,
-    "fecha_deteccion": "2026-11-28T12:58:10.729372+00:00",
-    "fecha_evento_temprana": "2026-11-28T01:31:46+00:00",
+    "fecha_deteccion": "2026-11-28T20:52:40.283156+00:00",
+    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
     "municipio": null
+  },
+  "inundacion::Tachira::2026-11-28": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-11-28T20:52:44.081760+00:00",
+    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
+    "municipio": "Córdoba"
   }
 }
