@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-11-29T01:58:49.052293+00:00",
+  "actualizado": "2026-11-29T18:43:11.226232+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-11-28T23:40:39+00:00"
+    "hasta": "2026-11-29T15:05:00+00:00"
   },
-  "total_eventos": 712,
+  "total_eventos": 713,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -15,7 +15,7 @@
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 73,
-    "vialidad": 35,
+    "vialidad": 36,
     "sismo": 9,
     "escasez_combustible": 2,
     "sequia": 6,
@@ -72,16 +72,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 54,
+      "total": 55,
       "confirmados": 5,
       "por_severidad": {
-        "alto": 21,
+        "alto": 22,
         "bajo": 7,
         "medio": 12,
         "critico": 9,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.65,
+      "indice_gravedad": 2.66,
       "severidad_mapa": "alto"
     },
     {
@@ -456,7 +456,7 @@
       "sismo": 1,
       "infraestructura_electrica": 4,
       "incendio": 9,
-      "vialidad": 3,
+      "vialidad": 4,
       "motin_carcelario": 1,
       "ataque_armado": 2,
       "salud_publica": 10,
@@ -580,7 +580,7 @@
     }
   },
   "por_severidad": {
-    "alto": 165,
+    "alto": 166,
     "critico": 87,
     "medio": 237,
     "bajo": 191,
@@ -652,7 +652,7 @@
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
-      "2026-11": 9
+      "2026-11": 10
     },
     "sismo": {
       "2026-08": 5,
