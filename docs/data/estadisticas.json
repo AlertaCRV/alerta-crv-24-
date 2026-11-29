@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-11-28T20:53:55.070284+00:00",
+  "actualizado": "2026-11-29T01:58:49.052293+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-11-28T20:43:06+00:00"
+    "hasta": "2026-11-28T23:40:39+00:00"
   },
-  "total_eventos": 711,
+  "total_eventos": 712,
   "por_tipo": {
     "tormenta_electrica": 6,
-    "inundacion": 96,
+    "inundacion": 97,
     "infraestructura_electrica": 59,
     "deslizamiento": 45,
     "colapso_estructural": 6,
@@ -72,10 +72,10 @@
     },
     {
       "estado": "Tachira",
-      "total": 53,
-      "confirmados": 4,
+      "total": 54,
+      "confirmados": 5,
       "por_severidad": {
-        "alto": 20,
+        "alto": 21,
         "bajo": 7,
         "medio": 12,
         "critico": 9,
@@ -452,7 +452,7 @@
     "Tachira": {
       "deslizamiento": 4,
       "orden_publico": 12,
-      "inundacion": 6,
+      "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
       "incendio": 9,
@@ -580,7 +580,7 @@
     }
   },
   "por_severidad": {
-    "alto": 164,
+    "alto": 165,
     "critico": 87,
     "medio": 237,
     "bajo": 191,
@@ -598,7 +598,7 @@
       "2026-08": 48,
       "2026-09": 16,
       "2026-10": 20,
-      "2026-11": 5
+      "2026-11": 6
     },
     "infraestructura_electrica": {
       "2026-07": 1,

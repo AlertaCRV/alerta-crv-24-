@@ -3,7 +3,7 @@
   "tipo": "infraestructura_agua",
   "tipo_label": "Falla de agua",
   "cerrado": false,
-  "generado": "2026-11-28T04:13:51.784023+00:00",
+  "generado": "2026-11-29T02:01:34.731780+00:00",
   "actualizado_hasta": "2026-11-26T12:34:15.287171+00:00",
   "total_eventos": 2,
   "comparacion_mes_anterior": {
@@ -11,7 +11,7 @@
     "anterior": 7,
     "actual": 2
   },
-  "narrativa": "Durante el mes de noviembre de 2026 se registraron dos incidentes de falla de agua, una disminución notable respecto a los siete eventos reportados en octubre de 2026 (7 evento(s) registrados entonces vs. 2 en este período). Esta reducción se refleja en la menor cantidad de reportes de interrupciones en el suministro hídrico a nivel nacional.\n\nEl único evento de alta severidad que se registró en este período corresponde a una falla de agua en el estado Zulia. Según Noticia al Dia (Zulia), la Hidrológica Venezolana (Hidroven) atendió más de 400 reportes de la población en los municipios de Maracaibo, San Francisco y Cabimas, realizando trabajos de optimización y saneamiento de los sistemas de agua potable y aguas servidas (Noticia al Dia (Zulia)).\n\nAunque en otras regiones del país se llevaron a cabo acciones de mantenimiento y optimización de estaciones de bombeo, como en la capital falconiana, dichos trabajos no generaron daños materiales ni reportes de heridos o víctimas fatales, por lo que no se incluyen como eventos de falla de agua con impacto significativo.\n\nEl monitoreo continuo de la Cruz Roja Venezolana seguirá evaluando la situación de los sistemas de abastecimiento hídrico, priorizando la atención a los municipios más afectados y coordinando con las autoridades locales para prevenir futuras interrupciones y mitigar sus efectos en la población.",
+  "narrativa": "En el mes de noviembre de 2026 se registraron dos eventos de falla de agua, una disminución respecto a los siete eventos reportados en octubre de 2026 (7 evento(s) registrados entonces vs. 2 en este período).\n\nEl único evento con daños materiales y alta severidad fue la falla de agua en el estado Zulia. Según Noticia al Dia (Zulia), la Hidrológica Venezolana (Hidroven) atendió más de 400 reportes de interrupciones y problemas en el suministro de agua potable en varios municipios del estado, entre ellos Maracaibo, San Francisco y Cabimas (Noticia al Dia (Zulia)).\n\nAnte la magnitud del problema, el Ministerio del Poder Popular de las Aguas, a través de Hidroven, desplegó un Equipo Multidisciplinario del Agua para realizar trabajos de optimización y saneamiento de los sistemas de agua potable y aguas servidas en la zona afectada (Noticia al Dia (Zulia)). Estas acciones buscaron restablecer el servicio y mitigar los daños reportados por la población.\n\nEn conjunto, la reducción del número de incidentes respecto al mes anterior indica una mejora en la gestión de los sistemas de abastecimiento, aunque la alta cantidad de reportes en Zulia subraya la necesidad de mantener y reforzar las medidas de mantenimiento y respuesta rápida en la región.",
   "fuentes": [
     {
       "nombre": "Noticia al Dia (Zulia)",
