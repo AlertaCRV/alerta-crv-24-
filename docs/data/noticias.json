@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "vialidad",
+    "ubicacion": "Tachira",
+    "municipio": "Bolívar",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/frontera/seis-lesionados-en-dos-derrapes-un-arrollamiento-y-una-colision-en-frontera/",
+        "fecha": "2026-11-29T15:05:00+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-11-29T15:05:00+00:00",
+    "fecha_evento_temprana": "2026-11-29T15:05:00+00:00",
+    "fecha_deteccion": "2026-11-29T18:42:11.389294+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Tachira::2026-11-29",
+    "titulo": "Incidente vial en Municipio Bolívar, Tachira",
+    "texto": "📌 Incidente vial en Municipio Bolívar, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Bolívar, Tachira\n🕒 Hecho reportado: 29/11/2026, 11:05 a.m.\n🔎 Detectado por el sistema: 29/11/2026, 2:42 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/seis-lesionados-en-dos-derrapes-un-arrollamiento-y-una-colision-en-frontera/"
+  },
+  {
     "tipo": "inundacion",
     "ubicacion": "Tachira",
     "municipio": "Córdoba",
@@ -1936,31 +1962,5 @@
     "clave_dedup": "infraestructura_electrica::Lara::2026-11-15",
     "titulo": "Falla eléctrica en Lara",
     "texto": "📌 Falla eléctrica en Lara\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Lara\n🕒 Hecho reportado: 15/11/2026, 3:00 p.m.\n🔎 Detectado por el sistema: 15/11/2026, 4:24 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/11/15/fallas-electricas-afectaron-a-31-sectores-en-lara-y-yaritagua-durante-este-sabado-15nov/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Tachira",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Primicia (Bolivar)",
-        "link": "https://primicia.com.ve/sucesos/investigan-intoxicacion-masiva-de-15-personas-en-tachira/",
-        "fecha": "2026-11-14T21:20:35+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-14T21:20:35+00:00",
-    "fecha_evento_temprana": "2026-11-14T21:20:35+00:00",
-    "fecha_deteccion": "2026-11-15T07:51:14.206376+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Tachira::2026-11-14",
-    "titulo": "Salud pública en Tachira",
-    "texto": "📌 Salud pública en Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 14/11/2026, 5:20 p.m.\n🔎 Detectado por el sistema: 15/11/2026, 3:51 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/sucesos/investigan-intoxicacion-masiva-de-15-personas-en-tachira/"
   }
 ]

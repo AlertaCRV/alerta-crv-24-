@@ -1,18 +1,4 @@
 {
-  "infraestructura_agua::Falcon::2026-11-26": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-26T12:34:15.287171+00:00",
-    "fecha_evento_temprana": "2026-11-26T12:30:00+00:00",
-    "municipio": "Miranda"
-  },
-  "inundacion::Miranda::2026-11-26": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-26T12:34:19.569825+00:00",
-    "fecha_evento_temprana": "2026-11-26T12:30:00+00:00",
-    "municipio": null
-  },
   "orden_publico::Miranda::2026-11-26": {
     "severidad": "bajo",
     "confirmado": false,
@@ -82,5 +68,12 @@
     "fecha_deteccion": "2026-11-29T01:57:12.536440+00:00",
     "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
     "municipio": "Córdoba"
+  },
+  "vialidad::Tachira::2026-11-29": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-11-29T18:42:11.389294+00:00",
+    "fecha_evento_temprana": "2026-11-29T15:05:00+00:00",
+    "municipio": "Bolívar"
   }
 }
