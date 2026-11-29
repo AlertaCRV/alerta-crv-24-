@@ -3,19 +3,27 @@
   "tipo": "inundacion",
   "tipo_label": "Inundación",
   "cerrado": false,
-  "generado": "2026-11-28T04:14:23.345951+00:00",
-  "actualizado_hasta": "2026-11-26T12:34:19.569825+00:00",
-  "total_eventos": 3,
+  "generado": "2026-11-29T02:02:15.095360+00:00",
+  "actualizado_hasta": "2026-11-29T01:57:12.536440+00:00",
+  "total_eventos": 6,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-10",
     "anterior": 20,
-    "actual": 3
+    "actual": 6
   },
-  "narrativa": "En el mes de noviembre de 2026 se registraron únicamente tres eventos de inundación, una disminución notable respecto a los veinte eventos del mes anterior (2026‑10). Esta reducción se refleja en los reportes consolidados de la Cruz Roja Venezolana, que continúan monitoreando la situación en todo el territorio nacional.\n\nLa inundación más grave se produjo en el estado Carabobo, donde fuertes lluvias acompañadas de vientos huracanados provocaron el desbordamiento de ríos, caída de árboles y daños estructurales en la ciudad de Valencia y la parroquia Catia La Mar (La Prensa de Lara). El Instituto Nacional de Meteorología e Hidrología había advertido la llegada de la onda tropical 62, lo que intensificó los efectos de las precipitaciones nocturnas del 7 y 8 de noviembre.\n\nEn el estado Mérida, la urbanización Giandomenico Pulitti, ubicada en la población de Tovar, sufrió el colapso de la red de aguas servidas, generando un desbordamiento de residuos que inundó áreas comunes y generó una situación de extrema insalubridad (Reporteros de Merida). Los habitantes exigieron una solución urgente ante la gravedad del problema, que se había venido agravando durante varios días.",
+  "narrativa": "En el mes de noviembre de 2026 se registraron seis eventos de inundación, una disminución notable respecto a los veinte eventos del mes anterior (2026-10). Esta reducción se refleja en la menor frecuencia de desbordamientos y deslizamientos reportados en distintas regiones del país.\n\nEn Carabobo, fuertes lluvias acompañadas de vientos huracanados provocaron el desbordamiento de ríos y daños estructurales en la zona de Valencia y la parroquia Catia La Mar, según informó La Prensa de Lara (La Prensa de Lara). Las precipitaciones de la noche del 7 al 8 de noviembre generaron caídas de árboles y afectaciones en infraestructura local.\n\nEn el estado Mérida, la urbanización Giandomenico Pulitti en Tovar sufrió el colapso de la red de aguas servidas, lo que derivó en el desbordamiento de residuos y una grave situación de insalubridad para los habitantes, según Reporteros de Merida (Reporteros de Merida). El problema alcanzó su punto crítico el 16 de noviembre, obligando a la comunidad a exigir una solución urgente.\n\nEl Pitazo reportó inundaciones en el Distrito Capital, donde autoridades de Protección Civil atendieron a la población afectada por el desbordamiento de aguas en distintas zonas de Caracas. Aunque no se especificaron cifras exactas, se confirmó la presencia de viviendas anegadas y familias aisladas (El Pitazo).\n\nEn el estado Táchira, el desbordamiento de la quebrada La Ratona en el sector El Cafetal de Santa Ana del Táchira, municipio Córdoba, dejó al menos 25 viviendas inundadas, 30 familias afectadas y nueve automóviles tapiados, según El Pitazo (El Pitazo). No se reportaron fallecidos ni heridos, pero la situación requirió la intervención de Protección Civil para evaluar los daños y asistir a las familias aisladas.",
   "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/"
+    },
     {
       "nombre": "La Prensa de Lara",
       "link": "https://laprensadelara.com/nacionales/lluvias-vientos-la-guaira-carabobo/"
+    },
+    {
+      "nombre": "Primicia (Bolivar)",
+      "link": "https://primicia.com.ve/nacion/desbordamiento-de-quebrada-en-tachira-deja-30-familias-afectadas/"
     },
     {
       "nombre": "Reporteros de Merida",

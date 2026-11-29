@@ -1,5 +1,36 @@
 [
   {
+    "tipo": "inundacion",
+    "ubicacion": "Tachira",
+    "municipio": "Córdoba",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 1.3,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/",
+        "fecha": "2026-11-28T20:43:06+00:00"
+      },
+      {
+        "nombre": "Primicia (Bolivar)",
+        "link": "https://primicia.com.ve/nacion/desbordamiento-de-quebrada-en-tachira-deja-30-familias-afectadas/",
+        "fecha": "2026-11-28T23:40:39+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-11-28T23:40:39+00:00",
+    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
+    "fecha_deteccion": "2026-11-29T01:57:12.536440+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "inundacion::Tachira::2026-11-28",
+    "titulo": "Inundación en Municipio Córdoba, Tachira",
+    "texto": "📌 Inundación en Municipio Córdoba, Tachira\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Córdoba, Tachira\n🕒 Hecho reportado: 28/11/2026, 7:40 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 9:57 p.m.\n📊 Fuentes independientes: 2 (score 1.3)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/desbordamiento-de-quebrada-en-tachira-deja-30-familias-afectadas/"
+  },
+  {
     "tipo": "salud_publica",
     "ubicacion": "Tachira",
     "municipio": "Independencia",
@@ -55,32 +86,6 @@
     "clave_dedup": "inundacion::Distrito Capital::2026-11-28",
     "titulo": "Inundación en Distrito Capital",
     "texto": "📌 Inundación en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 28/11/2026, 4:43 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 4:52 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/"
-  },
-  {
-    "tipo": "inundacion",
-    "ubicacion": "Tachira",
-    "municipio": "Córdoba",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/",
-        "fecha": "2026-11-28T20:43:06+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-28T20:43:06+00:00",
-    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
-    "fecha_deteccion": "2026-11-28T20:52:44.081760+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "inundacion::Tachira::2026-11-28",
-    "titulo": "Inundación en Municipio Córdoba, Tachira",
-    "texto": "📌 Inundación en Municipio Córdoba, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Córdoba, Tachira\n🕒 Hecho reportado: 28/11/2026, 4:43 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 4:52 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/"
   },
   {
     "tipo": "orden_publico",
@@ -1957,31 +1962,5 @@
     "clave_dedup": "salud_publica::Tachira::2026-11-14",
     "titulo": "Salud pública en Tachira",
     "texto": "📌 Salud pública en Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 14/11/2026, 5:20 p.m.\n🔎 Detectado por el sistema: 15/11/2026, 3:51 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/sucesos/investigan-intoxicacion-masiva-de-15-personas-en-tachira/"
-  },
-  {
-    "tipo": "derrame_petrolero",
-    "ubicacion": "Falcon",
-    "municipio": "Miranda",
-    "parroquia": "Mitare",
-    "severidad": "alto",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Notiapure",
-        "link": "https://notiapure.com.ve/nacion/falcon-ong-pide-atencion-urgente-de-pdvsa-al-grave-derrame-de-crudo-en-rio-seco/",
-        "fecha": "2026-11-15T00:48:04+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-15T00:48:04+00:00",
-    "fecha_evento_temprana": "2026-11-15T00:48:04+00:00",
-    "fecha_deteccion": "2026-11-15T01:08:38.075867+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "derrame_petrolero::Falcon::2026-11-15",
-    "titulo": "Derrame petrolero en Parroquia Mitare, Municipio Miranda, Falcon",
-    "texto": "📌 Derrame petrolero en Parroquia Mitare, Municipio Miranda, Falcon\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Mitare, Municipio Miranda, Falcon\n🕒 Hecho reportado: 14/11/2026, 8:48 p.m.\n🔎 Detectado por el sistema: 14/11/2026, 9:08 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Notiapure: https://notiapure.com.ve/nacion/falcon-ong-pide-atencion-urgente-de-pdvsa-al-grave-derrame-de-crudo-en-rio-seco/"
   }
 ]
