@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-11-29T18:43:11.226232+00:00",
+  "actualizado": "2026-11-30T00:55:13.077530+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-11-29T15:05:00+00:00"
+    "hasta": "2026-11-29T21:25:03+00:00"
   },
-  "total_eventos": 713,
+  "total_eventos": 715,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 59,
     "deslizamiento": 45,
     "colapso_estructural": 6,
-    "orden_publico": 263,
+    "orden_publico": 265,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 73,
@@ -30,10 +30,10 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 108,
+      "total": 109,
       "confirmados": 20,
       "por_severidad": {
-        "alto": 21,
+        "alto": 22,
         "medio": 32,
         "bajo": 34,
         "critico": 15,
@@ -155,11 +155,11 @@
     },
     {
       "estado": "Bolivar",
-      "total": 27,
+      "total": 28,
       "confirmados": 3,
       "por_severidad": {
         "bajo": 8,
-        "medio": 12,
+        "medio": 13,
         "critico": 3,
         "alto": 1,
         "sin_clasificar": 3
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 38,
+      "orden_publico": 39,
       "incendio": 20,
       "vialidad": 7,
       "infraestructura_electrica": 9,
@@ -463,7 +463,7 @@
       "colapso_estructural": 1
     },
     "Bolivar": {
-      "orden_publico": 13,
+      "orden_publico": 14,
       "escasez_combustible": 2,
       "incendio": 5,
       "inundacion": 1,
@@ -580,9 +580,9 @@
     }
   },
   "por_severidad": {
-    "alto": 166,
+    "alto": 167,
     "critico": 87,
-    "medio": 237,
+    "medio": 238,
     "bajo": 191,
     "sin_clasificar": 32
   },
@@ -626,7 +626,7 @@
       "2026-08": 44,
       "2026-09": 76,
       "2026-10": 77,
-      "2026-11": 64
+      "2026-11": 66
     },
     "salud_publica": {
       "2026-07": 1,
