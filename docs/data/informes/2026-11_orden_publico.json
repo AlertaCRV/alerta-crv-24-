@@ -3,15 +3,15 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-11-29T10:03:39.977374+00:00",
-  "actualizado_hasta": "2026-11-27T22:27:07.246165+00:00",
-  "total_eventos": 64,
+  "generado": "2026-11-30T22:49:14.213099+00:00",
+  "actualizado_hasta": "2026-11-30T22:46:32.006061+00:00",
+  "total_eventos": 67,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-10",
     "anterior": 77,
-    "actual": 64
+    "actual": 67
   },
-  "narrativa": "Durante el mes de noviembre de 2026 se registraron 64 eventos de orden público, una disminución respecto a los 77 eventos del mes anterior (octubre 2026). Esta reducción se observa en el conjunto de incidentes que afectaron a distintas regiones del país, aunque persisten episodios de alta y crítica severidad que generan daños materiales y heridos.\n\nEn Barinas se reportó un incidente de orden público con severidad crítica (Noticia al Dia (Zulia)). En el estado Lara, otro hecho de gravedad crítica fue documentado por Yaracuy al Dia, al igual que un evento similar en Yaracuy (Yaracuy al Dia). En Delta Amacuro, la situación alcanzó una severidad alta según El Pitazo, mientras que en Monagas se registró otro episodio de alta gravedad, también reportado por El Pitazo. En el Distrito Capital, la capital del país, se denunció un hecho de orden público con severidad alta, informado por El Pitazo.\n\nEl estado Miranda concentró varios incidentes durante el mismo período. Portuguesa Reporta informó sobre un caso de orden público con severidad alta, y El Pitazo registró tres eventos adicionales en la misma entidad, todos catalogados como de alta severidad. Cada uno de estos incidentes se mantuvo dentro del marco de protestas y movilizaciones que se extendieron a lo largo del mes.\n\nA pesar de la disminución total de eventos respecto al mes anterior, la presencia de incidentes críticos y de alta severidad en múltiples estados subraya la necesidad de mantener una vigilancia constante y de reforzar las medidas de seguridad y atención a los afectados. La Cruz Roja Venezolana continuará monitoreando la evolución de la situación y brindando apoyo a las comunidades impactadas.",
+  "narrativa": "Durante el mes de noviembre de 2026 se registraron 67 incidentes de orden público, una disminución respecto a los 77 eventos del mes anterior (2026-10). Esta reducción se da en un contexto de protestas nacionales por aguinaldos y salarios, que pese a los bloqueos policiales y la presencia de fuerzas de seguridad, mantuvieron una alta participación en varios estados del país.\n\nLos incidentes de mayor gravedad se concentraron en tres entidades donde la severidad fue catalogada como crítica. En Barinas se reportó un episodio de orden público con daños materiales y heridos, calificado como crítico por Noticia al Dia (Zulia). En el estado Lara, la situación también alcanzó nivel crítico, según informó Yaracuy al Dia, al igual que en Yaracuy, donde otro hecho crítico de orden público fue documentado por el mismo medio.\n\nEn varios municipios de Miranda se registraron varios hechos de orden público con severidad alta. Un caso fue reportado por Portuguesa Reporta, y otros cuatro incidentes fueron cubiertos por El Pitazo, todos con la misma calificación de alto. Asimismo, en Delta Amacuro y Monagas se reportaron eventos de alta severidad, ambos citados por El Pitazo. En el Distrito Capital se documentaron dos incidentes de orden público con severidad alta, también reportados por El Pitazo.\n\nAdemás de los eventos enumerados, se observaron denuncias de agresiones y robos por parte de la Policía Nacional Bolivariana durante marchas en Caracas, así como lesiones a trabajadores durante la movilización del 24 de noviembre, según reportes de La Manana (Falcon) y La Prensa de Lara. Estas situaciones evidencian la persistencia de tensiones sociales y la necesidad de reforzar medidas de protección y atención a los afectados.",
   "fuentes": [
     {
       "nombre": "El Impulso (Lara)",
@@ -36,6 +36,10 @@
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/politica/siete-presos-politicos-levantan-huelga-de-hambre-en-ramo-verde-tras-grave-deterioro-de-salud/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/"
     },
     {
       "nombre": "La Manana (Falcon)",
@@ -148,10 +152,6 @@
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/guayana-2/profesores-en-bolivar-se-suman-a-protesta-nacional-queremos-utilidades-dignas/"
-    },
-    {
-      "nombre": "El Pitazo",
-      "link": "https://elpitazo.net/gran-caracas-2/trabajadadores-de-la-universidad-simon-bolivar-protestan-por-mejoras-salariales/"
     }
   ]
 }
