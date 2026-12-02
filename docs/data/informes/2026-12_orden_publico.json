@@ -1,0 +1,33 @@
+{
+  "periodo": "2026-12",
+  "tipo": "orden_publico",
+  "tipo_label": "Orden público",
+  "cerrado": false,
+  "generado": "2026-12-02T09:12:00.889936+00:00",
+  "actualizado_hasta": "2026-12-02T09:10:47.134910+00:00",
+  "total_eventos": 2,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 67,
+    "actual": 2
+  },
+  "narrativa": "En el mes de diciembre de 2026 se registraron solo dos eventos de orden público, una disminución notable respecto a los 67 eventos del mes anterior (2026‑11). Esta reducción se refleja en la escasa cantidad de protestas y tensiones reportadas durante el período.\n\nEl 1 de diciembre, trabajadores de los sectores salud, educación y universitario se congregaron en la Plaza Caracas, capital del país, para exigir un aguinaldo de 960 dólares, la apertura de negociaciones de contratos colectivos y la salarización de bonos (El Pitazo). Sin embargo, la Policía Nacional Bolivariana (PNB) impidió que los manifestantes marcharan, obstaculizando su derecho a la protesta (El Pitazo). En la misma jornada, en la zona conocida como la Cota Mil, miembros de diversos gremios, encabezados por trabajadores de salud y educación, salieron a las calles de Caracas exigiendo créditos adicionales para aguinaldos dignos y un aumento salarial urgente; la protesta fue truncada por la misma intervención de la PNB (Runrun.es).\n\nEn Acarigua, también el 1 de diciembre, empleados de la administración pública realizaron una nueva jornada de protesta en el centro de la ciudad, reiterando la demanda de un aguinaldo equivalente a 960 dólares, la apertura de discusiones sobre contratos colectivos y la incorporación de bonificaciones al salario (Portuguesa Reporta). Los manifestantes expresaron que \"no hay Navidad feliz\" sin la respuesta a sus exigencias salariales.\n\nPor otro lado, en la Universidad de Los Andes (ULA), núcleo Táchira, se registró tensión y protestas tras la suspensión provisional de la segunda vuelta electoral para el cargo de Vicerrector Decano, programada para el 11 de diciembre de 2026; la medida fue dictada por el Juzgado Superior de lo Contencioso Administrativo del estado, a raíz de un recurso contencioso y un amparo cautelar interpuestos por el candidato O (La Prensa de Lara). La comunidad universitaria manifestó su descontento frente a la decisión judicial, generando un clima de confrontación en el campus.",
+  "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/"
+    },
+    {
+      "nombre": "La Prensa de Lara",
+      "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
+    },
+    {
+      "nombre": "Portuguesa Reporta",
+      "link": "https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales"
+    },
+    {
+      "nombre": "Runrun.es",
+      "link": "https://runrun.es/noticias/626800/jorge-rodriguez-le-teme-a-los-trabajadores-exigen-credito-especial-para-aguinaldos-dignos-tras-nueva-protesta-truncada/"
+    }
+  ]
+}

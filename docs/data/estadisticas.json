@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-11-30T22:46:46.052617+00:00",
+  "actualizado": "2026-12-02T09:10:48.298935+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-11-30T21:50:27+00:00"
+    "hasta": "2026-12-01T23:40:12+00:00"
   },
-  "total_eventos": 717,
+  "total_eventos": 719,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 59,
     "deslizamiento": 45,
     "colapso_estructural": 6,
-    "orden_publico": 266,
+    "orden_publico": 268,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 73,
@@ -30,16 +30,16 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 109,
-      "confirmados": 20,
+      "total": 110,
+      "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 32,
-        "bajo": 34,
+        "bajo": 35,
         "critico": 15,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.17,
+      "indice_gravedad": 2.16,
       "severidad_mapa": "medio"
     },
     {
@@ -72,16 +72,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 55,
+      "total": 56,
       "confirmados": 5,
       "por_severidad": {
         "alto": 22,
-        "bajo": 7,
+        "bajo": 8,
         "medio": 12,
         "critico": 9,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.66,
+      "indice_gravedad": 2.63,
       "severidad_mapa": "alto"
     },
     {
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 39,
+      "orden_publico": 40,
       "incendio": 20,
       "vialidad": 7,
       "infraestructura_electrica": 9,
@@ -451,7 +451,7 @@
     },
     "Tachira": {
       "deslizamiento": 4,
-      "orden_publico": 12,
+      "orden_publico": 13,
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
@@ -584,7 +584,7 @@
     "alto": 168,
     "critico": 87,
     "medio": 239,
-    "bajo": 191,
+    "bajo": 193,
     "sin_clasificar": 32
   },
   "serie_mensual_por_tipo": {
@@ -627,7 +627,8 @@
       "2026-08": 44,
       "2026-09": 76,
       "2026-10": 77,
-      "2026-11": 67
+      "2026-11": 67,
+      "2026-12": 2
     },
     "salud_publica": {
       "2026-07": 1,
