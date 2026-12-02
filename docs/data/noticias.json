@@ -1,5 +1,67 @@
 [
   {
+    "tipo": "orden_publico",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 2.0,
+    "confirmado": true,
+    "num_fuentes": 3,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/",
+        "fecha": "2026-12-01T21:53:43+00:00"
+      },
+      {
+        "nombre": "Runrun.es",
+        "link": "https://runrun.es/noticias/626800/jorge-rodriguez-le-teme-a-los-trabajadores-exigen-credito-especial-para-aguinaldos-dignos-tras-nueva-protesta-truncada/",
+        "fecha": "2026-12-01T22:31:26+00:00"
+      },
+      {
+        "nombre": "Portuguesa Reporta",
+        "link": "https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales",
+        "fecha": "2026-12-01T23:40:12+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-01T23:40:12+00:00",
+    "fecha_evento_temprana": "2026-12-01T21:53:43+00:00",
+    "fecha_deteccion": "2026-12-02T09:09:52.497115+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Distrito Capital::2026-12-01",
+    "titulo": "Orden público en Distrito Capital",
+    "texto": "📌 Orden público en Distrito Capital\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 01/12/2026, 7:40 p.m.\n🔎 Detectado por el sistema: 02/12/2026, 5:09 a.m.\n📊 Fuentes independientes: 3 (score 2.0)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/\n  • Runrun.es: https://runrun.es/noticias/626800/jorge-rodriguez-le-teme-a-los-trabajadores-exigen-credito-especial-para-aguinaldos-dignos-tras-nueva-protesta-truncada/\n  • Portuguesa Reporta: https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Tachira",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Prensa de Lara",
+        "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/",
+        "fecha": "2026-12-01T21:49:16+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-01T21:49:16+00:00",
+    "fecha_evento_temprana": "2026-12-01T21:49:16+00:00",
+    "fecha_deteccion": "2026-12-02T09:10:47.134910+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Tachira::2026-12-01",
+    "titulo": "Orden público en Tachira",
+    "texto": "📌 Orden público en Tachira\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 01/12/2026, 5:49 p.m.\n🔎 Detectado por el sistema: 02/12/2026, 5:10 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
+  },
+  {
     "tipo": "vialidad",
     "ubicacion": "Falcon",
     "municipio": "Buchivacoa",
@@ -1448,493 +1510,5 @@
     "clave_dedup": "incendio::Falcon::2026-11-18",
     "titulo": "Incendio en Parroquia Las Calderas, Falcon",
     "texto": "📌 Incendio en Parroquia Las Calderas, Falcon\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Las Calderas, Falcon\n🕒 Hecho reportado: 18/11/2026, 10:36 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:39 p.m.\n📊 Fuentes independientes: 2 (score 1.45)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/incendio-en-empresa-mixta-de-pdvsa-y-chevron-no-dejo-victimas/\n  • La Verdad (Zulia): https://laverdad.com/pdvsa-reporta-incendio-sin-heridos-en-macrofosa-de-petropiar/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": "La Victoria",
-    "severidad": "medio",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/economia/paro-por-aguinaldos-y-salarios-sumo-54-protestas-en-22-estados-pese-a-bloqueos-policiales-e-intimidaciones/",
-        "fecha": "2026-11-17T14:30:27+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T14:30:27+00:00",
-    "fecha_evento_temprana": "2026-11-17T14:30:27+00:00",
-    "fecha_deteccion": "2026-11-17T17:50:25.896995+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Zulia::2026-11-17",
-    "titulo": "Orden público en Parroquia La Victoria, Zulia",
-    "texto": "📌 Orden público en Parroquia La Victoria, Zulia\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia La Victoria, Zulia\n🕒 Hecho reportado: 17/11/2026, 10:30 a.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:50 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/economia/paro-por-aguinaldos-y-salarios-sumo-54-protestas-en-22-estados-pese-a-bloqueos-policiales-e-intimidaciones/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Delta Amacuro",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/economia/paro-por-aguinaldos-y-salarios-sumo-54-protestas-en-22-estados-pese-a-bloqueos-policiales-e-intimidaciones/",
-        "fecha": "2026-11-17T14:30:27+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T14:30:27+00:00",
-    "fecha_evento_temprana": "2026-11-17T14:30:27+00:00",
-    "fecha_deteccion": "2026-11-17T17:50:30.079757+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Delta Amacuro::2026-11-17",
-    "titulo": "Orden público en Delta Amacuro",
-    "texto": "📌 Orden público en Delta Amacuro\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Delta Amacuro\n🕒 Hecho reportado: 17/11/2026, 10:30 a.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:50 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/economia/paro-por-aguinaldos-y-salarios-sumo-54-protestas-en-22-estados-pese-a-bloqueos-policiales-e-intimidaciones/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Miranda",
-    "municipio": null,
-    "parroquia": "Los Teques",
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/politica/36-militares-cumplen-una-semana-en-huelga-de-hambre-en-ramo-verde-con-cuadros-clinicos-criticos/",
-        "fecha": "2026-11-17T14:00:12+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T14:00:12+00:00",
-    "fecha_evento_temprana": "2026-11-17T14:00:12+00:00",
-    "fecha_deteccion": "2026-11-17T17:50:55.625934+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Miranda::2026-11-17",
-    "titulo": "Orden público en Parroquia Los Teques, Miranda",
-    "texto": "📌 Orden público en Parroquia Los Teques, Miranda\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Los Teques, Miranda\n🕒 Hecho reportado: 17/11/2026, 10:00 a.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:50 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/politica/36-militares-cumplen-una-semana-en-huelga-de-hambre-en-ramo-verde-con-cuadros-clinicos-criticos/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Monagas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/politica/36-militares-cumplen-una-semana-en-huelga-de-hambre-en-ramo-verde-con-cuadros-clinicos-criticos/",
-        "fecha": "2026-11-17T14:00:12+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T14:00:12+00:00",
-    "fecha_evento_temprana": "2026-11-17T14:00:12+00:00",
-    "fecha_deteccion": "2026-11-17T17:51:22.157058+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Monagas::2026-11-17",
-    "titulo": "Orden público en Monagas",
-    "texto": "📌 Orden público en Monagas\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Monagas\n🕒 Hecho reportado: 17/11/2026, 10:00 a.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:51 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/politica/36-militares-cumplen-una-semana-en-huelga-de-hambre-en-ramo-verde-con-cuadros-clinicos-criticos/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Zulia",
-    "municipio": "Maracaibo",
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.8,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/fallece-segundo-reo-en-el-marite-en-menos-de-48-horas/",
-        "fecha": "2026-11-17T15:17:10+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T15:17:10+00:00",
-    "fecha_evento_temprana": "2026-11-17T15:17:10+00:00",
-    "fecha_deteccion": "2026-11-17T17:51:35.441115+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Zulia::2026-11-17",
-    "titulo": "Salud pública en Municipio Maracaibo, Zulia",
-    "texto": "📌 Salud pública en Municipio Maracaibo, Zulia\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Maracaibo, Zulia\n🕒 Hecho reportado: 17/11/2026, 11:17 a.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:51 p.m.\n📊 Fuentes independientes: 1 (score 0.8)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/fallece-segundo-reo-en-el-marite-en-menos-de-48-horas/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Tachira",
-    "municipio": "Ayacucho",
-    "parroquia": null,
-    "severidad": "sin_clasificar",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/regional/ordenan-inspeccion-en-centro-de-enfermedades-renales-de-colon-por-denuncias-de-pacientes-sin-dialisis/",
-        "fecha": "2026-11-17T16:19:17+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T16:19:17+00:00",
-    "fecha_evento_temprana": "2026-11-17T16:19:17+00:00",
-    "fecha_deteccion": "2026-11-17T17:52:01.707595+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Tachira::2026-11-17",
-    "titulo": "Salud pública en Municipio Ayacucho, Tachira",
-    "texto": "📌 Salud pública en Municipio Ayacucho, Tachira\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Municipio Ayacucho, Tachira\n🕒 Hecho reportado: 17/11/2026, 12:19 p.m.\n🔎 Detectado por el sistema: 17/11/2026, 1:52 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/regional/ordenan-inspeccion-en-centro-de-enfermedades-renales-de-colon-por-denuncias-de-pacientes-sin-dialisis/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Nuevo Dia (Falcon)",
-        "link": "https://nuevodia.com.ve/mas-protestas-trabajadores-activos-y-jubilados-continuan-reclamando-salarios-dignos/",
-        "fecha": "2026-11-16T23:04:01+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T23:04:01+00:00",
-    "fecha_evento_temprana": "2026-11-16T23:04:01+00:00",
-    "fecha_deteccion": "2026-11-17T08:25:10.748794+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Falcon::2026-11-16",
-    "titulo": "Orden público en Falcon",
-    "texto": "📌 Orden público en Falcon\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Falcon\n🕒 Hecho reportado: 16/11/2026, 7:04 p.m.\n🔎 Detectado por el sistema: 17/11/2026, 4:25 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/mas-protestas-trabajadores-activos-y-jubilados-continuan-reclamando-salarios-dignos/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Portuguesa",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 1.3,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "Portuguesa Reporta",
-        "link": "https://portuguesareporta.com/principales/enfermeros-y-docentes-protestaron-en-turen-pese-a-intimidacion-de-sus-superiores-con-amenazas-no-comemos/?utm_source=rss&utm_medium=rss&utm_campaign=enfermeros-y-docentes-protestaron-en-turen-pese-a-intimidacion-de-sus-superiores-con-amenazas-no-comemos",
-        "fecha": "2026-11-16T23:40:00+00:00"
-      },
-      {
-        "nombre": "Portuguesa al Dia",
-        "link": "https://portuguesaaldia.com/2026/11/16/cientos-de-trabajadores-del-sector-publico-se-sumaron-al-paro-nacional-en-portuguesa/",
-        "fecha": "2026-11-16T21:23:33+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T23:40:00+00:00",
-    "fecha_evento_temprana": "2026-11-16T21:23:33+00:00",
-    "fecha_deteccion": "2026-11-17T08:25:50.223531+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Portuguesa::2026-11-16",
-    "titulo": "Orden público en Portuguesa",
-    "texto": "📌 Orden público en Portuguesa\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Portuguesa\n🕒 Hecho reportado: 16/11/2026, 7:40 p.m.\n🔎 Detectado por el sistema: 17/11/2026, 4:25 a.m.\n📊 Fuentes independientes: 2 (score 1.3)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Portuguesa Reporta: https://portuguesareporta.com/principales/enfermeros-y-docentes-protestaron-en-turen-pese-a-intimidacion-de-sus-superiores-con-amenazas-no-comemos/?utm_source=rss&utm_medium=rss&utm_campaign=enfermeros-y-docentes-protestaron-en-turen-pese-a-intimidacion-de-sus-superiores-con-amenazas-no-comemos\n  • Portuguesa al Dia: https://portuguesaaldia.com/2026/11/16/cientos-de-trabajadores-del-sector-publico-se-sumaron-al-paro-nacional-en-portuguesa/"
-  },
-  {
-    "tipo": "deslizamiento",
-    "ubicacion": "Merida",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Reporteros de Merida",
-        "link": "https://www.reporterosdemerida.com.ve/2026/11/deslizamiento-de-tierra-deja-vivienda.html",
-        "fecha": "2026-11-17T01:10:14+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T01:10:14+00:00",
-    "fecha_evento_temprana": "2026-11-17T01:10:14+00:00",
-    "fecha_deteccion": "2026-11-17T08:26:28.667543+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "deslizamiento::Merida::2026-11-17",
-    "titulo": "Deslizamiento/Derrumbe en Merida",
-    "texto": "📌 Deslizamiento/Derrumbe en Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 16/11/2026, 9:10 p.m.\n🔎 Detectado por el sistema: 17/11/2026, 4:26 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/11/deslizamiento-de-tierra-deja-vivienda.html"
-  },
-  {
-    "tipo": "inundacion",
-    "ubicacion": "Merida",
-    "municipio": "Tovar",
-    "parroquia": "Tovar",
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Reporteros de Merida",
-        "link": "https://www.reporterosdemerida.com.ve/2026/11/habitantes-de-la-urbanizacion.html",
-        "fecha": "2026-11-17T01:09:13+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T01:09:13+00:00",
-    "fecha_evento_temprana": "2026-11-17T01:09:13+00:00",
-    "fecha_deteccion": "2026-11-17T08:26:32.960326+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "inundacion::Merida::2026-11-17",
-    "titulo": "Inundación en Parroquia Tovar, Municipio Tovar, Merida",
-    "texto": "📌 Inundación en Parroquia Tovar, Municipio Tovar, Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Tovar, Municipio Tovar, Merida\n🕒 Hecho reportado: 16/11/2026, 9:09 p.m.\n🔎 Detectado por el sistema: 17/11/2026, 4:26 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/11/habitantes-de-la-urbanizacion.html"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 1.4,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/noticias/625670/paro-educativo-y-de-salud-derivo-en-protesta-en-la-autopista-francisco-fajardo-de-caracas/",
-        "fecha": "2026-11-16T19:46:35+00:00"
-      },
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/sindicalistas-aseguran-que-el-paro-nacional-se-cumplio-en-80-seguiran-hasta-conseguir-aguinaldos/",
-        "fecha": "2026-11-16T20:22:10+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T20:22:10+00:00",
-    "fecha_evento_temprana": "2026-11-16T19:46:35+00:00",
-    "fecha_deteccion": "2026-11-17T00:29:15.935982+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-11-16",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 16/11/2026, 4:22 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:29 p.m.\n📊 Fuentes independientes: 2 (score 1.4)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/625670/paro-educativo-y-de-salud-derivo-en-protesta-en-la-autopista-francisco-fajardo-de-caracas/\n  • La Verdad (Zulia): https://laverdad.com/sindicalistas-aseguran-que-el-paro-nacional-se-cumplio-en-80-seguiran-hasta-conseguir-aguinaldos/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Amazonas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.6,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Carabobeno",
-        "link": "https://www.el-carabobeno.com/ovcs-registra-54-protestas-en-22-entidades-durante-jornada-de-paro-nacional-de-12-horas/",
-        "fecha": "2026-11-17T00:07:12+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-17T00:07:12+00:00",
-    "fecha_evento_temprana": "2026-11-17T00:07:12+00:00",
-    "fecha_deteccion": "2026-11-17T00:29:20.153983+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Amazonas::2026-11-17",
-    "titulo": "Orden público en Amazonas",
-    "texto": "📌 Orden público en Amazonas\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Amazonas\n🕒 Hecho reportado: 16/11/2026, 8:07 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:29 p.m.\n📊 Fuentes independientes: 1 (score 0.6)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Carabobeno: https://www.el-carabobeno.com/ovcs-registra-54-protestas-en-22-entidades-durante-jornada-de-paro-nacional-de-12-horas/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Guarico",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/sindicalistas-aseguran-que-el-paro-nacional-se-cumplio-en-80-seguiran-hasta-conseguir-aguinaldos/",
-        "fecha": "2026-11-16T20:22:10+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T20:22:10+00:00",
-    "fecha_evento_temprana": "2026-11-16T20:22:10+00:00",
-    "fecha_deteccion": "2026-11-17T00:29:55.590010+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Guarico::2026-11-16",
-    "titulo": "Orden público en Guarico",
-    "texto": "📌 Orden público en Guarico\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Guarico\n🕒 Hecho reportado: 16/11/2026, 4:22 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:29 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/sindicalistas-aseguran-que-el-paro-nacional-se-cumplio-en-80-seguiran-hasta-conseguir-aguinaldos/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Barinas",
-    "municipio": null,
-    "parroquia": "El Carmen",
-    "severidad": "bajo",
-    "score": 1.2,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Impulso (Lara)",
-        "link": "https://www.elimpulso.com/2026/11/16/personal-de-salud-del-hospital-luis-razetti-de-barinas-protesta-en-exigencia-de-salarios-justos-y-pago-digno-de-aguinaldos-16nov/",
-        "fecha": "2026-11-16T19:50:12+00:00"
-      },
-      {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/nacional/barinas-desde-cuatro-puntos-diferentes-trabajadores-exigieron-reivindicaciones-laborales-y-bono-navideno/",
-        "fecha": "2026-11-16T20:40:01+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T20:40:01+00:00",
-    "fecha_evento_temprana": "2026-11-16T19:50:12+00:00",
-    "fecha_deteccion": "2026-11-17T00:30:09.014542+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Barinas::2026-11-16",
-    "titulo": "Orden público en Parroquia El Carmen, Barinas",
-    "texto": "📌 Orden público en Parroquia El Carmen, Barinas\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Parroquia El Carmen, Barinas\n🕒 Hecho reportado: 16/11/2026, 4:40 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:30 p.m.\n📊 Fuentes independientes: 2 (score 1.2)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/11/16/personal-de-salud-del-hospital-luis-razetti-de-barinas-protesta-en-exigencia-de-salarios-justos-y-pago-digno-de-aguinaldos-16nov/\n  • Diario La Nacion (Tachira): https://lanacionweb.com/nacional/barinas-desde-cuatro-puntos-diferentes-trabajadores-exigieron-reivindicaciones-laborales-y-bono-navideno/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Tachira",
-    "municipio": "Bolívar",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/frontera/seis-lesionados-en-tres-accidentes-en-san-antonio/",
-        "fecha": "2026-11-16T18:03:33+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T18:03:33+00:00",
-    "fecha_evento_temprana": "2026-11-16T18:03:33+00:00",
-    "fecha_deteccion": "2026-11-17T00:30:21.899598+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Tachira::2026-11-16",
-    "titulo": "Incidente vial en Municipio Bolívar, Tachira",
-    "texto": "📌 Incidente vial en Municipio Bolívar, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Bolívar, Tachira\n🕒 Hecho reportado: 16/11/2026, 2:03 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:30 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/seis-lesionados-en-tres-accidentes-en-san-antonio/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Yaracuy",
-    "municipio": "San Felipe",
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Yaracuy al Dia",
-        "link": "https://yaracuyaldia.com/yaracuy/local/en-yaracuy-se-sumaron-a-la-jornada-nacional-de-protesta-video/?utm_source=rss&utm_medium=rss&utm_campaign=en-yaracuy-se-sumaron-a-la-jornada-nacional-de-protesta-video",
-        "fecha": "2026-11-16T22:31:47+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T22:31:47+00:00",
-    "fecha_evento_temprana": "2026-11-16T22:31:47+00:00",
-    "fecha_deteccion": "2026-11-17T00:31:58.718587+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Yaracuy::2026-11-16",
-    "titulo": "Orden público en Municipio San Felipe, Yaracuy",
-    "texto": "📌 Orden público en Municipio San Felipe, Yaracuy\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Municipio San Felipe, Yaracuy\n🕒 Hecho reportado: 16/11/2026, 6:31 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:31 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Yaracuy al Dia: https://yaracuyaldia.com/yaracuy/local/en-yaracuy-se-sumaron-a-la-jornada-nacional-de-protesta-video/?utm_source=rss&utm_medium=rss&utm_campaign=en-yaracuy-se-sumaron-a-la-jornada-nacional-de-protesta-video"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Barinas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Notiapure",
-        "link": "https://notiapure.com.ve/nacion/mas-de-500-intoxicaciones-masivas-en-escuelas-y-liceos-encienden-las-alarmas-nacionales/",
-        "fecha": "2026-11-16T18:05:13+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T18:05:13+00:00",
-    "fecha_evento_temprana": "2026-11-16T18:05:13+00:00",
-    "fecha_deteccion": "2026-11-17T00:32:25.564923+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Barinas::2026-11-16",
-    "titulo": "Salud pública en Barinas",
-    "texto": "📌 Salud pública en Barinas\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Barinas\n🕒 Hecho reportado: 16/11/2026, 2:05 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:32 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Notiapure: https://notiapure.com.ve/nacion/mas-de-500-intoxicaciones-masivas-en-escuelas-y-liceos-encienden-las-alarmas-nacionales/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Lara",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 1.4,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Impulso (Lara)",
-        "link": "https://www.elimpulso.com/2026/11/16/avance-enfermeras-jubiladas-de-lara-denuncian-total-desproteccion-y-califican-sus-ingresos-como-sueldos-de-miseria-16nov/",
-        "fecha": "2026-11-16T21:01:45+00:00"
-      },
-      {
-        "nombre": "La Prensa de Lara",
-        "link": "https://laprensadelara.com/locales/salud-educacion-lara-marchan-gobernacion-paro-nacional/",
-        "fecha": "2026-11-16T17:01:24+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-16T21:01:45+00:00",
-    "fecha_evento_temprana": "2026-11-16T17:01:24+00:00",
-    "fecha_deteccion": "2026-11-17T00:32:51.168698+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Lara::2026-11-16",
-    "titulo": "Orden público en Lara",
-    "texto": "📌 Orden público en Lara\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Lara\n🕒 Hecho reportado: 16/11/2026, 5:01 p.m.\n🔎 Detectado por el sistema: 16/11/2026, 8:32 p.m.\n📊 Fuentes independientes: 2 (score 1.4)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/11/16/avance-enfermeras-jubiladas-de-lara-denuncian-total-desproteccion-y-califican-sus-ingresos-como-sueldos-de-miseria-16nov/\n  • La Prensa de Lara: https://laprensadelara.com/locales/salud-educacion-lara-marchan-gobernacion-paro-nacional/"
   }
 ]

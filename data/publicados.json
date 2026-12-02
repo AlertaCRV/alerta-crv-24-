@@ -1,25 +1,4 @@
 {
-  "salud_publica::Tachira::2026-11-28": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-11-28T20:52:36.482398+00:00",
-    "fecha_evento_temprana": "2026-11-28T13:58:04+00:00",
-    "municipio": "Independencia"
-  },
-  "inundacion::Distrito Capital::2026-11-28": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-28T20:52:40.283156+00:00",
-    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
-    "municipio": null
-  },
-  "inundacion::Tachira::2026-11-28": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-11-29T01:57:12.536440+00:00",
-    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
-    "municipio": "Córdoba"
-  },
   "vialidad::Tachira::2026-11-29": {
     "severidad": "alto",
     "confirmado": false,
@@ -54,5 +33,19 @@
     "fecha_deteccion": "2026-11-30T22:46:32.006061+00:00",
     "fecha_evento_temprana": "2026-11-30T21:50:27+00:00",
     "municipio": "Guanarito"
+  },
+  "orden_publico::Distrito Capital::2026-12-01": {
+    "severidad": "bajo",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-02T09:09:52.497115+00:00",
+    "fecha_evento_temprana": "2026-12-01T21:53:43+00:00",
+    "municipio": null
+  },
+  "orden_publico::Tachira::2026-12-01": {
+    "severidad": "bajo",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-02T09:10:47.134910+00:00",
+    "fecha_evento_temprana": "2026-12-01T21:49:16+00:00",
+    "municipio": null
   }
 }

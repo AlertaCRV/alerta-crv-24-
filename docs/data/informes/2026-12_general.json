@@ -1,0 +1,33 @@
+{
+  "periodo": "2026-12",
+  "tipo": "general",
+  "tipo_label": "Todas las categorías",
+  "cerrado": false,
+  "generado": "2026-12-02T09:11:55.876625+00:00",
+  "actualizado_hasta": "2026-12-02T09:10:47.134910+00:00",
+  "total_eventos": 2,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 140,
+    "actual": 2
+  },
+  "narrativa": "En el mes de diciembre de 2026 se registraron únicamente dos eventos de emergencia, una reducción drástica frente a los 140 eventos del mes anterior (2026‑11). Esta disminución se refleja en la actividad de protesta y tensión social observada en distintas regiones del país.\n\nEn Caracas, el martes 1 de diciembre, trabajadores de los sectores salud, educación y universitario se concentraron en la Plaza Caracas para exigir un aguinaldo de 960 dólares, la apertura de discusiones sobre contratos colectivos y la salarización de bonos; sin embargo, la Policía Nacional Bolivariana impidió que la marcha llegara a la Asamblea Nacional (El Pitazo).\n\nEn la Universidad de Los Andes, núcleo Táchira, se vivió una fuerte tensión tras la suspensión provisional de la segunda vuelta electoral para el cargo de Vicerrector Decano, decisión tomada por el Juzgado Superior de lo Contencioso Administrativo de la Circunscripción Judicial del estado, lo que generó protestas y confrontaciones en el campus (La Prensa de Lara).\n\nEn Acarigua, también el 1 de diciembre, trabajadores de la administración pública realizaron una jornada de protesta en el centro de la ciudad, reiterando la exigencia de un aguinaldo equivalente a 960 dólares, la apertura de negociaciones de contratos colectivos y la incorporación de bonificaciones al salario (Portuguesa Reporta).\n\nOtra manifestación tuvo lugar en la zona de Cota Mil, Caracas, donde gremios de salud y educación salieron a las calles exigiendo créditos adicionales para aguinaldos dignos y un aumento salarial urgente; la protesta fue truncada por la intervención de la PNB, que obstaculizó el ejercicio del derecho a la protesta (Runrun.es).",
+  "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/"
+    },
+    {
+      "nombre": "La Prensa de Lara",
+      "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
+    },
+    {
+      "nombre": "Portuguesa Reporta",
+      "link": "https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales"
+    },
+    {
+      "nombre": "Runrun.es",
+      "link": "https://runrun.es/noticias/626800/jorge-rodriguez-le-teme-a-los-trabajadores-exigen-credito-especial-para-aguinaldos-dignos-tras-nueva-protesta-truncada/"
+    }
+  ]
+}
