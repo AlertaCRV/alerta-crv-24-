@@ -1,25 +1,4 @@
 {
-  "vialidad::Tachira::2026-11-29": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-29T18:42:11.389294+00:00",
-    "fecha_evento_temprana": "2026-11-29T15:05:00+00:00",
-    "municipio": "Bolívar"
-  },
-  "orden_publico::Bolivar::2026-11-29": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-30T00:53:43.030341+00:00",
-    "fecha_evento_temprana": "2026-11-29T21:25:03+00:00",
-    "municipio": null
-  },
-  "orden_publico::Distrito Capital::2026-11-29": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-11-30T00:53:47.278109+00:00",
-    "fecha_evento_temprana": "2026-11-29T21:25:03+00:00",
-    "municipio": null
-  },
   "vialidad::Falcon::2026-11-30": {
     "severidad": "alto",
     "confirmado": false,
