@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "deslizamiento",
+    "ubicacion": "Bolivar",
+    "municipio": "Sifontes",
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/guayana-2/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/",
+        "fecha": "2026-12-04T19:56:47+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-04T19:56:47+00:00",
+    "fecha_evento_temprana": "2026-12-04T19:56:47+00:00",
+    "fecha_deteccion": "2026-12-04T23:25:44.814332+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "deslizamiento::Bolivar::2026-12-04",
+    "titulo": "Deslizamiento/Derrumbe en Municipio Sifontes, Bolivar",
+    "texto": "📌 Deslizamiento/Derrumbe en Municipio Sifontes, Bolivar\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Sifontes, Bolivar\n🕒 Hecho reportado: 04/12/2026, 3:56 p.m.\n🔎 Detectado por el sistema: 04/12/2026, 7:25 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/guayana-2/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Distrito Capital",
     "municipio": null,
@@ -1240,275 +1266,5 @@
     "clave_dedup": "orden_publico::Falcon::2026-11-20",
     "titulo": "Orden público en Municipio Urumaco, Falcon",
     "texto": "📌 Orden público en Municipio Urumaco, Falcon\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Urumaco, Falcon\n🕒 Hecho reportado: 20/11/2026, 4:23 p.m.\n🔎 Detectado por el sistema: 20/11/2026, 8:25 p.m.\n📊 Fuentes independientes: 2 (score 1.3)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Manana (Falcon): https://lamananadigital.com/cierran-la-falcon-zulia-a-la-altura-de-urumaco-por-falta-de-electricidad/\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/protesta-por-racionamiento-electrico-mantiene-cerrada-la-via-falcon-zulia-a-la-altura-de-urumaco/"
-  },
-  {
-    "tipo": "deslizamiento",
-    "ubicacion": "La Guaira",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Impulso (Lara)",
-        "link": "https://www.elimpulso.com/2026/11/19/aproximadamente-40-cuerpos-siguen-atrapados-bajo-los-escombros-de-residencias-caribe-en-la-guaira-19nov/",
-        "fecha": "2026-11-19T20:30:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-19T20:30:00+00:00",
-    "fecha_evento_temprana": "2026-11-19T20:30:00+00:00",
-    "fecha_deteccion": "2026-11-19T21:42:19.718955+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "deslizamiento::La Guaira::2026-11-19",
-    "titulo": "Deslizamiento/Derrumbe en La Guaira",
-    "texto": "📌 Deslizamiento/Derrumbe en La Guaira\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: La Guaira\n🕒 Hecho reportado: 19/11/2026, 4:30 p.m.\n🔎 Detectado por el sistema: 19/11/2026, 5:42 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/11/19/aproximadamente-40-cuerpos-siguen-atrapados-bajo-los-escombros-de-residencias-caribe-en-la-guaira-19nov/"
-  },
-  {
-    "tipo": "infraestructura_agua",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/al-dia/hidroven-atiende-mas-de-400-reportes-en-el-zulia/",
-        "fecha": "2026-11-19T18:19:13+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-19T18:19:13+00:00",
-    "fecha_evento_temprana": "2026-11-19T18:19:13+00:00",
-    "fecha_deteccion": "2026-11-19T21:42:24.318161+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "infraestructura_agua::Zulia::2026-11-19",
-    "titulo": "Falla de agua en Zulia",
-    "texto": "📌 Falla de agua en Zulia\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Zulia\n🕒 Hecho reportado: 19/11/2026, 2:19 p.m.\n🔎 Detectado por el sistema: 19/11/2026, 5:42 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/al-dia/hidroven-atiende-mas-de-400-reportes-en-el-zulia/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Manana (Falcon)",
-        "link": "https://lamananadigital.com/trancan-la-falcon-zulia-a-la-altura-del-puente-la-primavera-por-racionamientos-electricos/",
-        "fecha": "2026-11-18T17:58:21+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T17:58:21+00:00",
-    "fecha_evento_temprana": "2026-11-18T17:58:21+00:00",
-    "fecha_deteccion": "2026-11-18T23:11:53.216975+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Falcon::2026-11-18",
-    "titulo": "Orden público en Falcon",
-    "texto": "📌 Orden público en Falcon\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Falcon\n🕒 Hecho reportado: 18/11/2026, 1:58 p.m.\n🔎 Detectado por el sistema: 18/11/2026, 7:11 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Manana (Falcon): https://lamananadigital.com/trancan-la-falcon-zulia-a-la-altura-del-puente-la-primavera-por-racionamientos-electricos/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Lara",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/sucesos/un-muerto-y-cuatro-heridos-por-volcamiento-de-camioneta-en-santa-rita/",
-        "fecha": "2026-11-18T19:59:48+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T19:59:48+00:00",
-    "fecha_evento_temprana": "2026-11-18T19:59:48+00:00",
-    "fecha_deteccion": "2026-11-18T23:12:32.386739+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Lara::2026-11-18",
-    "titulo": "Incidente vial en Lara",
-    "texto": "📌 Incidente vial en Lara\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Lara\n🕒 Hecho reportado: 18/11/2026, 3:59 p.m.\n🔎 Detectado por el sistema: 18/11/2026, 7:12 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/sucesos/un-muerto-y-cuatro-heridos-por-volcamiento-de-camioneta-en-santa-rita/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Zulia",
-    "municipio": "Santa Rita",
-    "parroquia": "Santa Rita",
-    "severidad": "critico",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/sucesos/un-muerto-y-cuatro-heridos-por-volcamiento-de-camioneta-en-santa-rita/",
-        "fecha": "2026-11-18T19:59:48+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T19:59:48+00:00",
-    "fecha_evento_temprana": "2026-11-18T19:59:48+00:00",
-    "fecha_deteccion": "2026-11-18T23:12:57.894617+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Zulia::2026-11-18",
-    "titulo": "Incidente vial en Parroquia Santa Rita, Municipio Santa Rita, Zulia",
-    "texto": "📌 Incidente vial en Parroquia Santa Rita, Municipio Santa Rita, Zulia\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Santa Rita, Municipio Santa Rita, Zulia\n🕒 Hecho reportado: 18/11/2026, 3:59 p.m.\n🔎 Detectado por el sistema: 18/11/2026, 7:12 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/sucesos/un-muerto-y-cuatro-heridos-por-volcamiento-de-camioneta-en-santa-rita/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Aragua",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/",
-        "fecha": "2026-11-18T15:58:49+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T15:58:49+00:00",
-    "fecha_evento_temprana": "2026-11-18T15:58:49+00:00",
-    "fecha_deteccion": "2026-11-18T16:38:05.060431+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Aragua::2026-11-18",
-    "titulo": "Salud pública en Aragua",
-    "texto": "📌 Salud pública en Aragua\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Aragua\n🕒 Hecho reportado: 18/11/2026, 11:58 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:38 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Barinas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/",
-        "fecha": "2026-11-18T15:58:49+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T15:58:49+00:00",
-    "fecha_evento_temprana": "2026-11-18T15:58:49+00:00",
-    "fecha_deteccion": "2026-11-18T16:38:10.420562+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Barinas::2026-11-18",
-    "titulo": "Salud pública en Barinas",
-    "texto": "📌 Salud pública en Barinas\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Barinas\n🕒 Hecho reportado: 18/11/2026, 11:58 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:38 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Guarico",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/",
-        "fecha": "2026-11-18T15:58:49+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T15:58:49+00:00",
-    "fecha_evento_temprana": "2026-11-18T15:58:49+00:00",
-    "fecha_deteccion": "2026-11-18T16:38:15.349573+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Guarico::2026-11-18",
-    "titulo": "Salud pública en Guarico",
-    "texto": "📌 Salud pública en Guarico\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Guarico\n🕒 Hecho reportado: 18/11/2026, 11:58 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:38 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Runrun.es: https://runrun.es/inicio/625846/fiebre-amarilla-en-ultimas-semanas-epidemiologicas-se-suman-dos-casos-y-un-deceso/"
-  },
-  {
-    "tipo": "incendio",
-    "ubicacion": "Anzoategui",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 1.45,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/incendio-en-empresa-mixta-de-pdvsa-y-chevron-no-dejo-victimas/",
-        "fecha": "2026-11-18T14:10:44+00:00"
-      },
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/pdvsa-reporta-incendio-sin-heridos-en-macrofosa-de-petropiar/",
-        "fecha": "2026-11-18T14:36:06+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T14:36:06+00:00",
-    "fecha_evento_temprana": "2026-11-18T14:10:44+00:00",
-    "fecha_deteccion": "2026-11-18T16:38:58.129441+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "incendio::Anzoategui::2026-11-18",
-    "titulo": "Incendio en Anzoategui",
-    "texto": "📌 Incendio en Anzoategui\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Anzoategui\n🕒 Hecho reportado: 18/11/2026, 10:36 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:38 p.m.\n📊 Fuentes independientes: 2 (score 1.45)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/incendio-en-empresa-mixta-de-pdvsa-y-chevron-no-dejo-victimas/\n  • La Verdad (Zulia): https://laverdad.com/pdvsa-reporta-incendio-sin-heridos-en-macrofosa-de-petropiar/"
-  },
-  {
-    "tipo": "incendio",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": "Las Calderas",
-    "severidad": "medio",
-    "score": 1.45,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/incendio-en-empresa-mixta-de-pdvsa-y-chevron-no-dejo-victimas/",
-        "fecha": "2026-11-18T14:10:44+00:00"
-      },
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/pdvsa-reporta-incendio-sin-heridos-en-macrofosa-de-petropiar/",
-        "fecha": "2026-11-18T14:36:06+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-18T14:36:06+00:00",
-    "fecha_evento_temprana": "2026-11-18T14:10:44+00:00",
-    "fecha_deteccion": "2026-11-18T16:39:23.890015+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "incendio::Falcon::2026-11-18",
-    "titulo": "Incendio en Parroquia Las Calderas, Falcon",
-    "texto": "📌 Incendio en Parroquia Las Calderas, Falcon\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Las Calderas, Falcon\n🕒 Hecho reportado: 18/11/2026, 10:36 a.m.\n🔎 Detectado por el sistema: 18/11/2026, 12:39 p.m.\n📊 Fuentes independientes: 2 (score 1.45)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/incendio-en-empresa-mixta-de-pdvsa-y-chevron-no-dejo-victimas/\n  • La Verdad (Zulia): https://laverdad.com/pdvsa-reporta-incendio-sin-heridos-en-macrofosa-de-petropiar/"
   }
 ]
