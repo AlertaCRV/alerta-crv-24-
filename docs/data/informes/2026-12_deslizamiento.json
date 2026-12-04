@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "deslizamiento",
+  "tipo_label": "Deslizamiento/Derrumbe",
+  "cerrado": false,
+  "generado": "2026-12-04T23:26:35.692855+00:00",
+  "actualizado_hasta": "2026-12-04T23:25:44.814332+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 5,
+    "actual": 1
+  },
+  "narrativa": "Durante el mes de diciembre de 2026 se registró un único evento de deslizamiento/derrumbe, en contraste con los cinco eventos que se habían reportado en el período anterior (noviembre 2026). Esta reducción significativa se refleja en los datos internos de la Cruz Roja Venezolana.\n\nEl único incidente ocurrió el 3 de diciembre de 2026 en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar. El derrumbe, catalogado con severidad crítica, cobró la vida de dos mineros y dejó a otro herido (El Pitazo). Las condiciones de trabajo en el yacimiento aurífero, donde miles de mineros extraen arenas y rocas para la obtención de oro, fueron señaladas como un factor de riesgo elevado.\n\nEste hecho subraya la necesidad de reforzar las medidas de seguridad y los protocolos de respuesta en áreas mineras vulnerables. La Cruz Roja continuará monitoreando la situación y brindando apoyo médico y psicológico a los afectados, así como a sus familias, mientras se trabaja en la prevención de futuros deslizamientos en la región.",
+  "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/guayana-2/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/"
+    }
+  ]
+}

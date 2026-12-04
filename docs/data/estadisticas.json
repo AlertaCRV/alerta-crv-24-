@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-12-02T09:10:48.298935+00:00",
+  "actualizado": "2026-12-04T23:25:49.625042+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-01T23:40:12+00:00"
+    "hasta": "2026-12-04T19:56:47+00:00"
   },
-  "total_eventos": 719,
+  "total_eventos": 720,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 59,
-    "deslizamiento": 45,
+    "deslizamiento": 46,
     "colapso_estructural": 6,
     "orden_publico": 268,
     "salud_publica": 49,
@@ -155,16 +155,16 @@
     },
     {
       "estado": "Bolivar",
-      "total": 28,
+      "total": 29,
       "confirmados": 3,
       "por_severidad": {
         "bajo": 8,
         "medio": 13,
-        "critico": 3,
+        "critico": 4,
         "alto": 1,
         "sin_clasificar": 3
       },
-      "indice_gravedad": 1.96,
+      "indice_gravedad": 2.04,
       "severidad_mapa": "medio"
     },
     {
@@ -467,7 +467,7 @@
       "escasez_combustible": 2,
       "incendio": 5,
       "inundacion": 1,
-      "deslizamiento": 2,
+      "deslizamiento": 3,
       "infraestructura_agua": 1,
       "infraestructura_electrica": 1,
       "salud_publica": 2
@@ -582,7 +582,7 @@
   },
   "por_severidad": {
     "alto": 168,
-    "critico": 87,
+    "critico": 88,
     "medio": 239,
     "bajo": 193,
     "sin_clasificar": 32
@@ -613,7 +613,8 @@
       "2026-08": 18,
       "2026-09": 9,
       "2026-10": 10,
-      "2026-11": 5
+      "2026-11": 5,
+      "2026-12": 1
     },
     "colapso_estructural": {
       "2026-07": 1,
