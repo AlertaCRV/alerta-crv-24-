@@ -1,6 +1,14 @@
 [
   {
     "periodo": "2026-12",
+    "tipo": "vialidad",
+    "tipo_label": "Incidente vial",
+    "cerrado": false,
+    "generado": "2026-12-05T21:41:26.923944+00:00",
+    "total_eventos": 2
+  },
+  {
+    "periodo": "2026-12",
     "tipo": "orden_publico",
     "tipo_label": "Orden público",
     "cerrado": false,
