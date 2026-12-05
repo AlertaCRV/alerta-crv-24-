@@ -1,18 +1,4 @@
 {
-  "orden_publico::Distrito Capital::2026-12-01": {
-    "severidad": "bajo",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-02T09:09:52.497115+00:00",
-    "fecha_evento_temprana": "2026-12-01T21:53:43+00:00",
-    "municipio": null
-  },
-  "orden_publico::Tachira::2026-12-01": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-02T09:10:47.134910+00:00",
-    "fecha_evento_temprana": "2026-12-01T21:49:16+00:00",
-    "municipio": null
-  },
   "deslizamiento::Bolivar::2026-12-04": {
     "severidad": "critico",
     "confirmado": false,
