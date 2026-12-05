@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-04T23:25:49.625042+00:00",
+  "actualizado": "2026-12-05T21:40:33.359095+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-04T19:56:47+00:00"
+    "hasta": "2026-12-05T20:53:30+00:00"
   },
-  "total_eventos": 720,
+  "total_eventos": 725,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 59,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 268,
+    "orden_publico": 271,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 73,
-    "vialidad": 37,
+    "vialidad": 39,
     "sismo": 9,
     "escasez_combustible": 2,
     "sequia": 6,
@@ -30,16 +30,16 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 110,
+      "total": 111,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 32,
-        "bajo": 35,
+        "bajo": 36,
         "critico": 15,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.16,
+      "indice_gravedad": 2.15,
       "severidad_mapa": "medio"
     },
     {
@@ -58,24 +58,24 @@
     },
     {
       "estado": "Lara",
-      "total": 56,
-      "confirmados": 4,
+      "total": 57,
+      "confirmados": 5,
       "por_severidad": {
         "critico": 6,
-        "alto": 10,
+        "alto": 11,
         "medio": 20,
         "bajo": 16,
         "sin_clasificar": 4
       },
-      "indice_gravedad": 2.12,
+      "indice_gravedad": 2.13,
       "severidad_mapa": "medio"
     },
     {
       "estado": "Tachira",
-      "total": 56,
+      "total": 57,
       "confirmados": 5,
       "por_severidad": {
-        "alto": 22,
+        "alto": 23,
         "bajo": 8,
         "medio": 12,
         "critico": 9,
@@ -86,11 +86,11 @@
     },
     {
       "estado": "Portuguesa",
-      "total": 45,
+      "total": 46,
       "confirmados": 6,
       "por_severidad": {
         "bajo": 12,
-        "medio": 16,
+        "medio": 17,
         "critico": 4,
         "alto": 12,
         "sin_clasificar": 1
@@ -155,16 +155,16 @@
     },
     {
       "estado": "Bolivar",
-      "total": 29,
+      "total": 30,
       "confirmados": 3,
       "por_severidad": {
         "bajo": 8,
         "medio": 13,
         "critico": 4,
-        "alto": 1,
+        "alto": 2,
         "sin_clasificar": 3
       },
-      "indice_gravedad": 2.04,
+      "indice_gravedad": 2.07,
       "severidad_mapa": "medio"
     },
     {
@@ -366,7 +366,7 @@
     "Lara": {
       "inundacion": 5,
       "salud_publica": 7,
-      "orden_publico": 27,
+      "orden_publico": 28,
       "sismo": 1,
       "deslizamiento": 1,
       "incendio": 3,
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 40,
+      "orden_publico": 41,
       "incendio": 20,
       "vialidad": 7,
       "infraestructura_electrica": 9,
@@ -456,7 +456,7 @@
       "sismo": 1,
       "infraestructura_electrica": 4,
       "incendio": 9,
-      "vialidad": 4,
+      "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
       "salud_publica": 10,
@@ -470,7 +470,8 @@
       "deslizamiento": 3,
       "infraestructura_agua": 1,
       "infraestructura_electrica": 1,
-      "salud_publica": 2
+      "salud_publica": 2,
+      "vialidad": 1
     },
     "Miranda": {
       "incendio": 6,
@@ -535,7 +536,7 @@
       "infraestructura_electrica": 1
     },
     "Portuguesa": {
-      "orden_publico": 22,
+      "orden_publico": 23,
       "inundacion": 7,
       "incendio": 1,
       "infraestructura_agua": 2,
@@ -581,10 +582,10 @@
     }
   },
   "por_severidad": {
-    "alto": 168,
+    "alto": 171,
     "critico": 88,
-    "medio": 239,
-    "bajo": 193,
+    "medio": 240,
+    "bajo": 194,
     "sin_clasificar": 32
   },
   "serie_mensual_por_tipo": {
@@ -629,7 +630,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 2
+      "2026-12": 5
     },
     "salud_publica": {
       "2026-07": 1,
@@ -655,7 +656,8 @@
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
-      "2026-11": 11
+      "2026-11": 11,
+      "2026-12": 2
     },
     "sismo": {
       "2026-08": 5,

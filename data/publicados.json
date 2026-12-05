@@ -5,5 +5,40 @@
     "fecha_deteccion": "2026-12-04T23:25:44.814332+00:00",
     "fecha_evento_temprana": "2026-12-04T19:56:47+00:00",
     "municipio": "Sifontes"
+  },
+  "orden_publico::Portuguesa::2026-12-05": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-05T21:39:38.210636+00:00",
+    "fecha_evento_temprana": "2026-12-05T20:53:30+00:00",
+    "municipio": "Guanare"
+  },
+  "orden_publico::Lara::2026-12-05": {
+    "severidad": "alto",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-05T21:39:43.297932+00:00",
+    "fecha_evento_temprana": "2026-12-05T14:34:13+00:00",
+    "municipio": "Simón Planas"
+  },
+  "orden_publico::Distrito Capital::2026-12-05": {
+    "severidad": "bajo",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-05T21:39:47.672140+00:00",
+    "fecha_evento_temprana": "2026-12-05T18:29:10+00:00",
+    "municipio": null
+  },
+  "vialidad::Bolivar::2026-12-05": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-05T21:39:52.159214+00:00",
+    "fecha_evento_temprana": "2026-12-05T18:16:25+00:00",
+    "municipio": null
+  },
+  "vialidad::Tachira::2026-12-05": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-05T21:40:17.688915+00:00",
+    "fecha_evento_temprana": "2026-12-05T18:16:25+00:00",
+    "municipio": "Bolívar"
   }
 }
