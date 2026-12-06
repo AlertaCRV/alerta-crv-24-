@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-05T21:40:33.359095+00:00",
+  "actualizado": "2026-12-06T19:12:35.829972+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-05T20:53:30+00:00"
+    "hasta": "2026-12-06T14:01:39+00:00"
   },
-  "total_eventos": 725,
+  "total_eventos": 726,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 59,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 271,
+    "orden_publico": 272,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 73,
@@ -86,16 +86,16 @@
     },
     {
       "estado": "Portuguesa",
-      "total": 46,
+      "total": 47,
       "confirmados": 6,
       "por_severidad": {
         "bajo": 12,
-        "medio": 17,
+        "medio": 18,
         "critico": 4,
         "alto": 12,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.18,
+      "indice_gravedad": 2.17,
       "severidad_mapa": "medio"
     },
     {
@@ -536,7 +536,7 @@
       "infraestructura_electrica": 1
     },
     "Portuguesa": {
-      "orden_publico": 23,
+      "orden_publico": 24,
       "inundacion": 7,
       "incendio": 1,
       "infraestructura_agua": 2,
@@ -584,7 +584,7 @@
   "por_severidad": {
     "alto": 171,
     "critico": 88,
-    "medio": 240,
+    "medio": 241,
     "bajo": 194,
     "sin_clasificar": 32
   },
@@ -630,7 +630,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 5
+      "2026-12": 6
     },
     "salud_publica": {
       "2026-07": 1,
