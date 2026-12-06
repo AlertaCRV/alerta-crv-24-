@@ -3,19 +3,35 @@
   "tipo": "general",
   "tipo_label": "Todas las categorías",
   "cerrado": false,
-  "generado": "2026-12-05T04:42:52.201770+00:00",
-  "actualizado_hasta": "2026-12-04T23:25:44.814332+00:00",
-  "total_eventos": 3,
+  "generado": "2026-12-06T02:49:41.990507+00:00",
+  "actualizado_hasta": "2026-12-05T21:40:17.688915+00:00",
+  "total_eventos": 8,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 140,
-    "actual": 3
+    "actual": 8
   },
-  "narrativa": "Durante el mes de diciembre de 2026 el Sistema de Monitoreo de Emergencias registró únicamente tres eventos, una cifra que contrasta marcadamente con los 140 eventos del mes anterior (2026‑11). Esta reducción significativa indica una disminución temporal de incidentes reportados en el territorio nacional.\n\nEl hecho más grave registrado fue el deslizamiento/derrumbe en la mina Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar, ocurrido el jueves 3 de diciembre. En el yacimiento aurífero a cielo abierto se produjeron dos muertes y un herido entre los mineros que laboraban en la extracción de arenas y rocas para la obtención de oro (El Pitazo).\n\nEl derrumbe provocó daños materiales considerables en la infraestructura de la mina, obligando a las autoridades a activar los protocolos de rescate y a coordinar la atención médica de los heridos. Las familias de las víctimas fueron notificadas y se inició una investigación para determinar las causas del colapso y prevenir futuros incidentes en la zona.\n\nA pesar de la baja cantidad de eventos, el monitoreo continuo sigue siendo prioritario para detectar y responder rápidamente a cualquier emergencia que pueda surgir, garantizando la seguridad de la población y la protección de los recursos naturales.",
+  "narrativa": "En el mes de diciembre de 2026 se registraron únicamente ocho eventos de emergencia, una disminución notable respecto a los 140 eventos registrados en el período anterior (noviembre de 2026) (140 evento(s) registrados entonces vs. 8 en este período). Esta reducción se observa pese a la persistencia de incidentes graves en distintas regiones del país.\n\nEl 3 de diciembre se produjo un derrumbe crítico en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes del estado Bolívar, que cobró la vida de dos mineros y dejó a otro herido (El Pitazo).\n\nEn el estado Lara, grupos chavistas agredieron una caravana de la líder opositora María Corina Machado mientras transitaba hacia Guanare, ocasionando daños en vidrios, retrovisores y carrocerías de varios vehículos, aunque no se reportaron lesionados (La Verdad (Zulia)).\n\nEn el municipio Bolívar, estado Táchira, se registraron dos incidentes viales de alta severidad. Primero, al mediodía, una colisión entre dos motocicletas frente a la urbanización Villa Bolívar dejó a una mujer de 34 años con traumatismo de rodilla derecha (Diario La Nacion (Tachira)). Cuatro horas después, una colisión entre un camión y una motocicleta en la avenida del mismo municipio provocó un traumatismo craneoencefálico leve en una mujer de 39 años y polilesiones en un niño de cuatro años (Diario La Nacion (Tachira)).",
   "fuentes": [
+    {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/frontera/cinco-lesionados-en-tres-colisiones-en-san-antonio/"
+    },
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/guayana-2/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/grupos-chavistas-agreden-caravana-de-machado-rumbo-a-guanare/"
+    },
+    {
+      "nombre": "Turimiquire (Sucre)",
+      "link": "https://turimiquire.net/2026/12/05/el-chavismo-ataco-y-dano-parte-de-la-iglesia-de-la-virgen-de-coromoto-en-guanare/"
+    },
+    {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/nacional/familiares-de-presos-politicos-protestan-para-exigir-liberaciones-en-navidad/"
     },
     {
       "nombre": "El Pitazo",
@@ -24,6 +40,10 @@
     {
       "nombre": "La Prensa de Lara",
       "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/machado-sobre-agresiones-en-guanare-son-los-estertores-de-un-regimen-que-se-extingue/"
     },
     {
       "nombre": "Portuguesa Reporta",
