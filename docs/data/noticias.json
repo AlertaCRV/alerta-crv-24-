@@ -11,6 +11,32 @@
     "fuentes": [
       {
         "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/",
+        "fecha": "2026-12-06T14:01:39+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-06T14:01:39+00:00",
+    "fecha_evento_temprana": "2026-12-06T14:01:39+00:00",
+    "fecha_deteccion": "2026-12-06T19:12:24.695127+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Portuguesa::2026-12-06",
+    "titulo": "Orden público en Municipio Guanare, Portuguesa",
+    "texto": "📌 Orden público en Municipio Guanare, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Guanare, Portuguesa\n🕒 Hecho reportado: 06/12/2026, 10:01 a.m.\n🔎 Detectado por el sistema: 06/12/2026, 3:12 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Portuguesa",
+    "municipio": "Guanare",
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
         "link": "https://laverdad.com/machado-sobre-agresiones-en-guanare-son-los-estertores-de-un-regimen-que-se-extingue/",
         "fecha": "2026-12-05T20:53:30+00:00"
       }
@@ -1314,61 +1340,5 @@
     "clave_dedup": "infraestructura_electrica::Tachira::2026-11-23",
     "titulo": "Falla eléctrica en Municipio Cárdenas, Tachira",
     "texto": "📌 Falla eléctrica en Municipio Cárdenas, Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Cárdenas, Tachira\n🕒 Hecho reportado: 23/11/2026, 1:00 a.m.\n🔎 Detectado por el sistema: 23/11/2026, 7:09 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/fallas-electricas-y-de-agua-grandes-preocupaciones-en-tachira/"
-  },
-  {
-    "tipo": "sismo",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Periodico de Monagas",
-        "link": "https://elperiodicodemonagas.com.ve/venezuela/sismo-de-magnitud-41-sacudio-este-domingo-a-falcon-y-lara/",
-        "fecha": "2026-11-22T14:16:39+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-22T14:16:39+00:00",
-    "fecha_evento_temprana": "2026-11-22T14:16:39+00:00",
-    "fecha_deteccion": "2026-11-22T16:27:26.814119+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "magnitud": 4.1,
-    "tambien_mencionado_en": [
-      "Lara"
-    ],
-    "clave_dedup": "sismo::Falcon::2026-11-22::mag4.1",
-    "titulo": "Sismo en Falcon",
-    "texto": "📌 Sismo en Falcon\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Falcon\n🕒 Hecho reportado: 22/11/2026, 10:16 a.m.\n🔎 Detectado por el sistema: 22/11/2026, 12:27 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Periodico de Monagas: https://elperiodicodemonagas.com.ve/venezuela/sismo-de-magnitud-41-sacudio-este-domingo-a-falcon-y-lara/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/sucesos/tres-heridos-deja-aparatoso-choque-y-vuelco-en-la-calle-66-con-avenida-19/",
-        "fecha": "2026-11-22T15:10:37+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-22T15:10:37+00:00",
-    "fecha_evento_temprana": "2026-11-22T15:10:37+00:00",
-    "fecha_deteccion": "2026-11-22T16:27:47.024368+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Zulia::2026-11-22",
-    "titulo": "Incidente vial en Zulia",
-    "texto": "📌 Incidente vial en Zulia\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Zulia\n🕒 Hecho reportado: 22/11/2026, 11:10 a.m.\n🔎 Detectado por el sistema: 22/11/2026, 12:27 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/sucesos/tres-heridos-deja-aparatoso-choque-y-vuelco-en-la-calle-66-con-avenida-19/"
   }
 ]
