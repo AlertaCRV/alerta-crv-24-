@@ -3,16 +3,28 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-12-05T04:42:57.026603+00:00",
-  "actualizado_hasta": "2026-12-02T09:10:47.134910+00:00",
-  "total_eventos": 2,
+  "generado": "2026-12-06T02:49:55.106465+00:00",
+  "actualizado_hasta": "2026-12-05T21:39:47.672140+00:00",
+  "total_eventos": 5,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 67,
-    "actual": 2
+    "actual": 5
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron solo dos eventos de orden público, una caída notable respecto a los 67 eventos del mes anterior (2026‑11) (Comparación con el período anterior). Esta reducción se observa en la escasa cantidad de protestas y tensiones reportadas durante el periodo.\n\nEn la capital, Caracas, trabajadores de los sectores salud, educación y universitario se concentraron el 1 de diciembre en la plaza de la ciudad y en la zona de la Cota Mil para exigir un aguinaldo de 960 dólares, la apertura de negociaciones de contratos colectivos y la salarización de bonificaciones (El Pitazo). La Policía Nacional Bolivariana (PNB) impidió que los manifestantes llegaran a la Asamblea Nacional, obstaculizando el ejercicio del derecho a la protesta (El Pitazo; Runrun.es). Asimismo, la jornada estuvo marcada por la denuncia de obstrucción policial mientras Santa Claus saludaba a los transeúntes en la Cota Mil (Runrun.es).\n\nEn el interior del país, en Acarigua, una nueva jornada de protesta se realizó también el 1 de diciembre, donde trabajadores de la administración pública reiteraron la exigencia de un aguinaldo equivalente a 960 dólares, la discusión de contratos colectivos y la incorporación de bonificaciones al salario (Portuguesa Reporta). La manifestación se desarrolló en el centro de la ciudad y formó parte de una serie de reclamos salariales a nivel nacional.\n\nPor otro lado, la Universidad de Los Andes (ULA), núcleo Táchira, vivió una escalada de tensión tras la suspensión provisional de la segunda vuelta electoral para el cargo de Vicerrector Decano, prevista para el 11 de diciembre de 2026 (La Prensa de Lara). La medida judicial generó protestas y confrontaciones dentro del campus universitario, incrementando la presión sobre las autoridades académicas.",
+  "narrativa": "En el mes de diciembre de 2026 se registraron únicamente 5 eventos de orden público, una caída drástica respecto a los 67 eventos del mes anterior (noviembre de 2026). Esta reducción se refleja en la menor cantidad de incidentes con daños materiales o personas lesionadas, aunque la tensión política continuó manifestándose en distintas regiones del país.\n\nEl hecho más grave ocurrió en el estado Lara, donde grupos chavistas agredieron la caravana que acompañaba a la líder opositora María Corina Machado en su paso hacia Guanare, Portuguesa. Los agresores golpearon vehículos con palos, piedras y las manos, dañando vidrios, retrovisores y carrocerías, aunque no se reportaron heridos (La Verdad (Zulia)).\n\nEn Guanare, la misma jornada estuvo marcada por el ataque a la Basícula Menor del Santuario Nacional Nuestra Señora de Coromoto, donde simpatizantes del chavismo ingresaron violentamente, subieron al altar y causaron daños en el interior del templo (Turimiquire (Sucre)). Posteriormente, Machado calificó los hechos como \"los estertores de un régimen que se extingue\" en un mensaje publicado en X, refiriéndose a los enfrentamientos entre simpatizantes chavistas y opositores (La Verdad (Zulia)).\n\nDurante el mismo período se registraron protestas sin daños materiales significativos: familiares de presos políticos manifestaron en Plaza Venezuela exigiendo liberaciones (Diario La Nacion (Tachira)); trabajadores de la salud, educación y sector universitario fueron impedidos por la PNB de llegar a la Asamblea Nacional para exigir mejoras salariales (El Pitazo); y manifestantes en Acarigua demandaron aguinaldos dignos y contratos colectivos (Portuguesa Reporta; Runrun.es). En la Universidad de Los Andes, núcleo Táchira, se vivió tensión por la suspensión de la segunda vuelta electoral, sin reportarse lesiones (La Prensa de Lara).",
   "fuentes": [
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/grupos-chavistas-agreden-caravana-de-machado-rumbo-a-guanare/"
+    },
+    {
+      "nombre": "Turimiquire (Sucre)",
+      "link": "https://turimiquire.net/2026/12/05/el-chavismo-ataco-y-dano-parte-de-la-iglesia-de-la-virgen-de-coromoto-en-guanare/"
+    },
+    {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/nacional/familiares-de-presos-politicos-protestan-para-exigir-liberaciones-en-navidad/"
+    },
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/"
@@ -20,6 +32,10 @@
     {
       "nombre": "La Prensa de Lara",
       "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/machado-sobre-agresiones-en-guanare-son-los-estertores-de-un-regimen-que-se-extingue/"
     },
     {
       "nombre": "Portuguesa Reporta",
