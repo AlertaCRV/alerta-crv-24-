@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "infraestructura_electrica",
+  "tipo_label": "Falla eléctrica",
+  "cerrado": false,
+  "generado": "2026-12-07T23:49:05.429911+00:00",
+  "actualizado_hasta": "2026-12-07T23:47:39.875832+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 12,
+    "actual": 1
+  },
+  "narrativa": "Durante el mes de diciembre de 2026 el Sistema de Monitoreo de Emergencias de la Cruz Roja Venezolana registró únicamente un evento de falla eléctrica, en contraste con los doce eventos que se habían documentado en el mes anterior (comparación con el período anterior: 12 evento(s) registrados entonces vs. 1 en este período).\\n\\nEl único incidente ocurrió en la capital del estado Miranda, Los Teques, el domingo 6 de diciembre, cuando dos hombres cayeron en una tanquilla de alcantarilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec (El Pitazo). Las víctimas fueron identificadas como Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años, y fallecieron de manera instantánea (El Pitazo).\\n\\nLa falla eléctrica fue calificada como de severidad crítica, ya que provocó la muerte de los dos ciudadanos y generó una interrupción del suministro eléctrico en la zona afectada (El Pitazo). Las autoridades locales, incluido el alcalde de Los Teques, responsabilizaron a la empresa eléctrica Corpoelec por la falta de medidas de seguridad en la obra de sustitución del transformador (El Pitazo).\\n\\nEste hecho singular constituye el único registro de daño material y pérdida humana por fallas eléctricas en el período analizado, lo que evidencia una reducción significativa en la frecuencia de este tipo de emergencias respecto al mes previo, aunque la gravedad del evento registrado sigue siendo alta (El Pitazo).",
+  "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/"
+    }
+  ]
+}

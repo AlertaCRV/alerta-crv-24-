@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "infraestructura_electrica",
+    "ubicacion": "Miranda",
+    "municipio": null,
+    "parroquia": "Los Teques",
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/",
+        "fecha": "2026-12-07T18:53:40+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-07T18:53:40+00:00",
+    "fecha_evento_temprana": "2026-12-07T18:53:40+00:00",
+    "fecha_deteccion": "2026-12-07T23:47:39.875832+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Miranda::2026-12-07",
+    "titulo": "Falla eléctrica en Parroquia Los Teques, Miranda",
+    "texto": "📌 Falla eléctrica en Parroquia Los Teques, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Los Teques, Miranda\n🕒 Hecho reportado: 07/12/2026, 2:53 p.m.\n🔎 Detectado por el sistema: 07/12/2026, 7:47 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Portuguesa",
     "municipio": "Guanare",
@@ -1205,140 +1231,5 @@
     "clave_dedup": "orden_publico::Yaracuy::2026-11-24",
     "titulo": "Orden público en Yaracuy",
     "texto": "📌 Orden público en Yaracuy\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Yaracuy\n🕒 Hecho reportado: 24/11/2026, 3:57 p.m.\n🔎 Detectado por el sistema: 24/11/2026, 10:31 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Yaracuy al Dia: https://yaracuyaldia.com/yaracuy/local/en-yaracuy-se-escucho-con-fuerza-la-exigencia-por-salarios-pensiones-y-aguinaldos-justos/?utm_source=rss&utm_medium=rss&utm_campaign=en-yaracuy-se-escucho-con-fuerza-la-exigencia-por-salarios-pensiones-y-aguinaldos-justos"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Portuguesa Reporta",
-        "link": "https://portuguesareporta.com/regionales/maestros-y-trabajadores-de-distintos-sectores-protestaron-en-guanare-como-antesala-a-jornada-nacional/?utm_source=rss&utm_medium=rss&utm_campaign=maestros-y-trabajadores-de-distintos-sectores-protestaron-en-guanare-como-antesala-a-jornada-nacional",
-        "fecha": "2026-11-23T19:26:55+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-23T19:26:55+00:00",
-    "fecha_evento_temprana": "2026-11-23T19:26:55+00:00",
-    "fecha_deteccion": "2026-11-23T22:41:53.897186+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-11-23",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 23/11/2026, 3:26 p.m.\n🔎 Detectado por el sistema: 23/11/2026, 6:41 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Portuguesa Reporta: https://portuguesareporta.com/regionales/maestros-y-trabajadores-de-distintos-sectores-protestaron-en-guanare-como-antesala-a-jornada-nacional/?utm_source=rss&utm_medium=rss&utm_campaign=maestros-y-trabajadores-de-distintos-sectores-protestaron-en-guanare-como-antesala-a-jornada-nacional"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": "Rio Seco",
-    "severidad": "medio",
-    "score": 1.2,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "Nuevo Dia (Falcon)",
-        "link": "https://nuevodia.com.ve/este-23-nov-pobladores-de-rio-seco-trancan-la-falcon-zulia-en-protesta/",
-        "fecha": "2026-11-23T18:50:09+00:00"
-      },
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/zulia/colapso-en-falcon-zulia-pescadores-trancan-la-via-tras-megaderrame-de-crudo/",
-        "fecha": "2026-11-23T21:17:49+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-23T21:17:49+00:00",
-    "fecha_evento_temprana": "2026-11-23T18:50:09+00:00",
-    "fecha_deteccion": "2026-11-23T22:42:26.978550+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Falcon::2026-11-23",
-    "titulo": "Orden público en Parroquia Rio Seco, Falcon",
-    "texto": "📌 Orden público en Parroquia Rio Seco, Falcon\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Rio Seco, Falcon\n🕒 Hecho reportado: 23/11/2026, 5:17 p.m.\n🔎 Detectado por el sistema: 23/11/2026, 6:42 p.m.\n📊 Fuentes independientes: 2 (score 1.2)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/este-23-nov-pobladores-de-rio-seco-trancan-la-falcon-zulia-en-protesta/\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/zulia/colapso-en-falcon-zulia-pescadores-trancan-la-via-tras-megaderrame-de-crudo/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Lara",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Yaracuy al Dia",
-        "link": "https://yaracuyaldia.com/sucesos/muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron/?utm_source=rss&utm_medium=rss&utm_campaign=muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron",
-        "fecha": "2026-11-23T21:03:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-23T21:03:00+00:00",
-    "fecha_evento_temprana": "2026-11-23T21:03:00+00:00",
-    "fecha_deteccion": "2026-11-23T22:42:31.465945+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Lara::2026-11-23",
-    "titulo": "Orden público en Lara",
-    "texto": "📌 Orden público en Lara\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Lara\n🕒 Hecho reportado: 23/11/2026, 5:03 p.m.\n🔎 Detectado por el sistema: 23/11/2026, 6:42 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Yaracuy al Dia: https://yaracuyaldia.com/sucesos/muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron/?utm_source=rss&utm_medium=rss&utm_campaign=muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Yaracuy",
-    "municipio": "Peña",
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Yaracuy al Dia",
-        "link": "https://yaracuyaldia.com/sucesos/muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron/?utm_source=rss&utm_medium=rss&utm_campaign=muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron",
-        "fecha": "2026-11-23T21:03:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-23T21:03:00+00:00",
-    "fecha_evento_temprana": "2026-11-23T21:03:00+00:00",
-    "fecha_deteccion": "2026-11-23T22:42:56.889352+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Yaracuy::2026-11-23",
-    "titulo": "Orden público en Municipio Peña, Yaracuy",
-    "texto": "📌 Orden público en Municipio Peña, Yaracuy\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Peña, Yaracuy\n🕒 Hecho reportado: 23/11/2026, 5:03 p.m.\n🔎 Detectado por el sistema: 23/11/2026, 6:42 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Yaracuy al Dia: https://yaracuyaldia.com/sucesos/muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron/?utm_source=rss&utm_medium=rss&utm_campaign=muere-mujer-que-habia-resultado-herida-tras-balacera-en-su-casa-su-hijo-y-esposo-tambien-fallecieron"
-  },
-  {
-    "tipo": "infraestructura_electrica",
-    "ubicacion": "Tachira",
-    "municipio": "Cárdenas",
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/frontera/fallas-electricas-y-de-agua-grandes-preocupaciones-en-tachira/",
-        "fecha": "2026-11-23T05:00:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-23T05:00:00+00:00",
-    "fecha_evento_temprana": "2026-11-23T05:00:00+00:00",
-    "fecha_deteccion": "2026-11-23T11:09:30.805922+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "infraestructura_electrica::Tachira::2026-11-23",
-    "titulo": "Falla eléctrica en Municipio Cárdenas, Tachira",
-    "texto": "📌 Falla eléctrica en Municipio Cárdenas, Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Cárdenas, Tachira\n🕒 Hecho reportado: 23/11/2026, 1:00 a.m.\n🔎 Detectado por el sistema: 23/11/2026, 7:09 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/fallas-electricas-y-de-agua-grandes-preocupaciones-en-tachira/"
   }
 ]
