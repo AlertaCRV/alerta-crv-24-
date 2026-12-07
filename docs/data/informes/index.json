@@ -17,6 +17,14 @@
   },
   {
     "periodo": "2026-12",
+    "tipo": "infraestructura_electrica",
+    "tipo_label": "Falla eléctrica",
+    "cerrado": false,
+    "generado": "2026-12-07T23:49:05.429911+00:00",
+    "total_eventos": 1
+  },
+  {
+    "periodo": "2026-12",
     "tipo": "general",
     "tipo_label": "Todas las categorías",
     "cerrado": false,
