@@ -3,15 +3,15 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-12-06T02:49:55.106465+00:00",
-  "actualizado_hasta": "2026-12-05T21:39:47.672140+00:00",
-  "total_eventos": 5,
+  "generado": "2026-12-07T01:22:41.982060+00:00",
+  "actualizado_hasta": "2026-12-06T19:12:24.695127+00:00",
+  "total_eventos": 6,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 67,
-    "actual": 5
+    "actual": 6
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron únicamente 5 eventos de orden público, una caída drástica respecto a los 67 eventos del mes anterior (noviembre de 2026). Esta reducción se refleja en la menor cantidad de incidentes con daños materiales o personas lesionadas, aunque la tensión política continuó manifestándose en distintas regiones del país.\n\nEl hecho más grave ocurrió en el estado Lara, donde grupos chavistas agredieron la caravana que acompañaba a la líder opositora María Corina Machado en su paso hacia Guanare, Portuguesa. Los agresores golpearon vehículos con palos, piedras y las manos, dañando vidrios, retrovisores y carrocerías, aunque no se reportaron heridos (La Verdad (Zulia)).\n\nEn Guanare, la misma jornada estuvo marcada por el ataque a la Basícula Menor del Santuario Nacional Nuestra Señora de Coromoto, donde simpatizantes del chavismo ingresaron violentamente, subieron al altar y causaron daños en el interior del templo (Turimiquire (Sucre)). Posteriormente, Machado calificó los hechos como \"los estertores de un régimen que se extingue\" en un mensaje publicado en X, refiriéndose a los enfrentamientos entre simpatizantes chavistas y opositores (La Verdad (Zulia)).\n\nDurante el mismo período se registraron protestas sin daños materiales significativos: familiares de presos políticos manifestaron en Plaza Venezuela exigiendo liberaciones (Diario La Nacion (Tachira)); trabajadores de la salud, educación y sector universitario fueron impedidos por la PNB de llegar a la Asamblea Nacional para exigir mejoras salariales (El Pitazo); y manifestantes en Acarigua demandaron aguinaldos dignos y contratos colectivos (Portuguesa Reporta; Runrun.es). En la Universidad de Los Andes, núcleo Táchira, se vivió tensión por la suspensión de la segunda vuelta electoral, sin reportarse lesiones (La Prensa de Lara).",
+  "narrativa": "En el mes de diciembre de 2026 se registraron sólo 6 eventos de orden público, una notable reducción frente a los 67 eventos del mes anterior (2026‑11). Esta disminución se refleja en la menor cantidad de incidentes reportados, aunque los hechos ocurridos mantuvieron una alta relevancia por la gravedad de los daños y la participación de actores políticos.\n\nEl evento más destacado fue la agresión a la caravana de la líder opositora María Corina Machado en la salida del estado Lara. Un grupo de simpatizantes del chavismo, armados con palos y piedras, bloqueó la vía en un peaje y golpeó varios vehículos, dañando vidrios, retrovisores y carrocerías, sin que se registraran heridos (La Verdad (Zulia)). La severidad del hecho fue catalogada como alta.\n\nEn Guanare, estado Portuguesa, simpatizantes del chavismo irrumpieron con violencia en la Basílica Menor Santuario Nacional Nuestra Señora de Coromoto, dañando parte del altar y enfrentándose con los fieles que asistían a la misa en honor a la Virgen de Coromoto (Turimiquire). Este ataque se produjo horas después de la agresión a la caravana de Machado en Lara y generó un nuevo episodio de confrontación política.\n\nDurante el mismo periodo se registraron diversas protestas ciudadanas. El 5 de diciembre, familiares de presos políticos desplegaron una pancarta de seis metros en Plaza Venezuela, Caracas, exigiendo la liberación de los detenidos y proclamando “Navidad sin presos políticos” (Diario La Nacion (Tachira)). El 1 de diciembre, trabajadores de los sectores salud, educación y universitario se concentraron en la Plaza Caracas, pero la Policía Nacional Bolivariana les impidió avanzar hacia la Asamblea Nacional para demandar un aguinaldo de 960 dólares y la apertura de negociaciones de contratos colectivos (El Pitazo; Runrun.es). En Acarigua, empleados de la administración pública realizaron una marcha para reclamar el mismo aguinaldo y mejoras salariales (Portuguesa Reporta).",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
@@ -36,6 +36,10 @@
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/machado-sobre-agresiones-en-guanare-son-los-estertores-de-un-regimen-que-se-extingue/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/"
     },
     {
       "nombre": "Portuguesa Reporta",
