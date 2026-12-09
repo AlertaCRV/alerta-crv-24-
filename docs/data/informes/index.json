@@ -4,7 +4,7 @@
     "tipo": "vialidad",
     "tipo_label": "Incidente vial",
     "cerrado": false,
-    "generado": "2026-12-08T08:46:12.655267+00:00",
+    "generado": "2026-12-09T05:34:21.983712+00:00",
     "total_eventos": 2
   },
   {
@@ -20,7 +20,15 @@
     "tipo": "infraestructura_electrica",
     "tipo_label": "Falla eléctrica",
     "cerrado": false,
-    "generado": "2026-12-08T08:45:40.586228+00:00",
+    "generado": "2026-12-09T05:33:49.824520+00:00",
+    "total_eventos": 1
+  },
+  {
+    "periodo": "2026-12",
+    "tipo": "incendio",
+    "tipo_label": "Incendio",
+    "cerrado": false,
+    "generado": "2026-12-09T05:33:37.388336+00:00",
     "total_eventos": 1
   },
   {
@@ -36,7 +44,7 @@
     "tipo": "deslizamiento",
     "tipo_label": "Deslizamiento/Derrumbe",
     "cerrado": false,
-    "generado": "2026-12-08T08:45:08.550852+00:00",
+    "generado": "2026-12-09T05:32:57.307033+00:00",
     "total_eventos": 1
   },
   {
