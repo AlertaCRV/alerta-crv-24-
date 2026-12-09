@@ -3,15 +3,15 @@
   "tipo": "general",
   "tipo_label": "Todas las categorías",
   "cerrado": false,
-  "generado": "2026-12-08T08:45:35.273853+00:00",
-  "actualizado_hasta": "2026-12-07T23:47:39.875832+00:00",
-  "total_eventos": 10,
+  "generado": "2026-12-09T19:24:41.699737+00:00",
+  "actualizado_hasta": "2026-12-09T19:22:37.191094+00:00",
+  "total_eventos": 13,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 140,
-    "actual": 10
+    "actual": 13
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron únicamente diez eventos de emergencia, una reducción notable respecto a los 140 eventos del mes anterior (140 evento(s) registrados entonces vs. 10 en este período). Este descenso se refleja en la menor cantidad de incidentes reportados en distintas regiones del país.\n\nEl 3 de diciembre ocurrió un derrumbe en la mina Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar, donde fallecieron dos mineros y otro resultó herido (El Pitazo). La gravedad del suceso fue catalogada como crítica.\n\nEn el estado Lara, grupos chavistas agredieron una caravana de la líder opositora María Corina Machado mientras transitaba hacia Guanare, provocando daños en vidrios, retrovisores y carrocerías de varios vehículos, sin que se reportaran lesionados (La Verdad (Zulia)). La acción fue considerada un caso de orden público de alta severidad.\n\nEn el municipio Bolívar, del estado Táchira, se registraron tres colisiones de tránsito el 4 y 5 de diciembre que dejaron cinco lesionados, entre ellos tres menores; una mujer de 34 años sufrió traumatismo de rodilla, otra mujer de 39 años presentó traumatismo craneoencefálico leve y un niño de cuatro años sufrió polilesiones (Diario La Nacion (Tachira)). Estas colisiones constituyen incidentes viales tanto en la localidad de Bolívar como en el estado Táchira, ambos catalogados con alta severidad.\n\nEn Miranda, la noche del 6 de diciembre dos hombres fallecieron al caer en una alcantarilla electrificada en la calle Miquilén de Los Teques, tras la sustitución de un transformador por parte de Corpoelec; el accidente se debió a una falla eléctrica y se calificó como crítico (El Pitazo).",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron 13 eventos de emergencia, una reducción notable respecto a los 140 eventos del mes anterior (2026‑11). Esta disminución se refleja en la menor cantidad de incidentes reportados, aunque varios de ellos presentaron alta gravedad y consecuencias fatales.\n\nEl 3 de diciembre ocurrió un derrumbe en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar, donde fallecieron dos mineros y otro resultó herido (El Pitazo). Este suceso, catalogado con severidad crítica, generó una respuesta inmediata de las autoridades locales y de la Cruz Roja Venezolana para atender a los damnificados.\n\nEn el estado Lara, grupos chavistas agredieron la caravana de la líder opositora María Corina Machado mientras transitaba hacia Guanare, provocando daños en vidrios, retrovisores y carrocerías de varios vehículos, aunque no se reportaron lesionados (La Verdad (Zulia)). La agresión se dio en un tramo de salida del estado Lara, donde los manifestantes aprovecharon un peaje para atacar la caravana.\n\nEn el municipio Bolívar, del estado Táchira, se registraron tres colisiones de tránsito el 4 y 5 de diciembre en San Antonio, que dejaron cinco lesionados, entre ellos tres menores. Una mujer de 34 años sufrió traumatismo de rodilla en una colisión de dos motos; una mujer de 39 años y un niño de cuatro presentaron traumatismo craneoencefálico leve y polilesiones en una colisión entre camión y moto (Diario La Nacion (Tachira)). Estos incidentes, de severidad alta, fueron atendidos por los servicios de emergencia y la Cruz Roja.\n\nEn Miranda, una falla eléctrica provocó la caída de dos hombres en una tanquilla inundada y energizada en la calle Miquilén de Los Teques, resultando en su muerte instantánea (El Pitazo). La autoridad municipal responsabilizó a Corpoelec por la sustitución del transformador que originó la falla, calificando el hecho como crítico.\n\nFinalmente, en la carretera nacional Morón‑Coro, a la altura del sector La Soledad, se produjo un accidente múltiple que involucró tres vehículos y dejó dos fallecidos, además de varios lesionados (Notiapure). El siniestro, de severidad crítica, generó una rápida intervención de los equipos de rescate y la Cruz Roja para la atención de los heridos.",
   "fuentes": [
     {
       "nombre": "Diario La Nacion (Tachira)",
@@ -30,6 +30,10 @@
       "link": "https://laverdad.com/grupos-chavistas-agreden-caravana-de-machado-rumbo-a-guanare/"
     },
     {
+      "nombre": "Notiapure",
+      "link": "https://notiapure.com.ve/sucesos/accidente-en-la-coro-moron-deja-dos-fallecidos/"
+    },
+    {
       "nombre": "Turimiquire (Sucre)",
       "link": "https://turimiquire.net/2026/12/05/el-chavismo-ataco-y-dano-parte-de-la-iglesia-de-la-virgen-de-coromoto-en-guanare/"
     },
@@ -40,6 +44,10 @@
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/gran-caracas/caracas-trabajadores-cierran-autopista-en-reclamo-por-salarios-y-aguinaldos-advierten-que-inicio-de-clases-comprometido/"
     },
     {
       "nombre": "La Prensa de Lara",
@@ -56,6 +64,10 @@
     {
       "nombre": "Portuguesa Reporta",
       "link": "https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales"
+    },
+    {
+      "nombre": "Portuguesa Reporta",
+      "link": "https://portuguesareporta.com/principales/detenciones-en-bolivar-y-citaciones-en-portuguesa-sntp-denuncia-continuidad-del-patron-de-persecucion-e-intimidacion/?utm_source=rss&utm_medium=rss&utm_campaign=detenciones-en-bolivar-y-citaciones-en-portuguesa-sntp-denuncia-continuidad-del-patron-de-persecucion-e-intimidacion"
     },
     {
       "nombre": "Runrun.es",

@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-09T05:32:03.591183+00:00",
+  "actualizado": "2026-12-09T19:23:33.790129+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-09T00:12:55+00:00"
+    "hasta": "2026-12-09T18:50:02+00:00"
   },
-  "total_eventos": 729,
+  "total_eventos": 730,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 60,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 273,
+    "orden_publico": 274,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 74,
@@ -249,6 +249,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "La Guaira",
+      "total": 17,
+      "confirmados": 0,
+      "por_severidad": {
+        "medio": 4,
+        "sin_clasificar": 1,
+        "alto": 7,
+        "bajo": 2,
+        "critico": 3
+      },
+      "indice_gravedad": 2.69,
+      "severidad_mapa": "alto"
+    },
+    {
       "estado": "Sucre",
       "total": 16,
       "confirmados": 0,
@@ -259,20 +273,6 @@
       },
       "indice_gravedad": 1.56,
       "severidad_mapa": "bajo"
-    },
-    {
-      "estado": "La Guaira",
-      "total": 16,
-      "confirmados": 0,
-      "por_severidad": {
-        "medio": 3,
-        "sin_clasificar": 1,
-        "alto": 7,
-        "bajo": 2,
-        "critico": 3
-      },
-      "indice_gravedad": 2.73,
-      "severidad_mapa": "alto"
     },
     {
       "estado": "Nueva Esparta",
@@ -571,7 +571,7 @@
       "deslizamiento": 8,
       "inundacion": 3,
       "sismo": 1,
-      "orden_publico": 2,
+      "orden_publico": 3,
       "crisis_migratoria": 2
     },
     "Amazonas": {
@@ -584,7 +584,7 @@
   "por_severidad": {
     "alto": 171,
     "critico": 90,
-    "medio": 242,
+    "medio": 243,
     "bajo": 194,
     "sin_clasificar": 32
   },
@@ -631,7 +631,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 7
+      "2026-12": 8
     },
     "salud_publica": {
       "2026-07": 1,
