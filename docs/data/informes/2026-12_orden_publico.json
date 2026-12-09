@@ -3,15 +3,15 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-12-08T21:00:59.174355+00:00",
-  "actualizado_hasta": "2026-12-06T19:12:24.695127+00:00",
-  "total_eventos": 6,
+  "generado": "2026-12-09T19:25:08.553229+00:00",
+  "actualizado_hasta": "2026-12-09T19:22:37.191094+00:00",
+  "total_eventos": 8,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 67,
-    "actual": 6
+    "actual": 8
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron sólo seis eventos de orden público, una notable reducción frente a los 67 eventos del mes anterior (noviembre de 2026). Esta disminución refleja una menor frecuencia de incidentes violentos, aunque los hechos ocurridos mantuvieron relevancia por la gravedad de los daños materiales.\n\nEl episodio más destacado ocurrió en el estado Lara, donde simpatizantes del chavismo agredieron la caravana que acompañaba a la líder opositora María Corina Machado en su paso hacia Guanare, Portuguesa. Los agresores golpearon vehículos con palos, piedras y las manos, dañando vidrios, retrovisores y carrocerías, aunque no se reportaron personas lesionadas (La Verdad (Zulia)).\n\nEn Guanare, capital del estado Portuguesa, grupos chavistas atacaron la Basílica Menor Santuario Nacional Nuestra Señora de la Virgen de Coromoto, subiendo al altar y provocando daños en la estructura del templo. El obispo Owaldo Araque solicitó restablecer el orden, y se constató que la violencia había comenzado horas antes con el asalto a la caravana de Machado en Lara (Turimiquire (Sucre)).\n\nOtros incidentes de orden público incluyeron una protesta de familiares de presos políticos en la Plaza Venezuela, Caracas, donde se exhibió una pancarta de seis metros exigiendo la liberación de los detenidos (Diario La Nacion (Tachira)). Asimismo, trabajadores de la salud, educación y sector universitario se concentraron en la Plaza Caracas el 1 de diciembre para demandar mejoras salariales, pero fueron impedidos por la Policía Nacional Bolivariana (El Pitazo). En la Universidad de Los Andes, núcleo Táchira, se registró tensión y protestas tras la suspensión de la segunda vuelta electoral de la Vicerrectoría (La Prensa de Lara). Finalmente, en Acarigua, trabajadores de la administración pública protestaron por aguinaldos dignos y la negociación de contratos colectivos, sin que se reportaran incidentes de violencia (Portuguesa Reporta; Runrun.es).",
+  "narrativa": "En el mes de diciembre de 2026 se registraron ocho eventos de orden público, una notable disminución frente a los 67 eventos del mes anterior (noviembre de 2026) (Comparación con el período anterior). Esta reducción se refleja en la menor cantidad de incidentes reportados a lo largo del país, aunque persisten episodios de violencia y protestas que afectan a distintas regiones.\n\nEn el estado Lara, una caravana que acompañaba a la líder opositora María Corina Machado fue agredida por simpatizantes del chavismo al salir del estado, en un tramo donde se aprovechó un peaje para atacar los vehículos con palos, piedras y las manos, provocando daños en vidrios, retrovisores y carrocerías, sin que se registraran heridos (La Verdad). Este hecho se calificó como de alta severidad dentro de la categoría de orden público.\n\nEn Guanare, estado Portuguesa, simpatizantes del chavismo irrumpieron violentamente en la Basílica Menor Santuario Nacional Nuestra Señora de la Virgen de Coromoto, subiendo al altar y generando enfrentamientos con los fieles; el ataque dejó daños materiales en el interior del templo (Turimiquire). Horas antes, los mismos grupos habían agredido la caravana de Machado en Lara, reforzando la cadena de incidentes vinculados a la campaña de la oposición.\n\nEn la capital, Caracas, familiares de presos políticos realizaron una protesta en la Plaza Venezuela, desplegando una pancarta de seis metros que exigía la liberación de los detenidos y reclamaba el cumplimiento de las promesas de excarcelación anunciadas por la presidenta interina Delcy Rodríguez (Diario La Nacion). Los manifestantes corearon consignas de libertad y denunciaron la falta de avances en la situación de los presos.\n\nTrabajadores de los sectores salud, educación y universitario también se movilizaron en Caracas, impidiendo su acceso a la Asamblea Nacional y cerrando la autopista Francisco Fajardo para exigir un aguinaldo de 960 dólares, la apertura de negociaciones de contratos colectivos y la regularización de bonos salariales (El Pitazo). En Acarigua, estado Portuguesa, se realizó una protesta similar, con demandas de aguinaldos y mejoras salariales, reiterando la presión sobre el gobierno para atender sus reclamos (Portuguesa Reporta).\n\nPor último, en la Universidad de Los Andes, núcleo Táchira, se registró tensión y protestas tras la suspensión provisional de la segunda vuelta electoral para el cargo de Vicerrector Decano, generando enfrentamientos entre estudiantes y autoridades universitarias (La Prensa de Lara).",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
@@ -30,6 +30,10 @@
       "link": "https://elpitazo.net/gran-caracas-2/pnb-impiden-que-trabajadores-lleguen-a-la-asamblea-nacional-a-exigir-mejoras-salariales/"
     },
     {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/gran-caracas/caracas-trabajadores-cierran-autopista-en-reclamo-por-salarios-y-aguinaldos-advierten-que-inicio-de-clases-comprometido/"
+    },
+    {
       "nombre": "La Prensa de Lara",
       "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
     },
@@ -44,6 +48,10 @@
     {
       "nombre": "Portuguesa Reporta",
       "link": "https://portuguesareporta.com/principales/para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales/?utm_source=rss&utm_medium=rss&utm_campaign=para-los-trabajadores-de-la-administracion-publica-no-hay-navidad-feliz-protestan-en-acarigua-por-aguinaldos-y-mejoras-salariales"
+    },
+    {
+      "nombre": "Portuguesa Reporta",
+      "link": "https://portuguesareporta.com/principales/detenciones-en-bolivar-y-citaciones-en-portuguesa-sntp-denuncia-continuidad-del-patron-de-persecucion-e-intimidacion/?utm_source=rss&utm_medium=rss&utm_campaign=detenciones-en-bolivar-y-citaciones-en-portuguesa-sntp-denuncia-continuidad-del-patron-de-persecucion-e-intimidacion"
     },
     {
       "nombre": "Runrun.es",

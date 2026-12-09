@@ -1,11 +1,4 @@
 {
-  "orden_publico::Portuguesa::2026-12-06": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-06T19:12:24.695127+00:00",
-    "fecha_evento_temprana": "2026-12-06T14:01:39+00:00",
-    "municipio": "Guanare"
-  },
   "infraestructura_electrica::Miranda::2026-12-07": {
     "severidad": "critico",
     "confirmado": false,
@@ -26,5 +19,12 @@
     "fecha_deteccion": "2026-12-09T05:31:50.078794+00:00",
     "fecha_evento_temprana": "2026-12-08T23:00:57+00:00",
     "municipio": "Silva"
+  },
+  "orden_publico::La Guaira::2026-12-09": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-09T19:22:37.191094+00:00",
+    "fecha_evento_temprana": "2026-12-09T18:50:02+00:00",
+    "municipio": null
   }
 }
