@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T01:56:29.656295+00:00",
+  "actualizado": "2026-12-11T17:53:32.044366+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-10T22:07:45+00:00"
+    "hasta": "2026-12-11T15:22:14+00:00"
   },
-  "total_eventos": 732,
+  "total_eventos": 733,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -23,7 +23,7 @@
     "infraestructura_agua": 29,
     "accidente_transporte": 4,
     "derrame_petrolero": 8,
-    "ataque_armado": 9,
+    "ataque_armado": 10,
     "emergencia_metro": 2,
     "motin_carcelario": 1
   },
@@ -250,16 +250,16 @@
     },
     {
       "estado": "La Guaira",
-      "total": 17,
+      "total": 18,
       "confirmados": 0,
       "por_severidad": {
         "medio": 4,
         "sin_clasificar": 1,
         "alto": 7,
         "bajo": 2,
-        "critico": 3
+        "critico": 4
       },
-      "indice_gravedad": 2.69,
+      "indice_gravedad": 2.76,
       "severidad_mapa": "alto"
     },
     {
@@ -572,7 +572,8 @@
       "inundacion": 3,
       "sismo": 1,
       "orden_publico": 3,
-      "crisis_migratoria": 2
+      "crisis_migratoria": 2,
+      "ataque_armado": 1
     },
     "Amazonas": {
       "salud_publica": 1,
@@ -583,7 +584,7 @@
   },
   "por_severidad": {
     "alto": 171,
-    "critico": 90,
+    "critico": 91,
     "medio": 243,
     "bajo": 196,
     "sin_clasificar": 32
@@ -697,7 +698,8 @@
     "ataque_armado": {
       "2026-08": 1,
       "2026-10": 7,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 1
     },
     "emergencia_metro": {
       "2026-08": 1,
