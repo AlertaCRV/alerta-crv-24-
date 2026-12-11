@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-09T19:23:33.790129+00:00",
+  "actualizado": "2026-12-11T01:56:29.656295+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-09T18:50:02+00:00"
+    "hasta": "2026-12-10T22:07:45+00:00"
   },
-  "total_eventos": 730,
+  "total_eventos": 732,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 60,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 274,
+    "orden_publico": 275,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 74,
     "vialidad": 39,
-    "sismo": 9,
+    "sismo": 10,
     "escasez_combustible": 2,
     "sequia": 6,
     "explosion": 2,
@@ -30,16 +30,16 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 111,
+      "total": 112,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 32,
-        "bajo": 36,
+        "bajo": 37,
         "critico": 15,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.15,
+      "indice_gravedad": 2.14,
       "severidad_mapa": "medio"
     },
     {
@@ -99,6 +99,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Miranda",
+      "total": 40,
+      "confirmados": 5,
+      "por_severidad": {
+        "alto": 8,
+        "medio": 12,
+        "critico": 6,
+        "bajo": 13,
+        "sin_clasificar": 1
+      },
+      "indice_gravedad": 2.18,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Barinas",
       "total": 39,
       "confirmados": 3,
@@ -110,20 +124,6 @@
         "sin_clasificar": 1
       },
       "indice_gravedad": 2.05,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Miranda",
-      "total": 39,
-      "confirmados": 5,
-      "por_severidad": {
-        "alto": 8,
-        "medio": 12,
-        "critico": 6,
-        "bajo": 12,
-        "sin_clasificar": 1
-      },
-      "indice_gravedad": 2.21,
       "severidad_mapa": "medio"
     },
     {
@@ -400,7 +400,7 @@
       "vialidad": 7,
       "infraestructura_electrica": 9,
       "colapso_estructural": 1,
-      "sismo": 1,
+      "sismo": 2,
       "emergencia_metro": 2,
       "crisis_migratoria": 1,
       "salud_publica": 2,
@@ -479,7 +479,7 @@
       "explosion": 1,
       "inundacion": 6,
       "deslizamiento": 1,
-      "orden_publico": 18,
+      "orden_publico": 19,
       "infraestructura_agua": 2
     },
     "Nueva Esparta": {
@@ -585,7 +585,7 @@
     "alto": 171,
     "critico": 90,
     "medio": 243,
-    "bajo": 194,
+    "bajo": 196,
     "sin_clasificar": 32
   },
   "serie_mensual_por_tipo": {
@@ -631,7 +631,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 8
+      "2026-12": 9
     },
     "salud_publica": {
       "2026-07": 1,
@@ -665,7 +665,8 @@
       "2026-08": 5,
       "2026-09": 2,
       "2026-10": 1,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 1
     },
     "escasez_combustible": {
       "2026-08": 1,
