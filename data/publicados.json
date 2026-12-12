@@ -1,18 +1,4 @@
 {
-  "orden_publico::Bolivar::2026-12-09": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-09T05:30:34.178115+00:00",
-    "fecha_evento_temprana": "2026-12-09T00:12:55+00:00",
-    "municipio": null
-  },
-  "incendio::Falcon::2026-12-08": {
-    "severidad": "critico",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-09T05:31:50.078794+00:00",
-    "fecha_evento_temprana": "2026-12-08T23:00:57+00:00",
-    "municipio": "Silva"
-  },
   "orden_publico::La Guaira::2026-12-09": {
     "severidad": "medio",
     "confirmado": false,
