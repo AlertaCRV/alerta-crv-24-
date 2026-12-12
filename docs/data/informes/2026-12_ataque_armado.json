@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "ataque_armado",
+  "tipo_label": "Ataque armado",
+  "cerrado": false,
+  "generado": "2026-12-12T09:01:56.019638+00:00",
+  "actualizado_hasta": "2026-12-11T17:52:03.780591+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 1,
+    "actual": 1
+  },
+  "narrativa": "Durante el mes de diciembre de 2026 la Cruz Roja Venezolana registró un total de un evento de ataque armado, cifra que se mantiene idéntica al registrado en el mes anterior (noviembre de 2026), donde también se había contabilizado un solo incidente.\n\nEl único hecho de esta categoría ocurrió en La Guaira, donde se reportó un ataque armado de severidad crítica que provocó daños materiales y dejó heridos y víctimas fatales (La Verdad (Zulia)).\n\nNo se identificaron otros incidentes de naturaleza armada en el territorio nacional durante el mismo período, lo que indica una estabilidad relativa en la frecuencia de este tipo de eventos en comparación con el mes previo.\n\nEl monitoreo continuo de la Cruz Roja seguirá enfocándose en la detección temprana y la respuesta rápida ante cualquier nuevo episodio de violencia, con el objetivo de mitigar sus efectos sobre la población y la infraestructura afectada.",
+  "fuentes": [
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/"
+    }
+  ]
+}
