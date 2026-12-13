@@ -3,15 +3,15 @@
   "tipo": "general",
   "tipo_label": "Todas las categorías",
   "cerrado": false,
-  "generado": "2026-12-09T19:24:41.699737+00:00",
-  "actualizado_hasta": "2026-12-09T19:22:37.191094+00:00",
-  "total_eventos": 13,
+  "generado": "2026-12-13T14:25:43.987749+00:00",
+  "actualizado_hasta": "2026-12-11T17:52:03.780591+00:00",
+  "total_eventos": 16,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 140,
-    "actual": 13
+    "actual": 16
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron 13 eventos de emergencia, una reducción notable respecto a los 140 eventos del mes anterior (2026‑11). Esta disminución se refleja en la menor cantidad de incidentes reportados, aunque varios de ellos presentaron alta gravedad y consecuencias fatales.\n\nEl 3 de diciembre ocurrió un derrumbe en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar, donde fallecieron dos mineros y otro resultó herido (El Pitazo). Este suceso, catalogado con severidad crítica, generó una respuesta inmediata de las autoridades locales y de la Cruz Roja Venezolana para atender a los damnificados.\n\nEn el estado Lara, grupos chavistas agredieron la caravana de la líder opositora María Corina Machado mientras transitaba hacia Guanare, provocando daños en vidrios, retrovisores y carrocerías de varios vehículos, aunque no se reportaron lesionados (La Verdad (Zulia)). La agresión se dio en un tramo de salida del estado Lara, donde los manifestantes aprovecharon un peaje para atacar la caravana.\n\nEn el municipio Bolívar, del estado Táchira, se registraron tres colisiones de tránsito el 4 y 5 de diciembre en San Antonio, que dejaron cinco lesionados, entre ellos tres menores. Una mujer de 34 años sufrió traumatismo de rodilla en una colisión de dos motos; una mujer de 39 años y un niño de cuatro presentaron traumatismo craneoencefálico leve y polilesiones en una colisión entre camión y moto (Diario La Nacion (Tachira)). Estos incidentes, de severidad alta, fueron atendidos por los servicios de emergencia y la Cruz Roja.\n\nEn Miranda, una falla eléctrica provocó la caída de dos hombres en una tanquilla inundada y energizada en la calle Miquilén de Los Teques, resultando en su muerte instantánea (El Pitazo). La autoridad municipal responsabilizó a Corpoelec por la sustitución del transformador que originó la falla, calificando el hecho como crítico.\n\nFinalmente, en la carretera nacional Morón‑Coro, a la altura del sector La Soledad, se produjo un accidente múltiple que involucró tres vehículos y dejó dos fallecidos, además de varios lesionados (Notiapure). El siniestro, de severidad crítica, generó una rápida intervención de los equipos de rescate y la Cruz Roja para la atención de los heridos.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron 16 eventos de emergencia, una notable disminución respecto a los 140 registrados en noviembre del mismo año (140 evento(s) registrados entonces vs. 16 en este período). La variación refleja una reducción en la cantidad total de incidentes, aunque varios de los casos reportados presentaron alta gravedad y consecuencias fatales.\n\nEl 3 de diciembre se produjo un derrumbe crítico en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes del estado Bolívar, donde fallecieron dos mineros y otro resultó herido (El Pitazo). Ese mismo día, en el municipio Bolívar del estado Táchira, se registraron tres colisiones de tránsito que dejaron cinco lesionados, entre ellos tres menores, como consecuencia de choques entre motos, camiones y otros vehículos en la zona de San Antonio (Diario La Nacion (Tachira)).\n\nEn el estado Lara, grupos chavistas agredieron una caravana política en un tramo de salida del estado, ocasionando daños materiales en vidrios, retrovisores y carrocerías de los vehículos, sin que se reportaran heridos (La Verdad (Zulia)).\n\nUna falla eléctrica de carácter crítico se desencadenó en Los Teques, capital del estado Miranda, cuando dos hombres cayeron en una alcantarilla electrificada tras la sustitución de un transformador por parte de Corpoelec, provocando su muerte instantánea (El Pitazo).\n\nEn el estado Falcón, un accidente múltiple en la carretera nacional Morón‑Coro, a la altura del sector La Soledad, provocó la combustión de tres vehículos y dejó dos fallecidos, además de varios lesionados (Notiapure). Finalmente, en el estado La Guaira se registró un ataque armado contra civiles, catalogado como crítico por la gravedad de los hechos (La Verdad (Zulia)).",
   "fuentes": [
     {
       "nombre": "Diario La Nacion (Tachira)",
@@ -28,6 +28,10 @@
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/grupos-chavistas-agreden-caravana-de-machado-rumbo-a-guanare/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/"
     },
     {
       "nombre": "Notiapure",
@@ -54,12 +58,24 @@
       "link": "https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
     },
     {
+      "nombre": "La Prensa de Lara",
+      "link": "https://laprensadelara.com/nacionales/sismo-sacude-la-capital-venezolana/"
+    },
+    {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/machado-sobre-agresiones-en-guanare-son-los-estertores-de-un-regimen-que-se-extingue/"
     },
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/familiares-exigen-una-navidad-sin-presos-politicos-en-el-pais/"
+    },
+    {
+      "nombre": "Maturin News",
+      "link": "https://maturinnews.com/funvisis-reporta-sismo-de-4-3-en-naiguata-y-se-sintio-en-caracas/?utm_source=rss&utm_medium=rss&utm_campaign=funvisis-reporta-sismo-de-4-3-en-naiguata-y-se-sintio-en-caracas"
     },
     {
       "nombre": "Portuguesa Reporta",
