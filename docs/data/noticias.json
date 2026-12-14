@@ -1,5 +1,166 @@
 [
   {
+    "tipo": "orden_publico",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Runrun.es",
+        "link": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/",
+        "fecha": "2026-12-14T20:01:16+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T20:01:16+00:00",
+    "fecha_evento_temprana": "2026-12-14T20:01:16+00:00",
+    "fecha_deteccion": "2026-12-14T23:01:17.223752+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Distrito Capital::2026-12-14",
+    "titulo": "Orden público en Distrito Capital",
+    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 14/12/2026, 4:01 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:01 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "La Guaira",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 1.25,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "Runrun.es",
+        "link": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/",
+        "fecha": "2026-12-14T20:01:16+00:00"
+      },
+      {
+        "nombre": "Turimiquire (Sucre)",
+        "link": "https://turimiquire.net/2026/12/14/en-el-juego-caracas-la-guaira-los-estudiantes-de-la-ucv-exigieron-la-liberacion-de-presos-politicos/",
+        "fecha": "2026-12-14T15:40:02+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T20:01:16+00:00",
+    "fecha_evento_temprana": "2026-12-14T15:40:02+00:00",
+    "fecha_deteccion": "2026-12-14T23:01:22.217148+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::La Guaira::2026-12-14",
+    "titulo": "Orden público en La Guaira",
+    "texto": "📌 Orden público en La Guaira\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: La Guaira\n🕒 Hecho reportado: 14/12/2026, 4:01 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:01 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/\n  • Turimiquire (Sucre): https://turimiquire.net/2026/12/14/en-el-juego-caracas-la-guaira-los-estudiantes-de-la-ucv-exigieron-la-liberacion-de-presos-politicos/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Zulia",
+    "municipio": null,
+    "parroquia": "Elías Sánchez Rubio",
+    "severidad": "bajo",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/regiones/zulia-tres-dias-sin-luz-tienen-120-comunidades-en-guajira/",
+        "fecha": "2026-12-14T19:44:20+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T19:44:20+00:00",
+    "fecha_evento_temprana": "2026-12-14T19:44:20+00:00",
+    "fecha_deteccion": "2026-12-14T23:02:26.301511+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Zulia::2026-12-14",
+    "titulo": "Orden público en Parroquia Elías Sánchez Rubio, Zulia",
+    "texto": "📌 Orden público en Parroquia Elías Sánchez Rubio, Zulia\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Parroquia Elías Sánchez Rubio, Zulia\n🕒 Hecho reportado: 14/12/2026, 3:44 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/zulia-tres-dias-sin-luz-tienen-120-comunidades-en-guajira/"
+  },
+  {
+    "tipo": "vialidad",
+    "ubicacion": "Anzoategui",
+    "municipio": null,
+    "parroquia": "Puerto La Cruz",
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
+        "fecha": "2026-12-14T19:36:19+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T19:36:19+00:00",
+    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
+    "fecha_deteccion": "2026-12-14T23:02:30.823420+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Anzoategui::2026-12-14",
+    "titulo": "Incidente vial en Parroquia Puerto La Cruz, Anzoategui",
+    "texto": "📌 Incidente vial en Parroquia Puerto La Cruz, Anzoategui\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Puerto La Cruz, Anzoategui\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
+  },
+  {
+    "tipo": "vialidad",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
+        "fecha": "2026-12-14T19:36:19+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T19:36:19+00:00",
+    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
+    "fecha_deteccion": "2026-12-14T23:02:57.844244+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Distrito Capital::2026-12-14",
+    "titulo": "Incidente vial en Distrito Capital",
+    "texto": "📌 Incidente vial en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
+  },
+  {
+    "tipo": "vialidad",
+    "ubicacion": "Miranda",
+    "municipio": null,
+    "parroquia": "Charallave",
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
+        "fecha": "2026-12-14T19:36:19+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-14T19:36:19+00:00",
+    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
+    "fecha_deteccion": "2026-12-14T23:03:02.304362+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Miranda::2026-12-14",
+    "titulo": "Incidente vial en Parroquia Charallave, Miranda",
+    "texto": "📌 Incidente vial en Parroquia Charallave, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Charallave, Miranda\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:03 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
+  },
+  {
     "tipo": "ataque_armado",
     "ubicacion": "La Guaira",
     "municipio": "Vargas",
@@ -439,280 +600,5 @@
     "clave_dedup": "orden_publico::Tachira::2026-12-01",
     "titulo": "Orden público en Tachira",
     "texto": "📌 Orden público en Tachira\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 01/12/2026, 5:49 p.m.\n🔎 Detectado por el sistema: 02/12/2026, 5:10 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/tension-ula-nucleo-tachira-electoral/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Falcon",
-    "municipio": "Buchivacoa",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Nuevo Dia (Falcon)",
-        "link": "https://nuevodia.com.ve/choque-en-la-falcon-zulia-deja-cuatro-lesionados/",
-        "fecha": "2026-11-30T21:27:19+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-30T21:27:19+00:00",
-    "fecha_evento_temprana": "2026-11-30T21:27:19+00:00",
-    "fecha_deteccion": "2026-11-30T22:45:44.836247+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Falcon::2026-11-30",
-    "titulo": "Incidente vial en Municipio Buchivacoa, Falcon",
-    "texto": "📌 Incidente vial en Municipio Buchivacoa, Falcon\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Buchivacoa, Falcon\n🕒 Hecho reportado: 30/11/2026, 5:27 p.m.\n🔎 Detectado por el sistema: 30/11/2026, 6:45 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/choque-en-la-falcon-zulia-deja-cuatro-lesionados/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Portuguesa",
-    "municipio": "Guanarito",
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Prensa de Lara",
-        "link": "https://laprensadelara.com/nacionales/guanarito-cortes-de-electricidad/",
-        "fecha": "2026-11-30T21:50:27+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-30T21:50:27+00:00",
-    "fecha_evento_temprana": "2026-11-30T21:50:27+00:00",
-    "fecha_deteccion": "2026-11-30T22:46:32.006061+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Portuguesa::2026-11-30",
-    "titulo": "Orden público en Municipio Guanarito, Portuguesa",
-    "texto": "📌 Orden público en Municipio Guanarito, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Guanarito, Portuguesa\n🕒 Hecho reportado: 30/11/2026, 5:50 p.m.\n🔎 Detectado por el sistema: 30/11/2026, 6:46 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/guanarito-cortes-de-electricidad/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Bolivar",
-    "municipio": null,
-    "parroquia": "Orinoco",
-    "severidad": "medio",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/",
-        "fecha": "2026-11-29T21:25:03+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-29T21:25:03+00:00",
-    "fecha_evento_temprana": "2026-11-29T21:25:03+00:00",
-    "fecha_deteccion": "2026-11-30T00:53:43.030341+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Bolivar::2026-11-29",
-    "titulo": "Orden público en Parroquia Orinoco, Bolivar",
-    "texto": "📌 Orden público en Parroquia Orinoco, Bolivar\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Orinoco, Bolivar\n🕒 Hecho reportado: 29/11/2026, 5:25 p.m.\n🔎 Detectado por el sistema: 29/11/2026, 8:53 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/",
-        "fecha": "2026-11-29T21:25:03+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-29T21:25:03+00:00",
-    "fecha_evento_temprana": "2026-11-29T21:25:03+00:00",
-    "fecha_deteccion": "2026-11-30T00:53:47.278109+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-11-29",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 29/11/2026, 5:25 p.m.\n🔎 Detectado por el sistema: 29/11/2026, 8:53 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Tachira",
-    "municipio": "Bolívar",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/frontera/seis-lesionados-en-dos-derrapes-un-arrollamiento-y-una-colision-en-frontera/",
-        "fecha": "2026-11-29T15:05:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-29T15:05:00+00:00",
-    "fecha_evento_temprana": "2026-11-29T15:05:00+00:00",
-    "fecha_deteccion": "2026-11-29T18:42:11.389294+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Tachira::2026-11-29",
-    "titulo": "Incidente vial en Municipio Bolívar, Tachira",
-    "texto": "📌 Incidente vial en Municipio Bolívar, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Bolívar, Tachira\n🕒 Hecho reportado: 29/11/2026, 11:05 a.m.\n🔎 Detectado por el sistema: 29/11/2026, 2:42 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/seis-lesionados-en-dos-derrapes-un-arrollamiento-y-una-colision-en-frontera/"
-  },
-  {
-    "tipo": "inundacion",
-    "ubicacion": "Tachira",
-    "municipio": "Córdoba",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 1.3,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/",
-        "fecha": "2026-11-28T20:43:06+00:00"
-      },
-      {
-        "nombre": "Primicia (Bolivar)",
-        "link": "https://primicia.com.ve/nacion/desbordamiento-de-quebrada-en-tachira-deja-30-familias-afectadas/",
-        "fecha": "2026-11-28T23:40:39+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-28T23:40:39+00:00",
-    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
-    "fecha_deteccion": "2026-11-29T01:57:12.536440+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "inundacion::Tachira::2026-11-28",
-    "titulo": "Inundación en Municipio Córdoba, Tachira",
-    "texto": "📌 Inundación en Municipio Córdoba, Tachira\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Córdoba, Tachira\n🕒 Hecho reportado: 28/11/2026, 7:40 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 9:57 p.m.\n📊 Fuentes independientes: 2 (score 1.3)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/desbordamiento-de-quebrada-en-tachira-deja-30-familias-afectadas/"
-  },
-  {
-    "tipo": "salud_publica",
-    "ubicacion": "Tachira",
-    "municipio": "Independencia",
-    "parroquia": "Román Cárdenas",
-    "severidad": "alto",
-    "score": 1.25,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/noticias/626587/tachira-hubo-124-afectados-por-intoxicacion-masiva-en-liceos-de-capacho-nuevo/",
-        "fecha": "2026-11-28T13:58:04+00:00"
-      },
-      {
-        "nombre": "La Prensa de Lara",
-        "link": "https://laprensadelara.com/nacionales/asciende-intoxicacion-liceos-tachira/",
-        "fecha": "2026-11-28T19:40:53+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-28T19:40:53+00:00",
-    "fecha_evento_temprana": "2026-11-28T13:58:04+00:00",
-    "fecha_deteccion": "2026-11-28T20:52:36.482398+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "salud_publica::Tachira::2026-11-28",
-    "titulo": "Salud pública en Parroquia Román Cárdenas, Municipio Independencia, Tachira",
-    "texto": "📌 Salud pública en Parroquia Román Cárdenas, Municipio Independencia, Tachira\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Román Cárdenas, Municipio Independencia, Tachira\n🕒 Hecho reportado: 28/11/2026, 3:40 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 4:52 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/626587/tachira-hubo-124-afectados-por-intoxicacion-masiva-en-liceos-de-capacho-nuevo/\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/asciende-intoxicacion-liceos-tachira/"
-  },
-  {
-    "tipo": "inundacion",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/",
-        "fecha": "2026-11-28T20:43:06+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-28T20:43:06+00:00",
-    "fecha_evento_temprana": "2026-11-28T20:43:06+00:00",
-    "fecha_deteccion": "2026-11-28T20:52:40.283156+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "inundacion::Distrito Capital::2026-11-28",
-    "titulo": "Inundación en Distrito Capital",
-    "texto": "📌 Inundación en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 28/11/2026, 4:43 p.m.\n🔎 Detectado por el sistema: 28/11/2026, 4:52 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/tachira-25-viviendas-inundadas-y-familias-aisladas-por-desbordamiento-del-rio-la-ratona-en-cordoba/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 1.45,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/politica/familiares-de-presos-politicos-protestan-en-caracas-exigen-atencion-medica-para-30-huelguistas-en-ramo-verde/",
-        "fecha": "2026-11-27T17:44:36+00:00"
-      },
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/denuncian-deterioro-critico-de-37-militares-tras-18-dias-en-huelga-de-hambre-en-ramo-verde/",
-        "fecha": "2026-11-27T17:58:49+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-27T17:58:49+00:00",
-    "fecha_evento_temprana": "2026-11-27T17:44:36+00:00",
-    "fecha_deteccion": "2026-11-27T22:27:02.938871+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-11-27",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 27/11/2026, 1:58 p.m.\n🔎 Detectado por el sistema: 27/11/2026, 6:27 p.m.\n📊 Fuentes independientes: 2 (score 1.45)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/politica/familiares-de-presos-politicos-protestan-en-caracas-exigen-atencion-medica-para-30-huelguistas-en-ramo-verde/\n  • La Verdad (Zulia): https://laverdad.com/denuncian-deterioro-critico-de-37-militares-tras-18-dias-en-huelga-de-hambre-en-ramo-verde/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Monagas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/politica/familiares-de-presos-politicos-protestan-en-caracas-exigen-atencion-medica-para-30-huelguistas-en-ramo-verde/",
-        "fecha": "2026-11-27T17:44:36+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-11-27T17:44:36+00:00",
-    "fecha_evento_temprana": "2026-11-27T17:44:36+00:00",
-    "fecha_deteccion": "2026-11-27T22:27:07.246165+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Monagas::2026-11-27",
-    "titulo": "Orden público en Monagas",
-    "texto": "📌 Orden público en Monagas\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Monagas\n🕒 Hecho reportado: 27/11/2026, 1:44 p.m.\n🔎 Detectado por el sistema: 27/11/2026, 6:27 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/politica/familiares-de-presos-politicos-protestan-en-caracas-exigen-atencion-medica-para-30-huelguistas-en-ramo-verde/"
   }
 ]
