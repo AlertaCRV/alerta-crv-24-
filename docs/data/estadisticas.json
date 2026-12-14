@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-11T17:53:32.044366+00:00",
+  "actualizado": "2026-12-14T23:03:19.011344+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-11T15:22:14+00:00"
+    "hasta": "2026-12-14T20:01:16+00:00"
   },
-  "total_eventos": 733,
+  "total_eventos": 739,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 60,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 275,
+    "orden_publico": 278,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 74,
-    "vialidad": 39,
+    "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
     "sequia": 6,
@@ -30,30 +30,30 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 112,
+      "total": 114,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 32,
-        "bajo": 37,
-        "critico": 15,
+        "bajo": 38,
+        "critico": 16,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.14,
+      "indice_gravedad": 2.15,
       "severidad_mapa": "medio"
     },
     {
       "estado": "Zulia",
-      "total": 60,
+      "total": 61,
       "confirmados": 12,
       "por_severidad": {
         "medio": 26,
         "critico": 9,
-        "bajo": 10,
+        "bajo": 11,
         "sin_clasificar": 1,
         "alto": 14
       },
-      "indice_gravedad": 2.37,
+      "indice_gravedad": 2.35,
       "severidad_mapa": "medio"
     },
     {
@@ -100,16 +100,16 @@
     },
     {
       "estado": "Miranda",
-      "total": 40,
+      "total": 41,
       "confirmados": 5,
       "por_severidad": {
         "alto": 8,
         "medio": 12,
-        "critico": 6,
+        "critico": 7,
         "bajo": 13,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.18,
+      "indice_gravedad": 2.23,
       "severidad_mapa": "medio"
     },
     {
@@ -209,16 +209,16 @@
     },
     {
       "estado": "Anzoategui",
-      "total": 21,
+      "total": 22,
       "confirmados": 1,
       "por_severidad": {
         "alto": 2,
-        "critico": 2,
+        "critico": 3,
         "bajo": 8,
         "medio": 8,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 1.9,
+      "indice_gravedad": 2.0,
       "severidad_mapa": "medio"
     },
     {
@@ -250,16 +250,16 @@
     },
     {
       "estado": "La Guaira",
-      "total": 18,
-      "confirmados": 0,
+      "total": 19,
+      "confirmados": 1,
       "por_severidad": {
         "medio": 4,
         "sin_clasificar": 1,
         "alto": 7,
-        "bajo": 2,
+        "bajo": 3,
         "critico": 4
       },
-      "indice_gravedad": 2.76,
+      "indice_gravedad": 2.67,
       "severidad_mapa": "alto"
     },
     {
@@ -382,7 +382,7 @@
       "colapso_estructural": 1,
       "inundacion": 6,
       "sequia": 1,
-      "orden_publico": 20,
+      "orden_publico": 21,
       "sismo": 2,
       "salud_publica": 4,
       "ataque_armado": 2,
@@ -395,9 +395,9 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 41,
+      "orden_publico": 42,
       "incendio": 20,
-      "vialidad": 7,
+      "vialidad": 8,
       "infraestructura_electrica": 9,
       "colapso_estructural": 1,
       "sismo": 2,
@@ -442,7 +442,7 @@
     },
     "Anzoategui": {
       "crisis_migratoria": 1,
-      "vialidad": 1,
+      "vialidad": 2,
       "orden_publico": 8,
       "infraestructura_agua": 2,
       "inundacion": 3,
@@ -480,7 +480,8 @@
       "inundacion": 6,
       "deslizamiento": 1,
       "orden_publico": 19,
-      "infraestructura_agua": 2
+      "infraestructura_agua": 2,
+      "vialidad": 1
     },
     "Nueva Esparta": {
       "incendio": 2,
@@ -571,7 +572,7 @@
       "deslizamiento": 8,
       "inundacion": 3,
       "sismo": 1,
-      "orden_publico": 3,
+      "orden_publico": 4,
       "crisis_migratoria": 2,
       "ataque_armado": 1
     },
@@ -584,9 +585,9 @@
   },
   "por_severidad": {
     "alto": 171,
-    "critico": 91,
+    "critico": 94,
     "medio": 243,
-    "bajo": 196,
+    "bajo": 199,
     "sin_clasificar": 32
   },
   "serie_mensual_por_tipo": {
@@ -632,7 +633,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 9
+      "2026-12": 12
     },
     "salud_publica": {
       "2026-07": 1,
@@ -660,7 +661,7 @@
       "2026-09": 9,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 2
+      "2026-12": 5
     },
     "sismo": {
       "2026-08": 5,
