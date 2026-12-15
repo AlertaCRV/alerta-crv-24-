@@ -3,19 +3,23 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-12-13T01:09:40.738573+00:00",
-  "actualizado_hasta": "2026-12-11T01:55:20.115178+00:00",
-  "total_eventos": 9,
+  "generado": "2026-12-15T16:39:13.735006+00:00",
+  "actualizado_hasta": "2026-12-15T16:37:37.281618+00:00",
+  "total_eventos": 13,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 67,
-    "actual": 9
+    "actual": 13
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron nueve eventos de orden público, una notable reducción respecto a los 67 eventos del mes anterior (noviembre de 2026). Esta disminución refleja una menor frecuencia de incidentes, aunque persisten episodios de violencia y protestas que continúan generando preocupación en distintas regiones del país.\n\nEl hecho más grave registrado en Lara consistió en la agresión a la caravana que acompañaba a la líder opositoria María Corina Machado mientras se dirigía a Guanare, en el estado Portuguesa. Grupos de simpatizantes chavistas intervinieron en la vía de salida de Lara, golpeando vehículos con palos, piedras y las manos, provocando daños en vidrios, retrovisores y carrocerías, sin que se reportaran personas lesionadas (La Verdad (Zulia)).\n\nEn Guanare, capital del estado Portuguesa, simpatizantes del chavismo atacaron y dañaron parte de la Basílica Menor Santuario Nacional Nuestra Señora de Coromoto, subiendo al altar y generando enfrentamientos con los fieles; el obispo Owaldo Araque solicitó restablecer el orden (Turimiquire). Este episodio se enmarca dentro de la misma jornada de violencia que incluyó la agresión a la caravana de Machado en Lara.\n\nDiversas protestas se desarrollaron en la capital y otras ciudades. En Altamira, municipio Chacao, Miranda, familiares de presos políticos manifestaron la consigna “Navidad Sin Presos Políticos”, exigiendo la liberación de sus seres queridos y el cumplimiento de las promesas de excarcelación anunciadas por el gobierno interino (La Verdad (Zulia)). En Caracas, trabajadores de los sectores salud, educación y universitario se concentraron en la Plaza Caracas y, posteriormente, bloquearon la autopista Francisco Fajardo para demandar un aguinaldo de 960 dólares y la apertura de negociaciones salariales; la Policía Nacional Bolivariana impidió su acceso a la Asamblea Nacional (El Pitazo). En Acarigua, trabajadores de la administración pública realizaron una protesta similar, reiterando la exigencia del aguinaldo y la discusión de contratos colectivos (Portuguesa Reporta).\n\nEn el ámbito académico, la Universidad de Los Andes (ULA), núcleo Táchira, vivió tensiones y protestas tras la suspensión provisional de la segunda vuelta electoral para el cargo de Vicerrector Decano, decisión que generó confrontaciones entre estudiantes y autoridades (La Prensa de Lara). Cada uno de estos incidentes, aunque de menor escala que los registrados en noviembre, evidencia la persistencia de conflictos de orden público en distintas regiones del país.",
+  "narrativa": "Durante el mes de diciembre de 2026 el Sistema de Monitoreo de Emergencias de la Cruz Roja Venezolana registró 13 eventos de orden público, una reducción notable frente a los 67 eventos registrados en el período anterior (noviembre de 2026). \n\nEn el estado Lara, grupos simpatizantes del chavismo agredieron la caravana que acompañaba a la líder opositora María Corina Machado en su paso hacia Guanare, golpeando vehículos con palos, piedras y las manos, y provocando daños en vidrios, retrovisores y carrocerías; no se reportaron lesionados (La Verdad (Zulia)). \n\nEn el estado Zulia, cuatro personas fueron privadas de libertad por su participación en hechos de violencia física, lesiones y alteración del orden público en los municipios de Maracaibo y Francisco Javier Pulgar, con el primer procedimiento registrado en el sector Pueblo Nuevo (Noticia al Dia (Zulia)). \n\nA pesar de la disminución global de incidentes, los hechos de alta severidad en Lara y Zulia evidencian que persisten tensiones que generan daños materiales y riesgos para la población, lo que mantiene la necesidad de una vigilancia continua y de respuestas coordinadas por parte de las autoridades y la sociedad civil.",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/grupos-chavistas-agreden-caravana-de-machado-rumbo-a-guanare/"
+    },
+    {
+      "nombre": "Noticia al Dia (Zulia)",
+      "link": "https://www.noticialdia.com/sucesos/cuatro-presos-por-herir-con-una-botella-golpear-con-un-tubo-y-renir-por-un-punto-de-venta-en-el-zulia/"
     },
     {
       "nombre": "Turimiquire (Sucre)",
@@ -32,6 +36,10 @@
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/regiones/gran-caracas/caracas-trabajadores-cierran-autopista-en-reclamo-por-salarios-y-aguinaldos-advierten-que-inicio-de-clases-comprometido/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/zulia-tres-dias-sin-luz-tienen-120-comunidades-en-guajira/"
     },
     {
       "nombre": "La Prensa de Lara",
@@ -60,6 +68,14 @@
     {
       "nombre": "Runrun.es",
       "link": "https://runrun.es/noticias/626800/jorge-rodriguez-le-teme-a-los-trabajadores-exigen-credito-especial-para-aguinaldos-dignos-tras-nueva-protesta-truncada/"
+    },
+    {
+      "nombre": "Runrun.es",
+      "link": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/"
+    },
+    {
+      "nombre": "Turimiquire (Sucre)",
+      "link": "https://turimiquire.net/2026/12/14/en-el-juego-caracas-la-guaira-los-estudiantes-de-la-ucv-exigieron-la-liberacion-de-presos-politicos/"
     }
   ]
 }
