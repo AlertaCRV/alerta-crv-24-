@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-14T23:03:19.011344+00:00",
+  "actualizado": "2026-12-15T16:37:38.086471+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-14T20:01:16+00:00"
+    "hasta": "2026-12-15T15:31:10+00:00"
   },
-  "total_eventos": 739,
+  "total_eventos": 740,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 60,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 278,
+    "orden_publico": 279,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 74,
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Zulia",
-      "total": 61,
+      "total": 62,
       "confirmados": 12,
       "por_severidad": {
         "medio": 26,
         "critico": 9,
         "bajo": 11,
         "sin_clasificar": 1,
-        "alto": 14
+        "alto": 15
       },
-      "indice_gravedad": 2.35,
+      "indice_gravedad": 2.36,
       "severidad_mapa": "medio"
     },
     {
@@ -382,7 +382,7 @@
       "colapso_estructural": 1,
       "inundacion": 6,
       "sequia": 1,
-      "orden_publico": 21,
+      "orden_publico": 22,
       "sismo": 2,
       "salud_publica": 4,
       "ataque_armado": 2,
@@ -584,7 +584,7 @@
     }
   },
   "por_severidad": {
-    "alto": 171,
+    "alto": 172,
     "critico": 94,
     "medio": 243,
     "bajo": 199,
@@ -633,7 +633,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 12
+      "2026-12": 13
     },
     "salud_publica": {
       "2026-07": 1,

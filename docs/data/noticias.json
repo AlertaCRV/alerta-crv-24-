@@ -1,6 +1,32 @@
 [
   {
     "tipo": "orden_publico",
+    "ubicacion": "Zulia",
+    "municipio": null,
+    "parroquia": "Pueblo Nuevo",
+    "severidad": "alto",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Noticia al Dia (Zulia)",
+        "link": "https://www.noticialdia.com/sucesos/cuatro-presos-por-herir-con-una-botella-golpear-con-un-tubo-y-renir-por-un-punto-de-venta-en-el-zulia/",
+        "fecha": "2026-12-15T15:31:10+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-15T15:31:10+00:00",
+    "fecha_evento_temprana": "2026-12-15T15:31:10+00:00",
+    "fecha_deteccion": "2026-12-15T16:37:37.281618+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Zulia::2026-12-15",
+    "titulo": "Orden público en Parroquia Pueblo Nuevo, Zulia",
+    "texto": "📌 Orden público en Parroquia Pueblo Nuevo, Zulia\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Pueblo Nuevo, Zulia\n🕒 Hecho reportado: 15/12/2026, 11:31 a.m.\n🔎 Detectado por el sistema: 15/12/2026, 12:37 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/sucesos/cuatro-presos-por-herir-con-una-botella-golpear-con-un-tubo-y-renir-por-un-punto-de-venta-en-el-zulia/"
+  },
+  {
+    "tipo": "orden_publico",
     "ubicacion": "Distrito Capital",
     "municipio": null,
     "parroquia": null,
