@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-15T16:37:38.086471+00:00",
+  "actualizado": "2026-12-16T07:50:26.707998+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-15T15:31:10+00:00"
+    "hasta": "2026-12-16T02:47:40+00:00"
   },
-  "total_eventos": 740,
+  "total_eventos": 742,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 60,
+    "infraestructura_electrica": 61,
     "deslizamiento": 46,
     "colapso_estructural": 6,
     "orden_publico": 279,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 74,
+    "incendio": 75,
     "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
@@ -30,11 +30,11 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 114,
+      "total": 115,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
-        "medio": 32,
+        "medio": 33,
         "bajo": 38,
         "critico": 16,
         "sin_clasificar": 6
@@ -114,14 +114,14 @@
     },
     {
       "estado": "Barinas",
-      "total": 39,
+      "total": 40,
       "confirmados": 3,
       "por_severidad": {
         "alto": 5,
         "medio": 15,
         "bajo": 13,
         "critico": 5,
-        "sin_clasificar": 1
+        "sin_clasificar": 2
       },
       "indice_gravedad": 2.05,
       "severidad_mapa": "medio"
@@ -396,7 +396,7 @@
       "deslizamiento": 6,
       "inundacion": 19,
       "orden_publico": 42,
-      "incendio": 20,
+      "incendio": 21,
       "vialidad": 8,
       "infraestructura_electrica": 9,
       "colapso_estructural": 1,
@@ -422,7 +422,7 @@
       "orden_publico": 16,
       "infraestructura_agua": 1,
       "salud_publica": 5,
-      "infraestructura_electrica": 3
+      "infraestructura_electrica": 4
     },
     "Sucre": {
       "inundacion": 4,
@@ -586,9 +586,9 @@
   "por_severidad": {
     "alto": 172,
     "critico": 94,
-    "medio": 243,
+    "medio": 244,
     "bajo": 199,
-    "sin_clasificar": 32
+    "sin_clasificar": 33
   },
   "serie_mensual_por_tipo": {
     "tormenta_electrica": {
@@ -610,7 +610,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 1
+      "2026-12": 2
     },
     "deslizamiento": {
       "2026-07": 3,
@@ -654,7 +654,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 1
+      "2026-12": 2
     },
     "vialidad": {
       "2026-08": 10,

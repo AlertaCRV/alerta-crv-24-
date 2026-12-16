@@ -3,19 +3,23 @@
   "tipo": "incendio",
   "tipo_label": "Incendio",
   "cerrado": false,
-  "generado": "2026-12-15T16:38:34.084775+00:00",
-  "actualizado_hasta": "2026-12-09T05:31:50.078794+00:00",
-  "total_eventos": 1,
+  "generado": "2026-12-16T07:52:18.604861+00:00",
+  "actualizado_hasta": "2026-12-16T07:50:03.804445+00:00",
+  "total_eventos": 2,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 1
+    "actual": 2
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registró un único evento de incendio en el territorio nacional, lo que representa una notable disminución respecto al mes anterior, en el que se contabilizaron doce incidentes (comparación con el período anterior: 12 evento(s) registrados entonces vs. 1 en este período).\n\nEl único suceso reportado corresponde al incendio en el estado Falcón, catalogado con severidad crítica. Según la información disponible, el fuego provocó daños materiales considerables y dejó víctimas fatales (Notiapure). Las autoridades locales activaron los protocolos de emergencia y la Cruz Roja Venezolana desplegó equipos de respuesta para atender a los afectados y apoyar en las labores de evacuación y atención médica.\n\nNo se reportaron otros incidentes de incendio, ni en otras regiones ni en fechas distintas dentro del mismo período, lo que indica una reducción significativa de la actividad incendiaria en el país durante este mes.\n\nEl monitoreo continuo de la situación por parte de la Cruz Roja Venezolana seguirá enfocándose en la prevención, la rápida respuesta y la coordinación con las autoridades locales para minimizar el impacto de futuros eventos de este tipo.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron únicamente dos eventos de incendio, una reducción notable respecto a los doce incidentes del mes anterior (2026‑11). Esta disminución refleja una tendencia a la baja en la frecuencia de incendios reportados en el período analizado.\n\nEl evento más grave fue un incendio de severidad crítica en el estado Falcón, reportado por Notiapure (Notiapure). Los detalles específicos del daño material o de posibles víctimas no fueron divulgados en la fuente disponible, pero se confirmó la existencia del siniestro y su alta peligrosidad.\n\nOtro incendio relevante ocurrió en la capital, Caracas, donde la quema de basura provocó un incendio de vegetación que alcanzó tres casas en el sector La Cañada (Barrio Camboya) de la parroquia 23 de Enero, según La Prensa de Monagas (La Prensa de Monagas). El fuego se originó por la combustión de desechos sólidos acumulados y se extendió hacia estructuras residenciales, generando daños materiales en las viviendas afectadas.\n\nEn conjunto, los dos incidentes registrados en diciembre mostraron impactos diferentes: uno de carácter crítico en Falcón y otro de menor escala pero con afectación a la vivienda en Caracas. La reducción del número total de incendios respecto al mes previo sugiere una posible mejora en la prevención o en la respuesta temprana, aunque la gravedad de los eventos sigue siendo una preocupación para la Cruz Roja Venezolana.",
   "fuentes": [
     {
       "nombre": "Notiapure",
       "link": "https://notiapure.com.ve/sucesos/accidente-en-la-coro-moron-deja-dos-fallecidos/"
+    },
+    {
+      "nombre": "La Prensa de Monagas",
+      "link": "https://laprensademonagas.com/quema-de-basura-provoca-un-incendio-de-vegetacion-que-alcanzo-tres-casas-en-caracas/"
     }
   ]
 }

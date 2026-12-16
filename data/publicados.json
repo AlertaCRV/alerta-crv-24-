@@ -47,5 +47,19 @@
     "fecha_deteccion": "2026-12-15T16:37:37.281618+00:00",
     "fecha_evento_temprana": "2026-12-15T15:31:10+00:00",
     "municipio": null
+  },
+  "incendio::Distrito Capital::2026-12-16": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-16T07:50:03.804445+00:00",
+    "fecha_evento_temprana": "2026-12-16T00:55:52+00:00",
+    "municipio": null
+  },
+  "infraestructura_electrica::Barinas::2026-12-16": {
+    "severidad": "sin_clasificar",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-16T07:50:08.763458+00:00",
+    "fecha_evento_temprana": "2026-12-16T02:47:40+00:00",
+    "municipio": null
   }
 }

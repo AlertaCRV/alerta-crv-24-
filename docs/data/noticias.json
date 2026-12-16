@@ -1,5 +1,57 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": "23 De Enero",
+    "severidad": "medio",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Prensa de Monagas",
+        "link": "https://laprensademonagas.com/quema-de-basura-provoca-un-incendio-de-vegetacion-que-alcanzo-tres-casas-en-caracas/",
+        "fecha": "2026-12-16T00:55:52+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-16T00:55:52+00:00",
+    "fecha_evento_temprana": "2026-12-16T00:55:52+00:00",
+    "fecha_deteccion": "2026-12-16T07:50:03.804445+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Distrito Capital::2026-12-16",
+    "titulo": "Incendio en Parroquia 23 De Enero, Distrito Capital",
+    "texto": "📌 Incendio en Parroquia 23 De Enero, Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia 23 De Enero, Distrito Capital\n🕒 Hecho reportado: 15/12/2026, 8:55 p.m.\n🔎 Detectado por el sistema: 16/12/2026, 3:50 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Prensa de Monagas: https://laprensademonagas.com/quema-de-basura-provoca-un-incendio-de-vegetacion-que-alcanzo-tres-casas-en-caracas/"
+  },
+  {
+    "tipo": "infraestructura_electrica",
+    "ubicacion": "Barinas",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "sin_clasificar",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Noticia de Barinas",
+        "link": "https://lanoticiadebarinas.com/2026/12/corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas",
+        "fecha": "2026-12-16T02:47:40+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-16T02:47:40+00:00",
+    "fecha_evento_temprana": "2026-12-16T02:47:40+00:00",
+    "fecha_deteccion": "2026-12-16T07:50:08.763458+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Barinas::2026-12-16",
+    "titulo": "Falla eléctrica en Barinas",
+    "texto": "📌 Falla eléctrica en Barinas\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Barinas\n🕒 Hecho reportado: 15/12/2026, 10:47 p.m.\n🔎 Detectado por el sistema: 16/12/2026, 3:50 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • La Noticia de Barinas: https://lanoticiadebarinas.com/2026/12/corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Zulia",
     "municipio": null,
