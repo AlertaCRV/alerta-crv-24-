@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-16T07:50:26.707998+00:00",
+  "actualizado": "2026-12-16T18:29:46.880600+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-16T02:47:40+00:00"
+    "hasta": "2026-12-16T16:51:02+00:00"
   },
-  "total_eventos": 742,
+  "total_eventos": 744,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 61,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 279,
+    "orden_publico": 280,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 75,
+    "incendio": 76,
     "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
@@ -30,16 +30,16 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 115,
+      "total": 116,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 33,
-        "bajo": 38,
+        "bajo": 39,
         "critico": 16,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.15,
+      "indice_gravedad": 2.14,
       "severidad_mapa": "medio"
     },
     {
@@ -57,6 +57,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Tachira",
+      "total": 58,
+      "confirmados": 5,
+      "por_severidad": {
+        "alto": 24,
+        "bajo": 8,
+        "medio": 12,
+        "critico": 9,
+        "sin_clasificar": 5
+      },
+      "indice_gravedad": 2.64,
+      "severidad_mapa": "alto"
+    },
+    {
       "estado": "Lara",
       "total": 57,
       "confirmados": 5,
@@ -69,20 +83,6 @@
       },
       "indice_gravedad": 2.13,
       "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Tachira",
-      "total": 57,
-      "confirmados": 5,
-      "por_severidad": {
-        "alto": 23,
-        "bajo": 8,
-        "medio": 12,
-        "critico": 9,
-        "sin_clasificar": 5
-      },
-      "indice_gravedad": 2.63,
-      "severidad_mapa": "alto"
     },
     {
       "estado": "Portuguesa",
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 42,
+      "orden_publico": 43,
       "incendio": 21,
       "vialidad": 8,
       "infraestructura_electrica": 9,
@@ -455,7 +455,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 9,
+      "incendio": 10,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -584,10 +584,10 @@
     }
   },
   "por_severidad": {
-    "alto": 172,
+    "alto": 173,
     "critico": 94,
     "medio": 244,
-    "bajo": 199,
+    "bajo": 200,
     "sin_clasificar": 33
   },
   "serie_mensual_por_tipo": {
@@ -633,7 +633,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 13
+      "2026-12": 14
     },
     "salud_publica": {
       "2026-07": 1,
@@ -654,7 +654,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 2
+      "2026-12": 3
     },
     "vialidad": {
       "2026-08": 10,
