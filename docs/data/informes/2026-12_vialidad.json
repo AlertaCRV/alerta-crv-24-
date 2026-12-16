@@ -3,19 +3,23 @@
   "tipo": "vialidad",
   "tipo_label": "Incidente vial",
   "cerrado": false,
-  "generado": "2026-12-14T05:20:00.833320+00:00",
-  "actualizado_hasta": "2026-12-05T21:40:17.688915+00:00",
-  "total_eventos": 2,
+  "generado": "2026-12-16T18:30:56.116561+00:00",
+  "actualizado_hasta": "2026-12-14T23:03:02.304362+00:00",
+  "total_eventos": 5,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 11,
-    "actual": 2
+    "actual": 5
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron únicamente dos incidentes viales, una disminución notable respecto a los once eventos reportados en noviembre de 2026 (11 evento(s) registrados entonces vs. 2 en este período).\n\nEl primer evento, catalogado como de alta severidad, ocurrió en el municipio Bolívar, dentro del estado Táchira, en la localidad de San Antonio del Táchira. En esa jornada se produjeron tres colisiones que dejaron cinco lesionados, entre ellos tres menores y dos adultos (Diario La Nacion). Una mujer de 34 años sufrió un traumatismo de rodilla derecha tras la colisión de dos motocicletas frente a la urbanización Villa Bolívar (Diario La Nacion). Cuatro horas después, una mujer de 39 años y un niño de cuatro años presentaron, respectivamente, un traumatismo craneoencefálico leve y polilesiones en una colisión entre un camión y una motocicleta en la avenida principal (Diario La Nacion).\n\nEl segundo evento, también de alta severidad, se describe como el incidente vial en el estado Táchira, correspondiente a las mismas tres colisiones ocurridas en San Antonio del Táchira, municipio Bolívar (Diario La Nacion). Los daños materiales incluyeron los vehículos involucrados —dos motos, un camión y la infraestructura vial afectada — y los heridos fueron los mismos cinco mencionados anteriormente (Diario La Nacion).\n\nEn conclusión, el monitoreo de emergencias viales para el período diciembre 2026 muestra una reducción significativa en la cantidad de incidentes, aunque los dos casos registrados presentaron alta gravedad y generaron lesiones múltiples, lo que subraya la necesidad de mantener la vigilancia y la respuesta rápida de los equipos de la Cruz Roja Venezolana.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron cinco incidentes viales, una disminución respecto a los once eventos del mes anterior (2026‑11) (Comparación con el período anterior). Esta reducción se refleja en la menor cantidad de colisiones reportadas, aunque algunos de los accidentes presentaron alta o crítica severidad.\n\nEn el municipio fronterizo de Bolívar, en el estado Táchira, se produjeron tres colisiones el 4 de diciembre que dejaron cinco lesionados, entre ellos tres menores y dos adultos. Las lesiones incluyeron traumatismo de rodilla, traumatismo craneoencefálico leve y polilesiones (Diario La Nacion). Este hecho se catalogó con severidad alta tanto para Bolívar como para Táchira.\n\nEn el estado Anzoátegui, un choque fatal ocurrido el 13 de diciembre en la carretera Troncal 9, tramo entre Cúpira (Miranda) y Boca de Uchire, cobró la vida de una pareja de jóvenes y dejó a otras dos personas heridas (El Pitazo). La gravedad del accidente fue calificada como crítica, cumpliendo con los criterios de severidad para Anzoátegui.\n\nEl mismo accidente también afectó al estado Miranda, donde se registró la colisión que causó las muertes y lesiones descritas, siendo considerado un incidente crítico (El Pitazo). La ubicación exacta del siniestro se encuentra en el tramo que comunica Cúpira con Boca de Uchire.\n\nAdicionalmente, se informó de un incidente vial de carácter crítico en el Distrito Capital, según reportó El Pitazo, aunque los detalles específicos del suceso no fueron divulgados en los fragmentos disponibles (El Pitazo).",
   "fuentes": [
     {
       "nombre": "Diario La Nacion (Tachira)",
       "link": "https://lanacionweb.com/frontera/cinco-lesionados-en-tres-colisiones-en-san-antonio/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
     }
   ]
 }
