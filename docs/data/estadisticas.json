@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-16T18:29:46.880600+00:00",
+  "actualizado": "2026-12-17T00:35:23.487233+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-16T16:51:02+00:00"
+    "hasta": "2026-12-16T20:50:00+00:00"
   },
-  "total_eventos": 744,
+  "total_eventos": 745,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -23,23 +23,23 @@
     "infraestructura_agua": 29,
     "accidente_transporte": 4,
     "derrame_petrolero": 8,
-    "ataque_armado": 10,
+    "ataque_armado": 11,
     "emergencia_metro": 2,
     "motin_carcelario": 1
   },
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 116,
+      "total": 117,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 33,
-        "bajo": 39,
+        "bajo": 40,
         "critico": 16,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.14,
+      "indice_gravedad": 2.13,
       "severidad_mapa": "medio"
     },
     {
@@ -404,7 +404,8 @@
       "emergencia_metro": 2,
       "crisis_migratoria": 1,
       "salud_publica": 2,
-      "infraestructura_agua": 2
+      "infraestructura_agua": 2,
+      "ataque_armado": 1
     },
     "Trujillo": {
       "inundacion": 3,
@@ -587,7 +588,7 @@
     "alto": 173,
     "critico": 94,
     "medio": 244,
-    "bajo": 200,
+    "bajo": 201,
     "sin_clasificar": 33
   },
   "serie_mensual_por_tipo": {
@@ -700,7 +701,7 @@
       "2026-08": 1,
       "2026-10": 7,
       "2026-11": 1,
-      "2026-12": 1
+      "2026-12": 2
     },
     "emergencia_metro": {
       "2026-08": 1,
