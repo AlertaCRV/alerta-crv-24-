@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-17T06:38:29.797777+00:00",
+  "actualizado": "2026-12-17T13:47:21.639748+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-17T00:34:56+00:00"
+    "hasta": "2026-12-17T12:58:58+00:00"
   },
-  "total_eventos": 746,
+  "total_eventos": 749,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 61,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 280,
+    "orden_publico": 283,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 77,
@@ -30,16 +30,16 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 117,
+      "total": 118,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
-        "medio": 33,
+        "medio": 34,
         "bajo": 40,
         "critico": 16,
         "sin_clasificar": 6
       },
-      "indice_gravedad": 2.13,
+      "indice_gravedad": 2.12,
       "severidad_mapa": "medio"
     },
     {
@@ -57,6 +57,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Lara",
+      "total": 58,
+      "confirmados": 5,
+      "por_severidad": {
+        "critico": 6,
+        "alto": 11,
+        "medio": 21,
+        "bajo": 16,
+        "sin_clasificar": 4
+      },
+      "indice_gravedad": 2.13,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Tachira",
       "total": 58,
       "confirmados": 5,
@@ -69,20 +83,6 @@
       },
       "indice_gravedad": 2.64,
       "severidad_mapa": "alto"
-    },
-    {
-      "estado": "Lara",
-      "total": 57,
-      "confirmados": 5,
-      "por_severidad": {
-        "critico": 6,
-        "alto": 11,
-        "medio": 20,
-        "bajo": 16,
-        "sin_clasificar": 4
-      },
-      "indice_gravedad": 2.13,
-      "severidad_mapa": "medio"
     },
     {
       "estado": "Portuguesa",
@@ -128,15 +128,15 @@
     },
     {
       "estado": "Falcon",
-      "total": 38,
+      "total": 39,
       "confirmados": 8,
       "por_severidad": {
         "alto": 9,
         "bajo": 9,
-        "medio": 17,
+        "medio": 18,
         "critico": 3
       },
-      "indice_gravedad": 2.16,
+      "indice_gravedad": 2.15,
       "severidad_mapa": "medio"
     },
     {
@@ -366,7 +366,7 @@
     "Lara": {
       "inundacion": 5,
       "salud_publica": 7,
-      "orden_publico": 28,
+      "orden_publico": 29,
       "sismo": 1,
       "deslizamiento": 1,
       "incendio": 3,
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 43,
+      "orden_publico": 44,
       "incendio": 21,
       "vialidad": 8,
       "infraestructura_electrica": 9,
@@ -494,7 +494,7 @@
     },
     "Falcon": {
       "crisis_migratoria": 2,
-      "orden_publico": 19,
+      "orden_publico": 20,
       "deslizamiento": 4,
       "derrame_petrolero": 3,
       "infraestructura_agua": 2,
@@ -588,7 +588,7 @@
   "por_severidad": {
     "alto": 173,
     "critico": 94,
-    "medio": 245,
+    "medio": 248,
     "bajo": 201,
     "sin_clasificar": 33
   },
@@ -635,7 +635,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 14
+      "2026-12": 17
     },
     "salud_publica": {
       "2026-07": 1,

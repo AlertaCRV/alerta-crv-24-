@@ -1,5 +1,83 @@
 [
   {
+    "tipo": "orden_publico",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
+        "fecha": "2026-12-17T12:58:58+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-17T12:58:58+00:00",
+    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
+    "fecha_deteccion": "2026-12-17T13:47:11.622488+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Distrito Capital::2026-12-17",
+    "titulo": "Orden público en Distrito Capital",
+    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Falcon",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
+        "fecha": "2026-12-17T12:58:58+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-17T12:58:58+00:00",
+    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
+    "fecha_deteccion": "2026-12-17T13:47:15.914314+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Falcon::2026-12-17",
+    "titulo": "Orden público en Falcon",
+    "texto": "📌 Orden público en Falcon\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Falcon\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Lara",
+    "municipio": "Urdaneta",
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
+        "fecha": "2026-12-17T12:58:58+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-17T12:58:58+00:00",
+    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
+    "fecha_deteccion": "2026-12-17T13:47:20.442974+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Lara::2026-12-17",
+    "titulo": "Orden público en Municipio Urdaneta, Lara",
+    "texto": "📌 Orden público en Municipio Urdaneta, Lara\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Urdaneta, Lara\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
+  },
+  {
     "tipo": "incendio",
     "ubicacion": "Barinas",
     "municipio": null,
