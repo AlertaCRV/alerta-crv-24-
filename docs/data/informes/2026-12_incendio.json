@@ -3,19 +3,27 @@
   "tipo": "incendio",
   "tipo_label": "Incendio",
   "cerrado": false,
-  "generado": "2026-12-16T07:52:18.604861+00:00",
-  "actualizado_hasta": "2026-12-16T07:50:03.804445+00:00",
-  "total_eventos": 2,
+  "generado": "2026-12-17T13:48:30.015298+00:00",
+  "actualizado_hasta": "2026-12-17T06:38:25.398293+00:00",
+  "total_eventos": 4,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 2
+    "actual": 4
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron únicamente dos eventos de incendio, una reducción notable respecto a los doce incidentes del mes anterior (2026‑11). Esta disminución refleja una tendencia a la baja en la frecuencia de incendios reportados en el período analizado.\n\nEl evento más grave fue un incendio de severidad crítica en el estado Falcón, reportado por Notiapure (Notiapure). Los detalles específicos del daño material o de posibles víctimas no fueron divulgados en la fuente disponible, pero se confirmó la existencia del siniestro y su alta peligrosidad.\n\nOtro incendio relevante ocurrió en la capital, Caracas, donde la quema de basura provocó un incendio de vegetación que alcanzó tres casas en el sector La Cañada (Barrio Camboya) de la parroquia 23 de Enero, según La Prensa de Monagas (La Prensa de Monagas). El fuego se originó por la combustión de desechos sólidos acumulados y se extendió hacia estructuras residenciales, generando daños materiales en las viviendas afectadas.\n\nEn conjunto, los dos incidentes registrados en diciembre mostraron impactos diferentes: uno de carácter crítico en Falcón y otro de menor escala pero con afectación a la vivienda en Caracas. La reducción del número total de incendios respecto al mes previo sugiere una posible mejora en la prevención o en la respuesta temprana, aunque la gravedad de los eventos sigue siendo una preocupación para la Cruz Roja Venezolana.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron cuatro incendios, una disminución notable respecto a los doce eventos reportados en noviembre de 2026 (12 evento(s) registrados entonces vs. 4 en este período). Esta reducción se refleja en la menor cantidad de incidentes con daños materiales y personas afectadas, aunque la gravedad de algunos casos siguió siendo alta.\n\nUno de los eventos críticos fue el incendio en el estado Falcón, catalogado con severidad crítica según la información suministrada (Notiapure). Las autoridades locales activaron los protocolos de emergencia y se reportó la intervención de los cuerpos de bomberos para contener las llamas, aunque los detalles específicos de víctimas o daños materiales no fueron publicados en la fuente citada.\n\nEn el estado Táchira, un incendio en un almacén de pirotecnia en La Fría provocó una explosión que dejó al menos quince heridos, según los reportes de la prensa local (Diario El Tiempo (Trujillo)). El siniestro ocurrió en el mercado del sector 19 de Abril durante la noche del 15 de diciembre, generando una rápida respuesta de los servicios de salud y de protección civil para atender a los afectados.\n\nOtros incidentes de menor escala también fueron atendidos durante el mismo período: un incendio fue controlado en el sector Los Palencias, en la carretera nacional Barinas‑Guanare, gracias a la acción de los funcionarios de protección civil (La Noticia de Barinas); y una quema de basura provocó un incendio de vegetación que alcanzó tres casas en el barrio Camboya, parroquia 23 de Enero, Caracas, donde los residentes fueron evacuados y se evitó una mayor propagación (La Prensa de Monagas).",
   "fuentes": [
+    {
+      "nombre": "Diario El Tiempo (Trujillo)",
+      "link": "https://diarioeltiempo.com.ve/explosion-en-almacen-de-pirotecnia-en-la-fria-tachira-deja-al-menos-15-heridos/"
+    },
     {
       "nombre": "Notiapure",
       "link": "https://notiapure.com.ve/sucesos/accidente-en-la-coro-moron-deja-dos-fallecidos/"
+    },
+    {
+      "nombre": "La Noticia de Barinas",
+      "link": "https://lanoticiadebarinas.com/2026/12/incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare/?utm_source=rss&utm_medium=rss&utm_campaign=incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare"
     },
     {
       "nombre": "La Prensa de Monagas",
