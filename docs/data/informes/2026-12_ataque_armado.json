@@ -3,19 +3,23 @@
   "tipo": "ataque_armado",
   "tipo_label": "Ataque armado",
   "cerrado": false,
-  "generado": "2026-12-16T07:51:33.029445+00:00",
-  "actualizado_hasta": "2026-12-11T17:52:03.780591+00:00",
-  "total_eventos": 1,
+  "generado": "2026-12-17T00:36:22.387841+00:00",
+  "actualizado_hasta": "2026-12-17T00:35:22.880830+00:00",
+  "total_eventos": 2,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 1,
-    "actual": 1
+    "actual": 2
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registró un solo evento de ataque armado, idéntico al número de incidentes reportados en el mes anterior (2026‑11): 1 evento(s) registrados entonces vs. 1 en este período.\n\nEl único hecho ocurrido fue un ataque armado en La Guaira, catalogado con severidad crítica según la información disponible (La Verdad (Zulia)).\n\nAl no haberse registrado otros incidentes de esta categoría durante el período, la cifra se mantiene estable respecto al mes previo, sin evidenciar un aumento ni una disminución en la frecuencia de ataques armados.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron dos eventos de ataque armado, frente a uno solo en noviembre de 2026, lo que representa un aumento de la actividad violenta en el país (comparación con el período anterior). \n\nEl primero de los incidentes fue un ataque armado de severidad crítica ocurrido en La Guaira, que provocó daños materiales significativos y dejó heridos, según informó La Verdad (Zulia) (La Verdad). \n\nOtro hecho relevante fue la frustración de un sicariato en el barrio 5 de Julio de Maracaibo, donde la Policía Nacional Bolivariana detuvo a Robinson Antonio Zárraga Atencio, presunto integrante de la banda \"El Caracas\", evitando posibles víctimas y daños adicionales (Noticia al Dia).",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/"
+    },
+    {
+      "nombre": "Noticia al Dia (Zulia)",
+      "link": "https://www.noticialdia.com/al-dia/frustraron-sicariato-en-maracaibo-cayo-presunto-integrante-de-la-banda-el-caracas/"
     }
   ]
 }

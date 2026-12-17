@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "ataque_armado",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Noticia al Dia (Zulia)",
+        "link": "https://www.noticialdia.com/al-dia/frustraron-sicariato-en-maracaibo-cayo-presunto-integrante-de-la-banda-el-caracas/",
+        "fecha": "2026-12-16T20:50:00+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-16T20:50:00+00:00",
+    "fecha_evento_temprana": "2026-12-16T20:50:00+00:00",
+    "fecha_deteccion": "2026-12-17T00:35:22.880830+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "ataque_armado::Distrito Capital::2026-12-16",
+    "titulo": "Ataque armado en Distrito Capital",
+    "texto": "📌 Ataque armado en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 16/12/2026, 4:50 p.m.\n🔎 Detectado por el sistema: 16/12/2026, 8:35 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/al-dia/frustraron-sicariato-en-maracaibo-cayo-presunto-integrante-de-la-banda-el-caracas/"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Distrito Capital",
     "municipio": null,
