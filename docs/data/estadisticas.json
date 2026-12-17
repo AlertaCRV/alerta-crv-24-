@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-17T00:35:23.487233+00:00",
+  "actualizado": "2026-12-17T06:38:29.797777+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-16T20:50:00+00:00"
+    "hasta": "2026-12-17T00:34:56+00:00"
   },
-  "total_eventos": 745,
+  "total_eventos": 746,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,7 +14,7 @@
     "orden_publico": 280,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 76,
+    "incendio": 77,
     "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
@@ -99,6 +99,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Barinas",
+      "total": 41,
+      "confirmados": 3,
+      "por_severidad": {
+        "alto": 5,
+        "medio": 16,
+        "bajo": 13,
+        "critico": 5,
+        "sin_clasificar": 2
+      },
+      "indice_gravedad": 2.05,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Miranda",
       "total": 41,
       "confirmados": 5,
@@ -110,20 +124,6 @@
         "sin_clasificar": 1
       },
       "indice_gravedad": 2.23,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Barinas",
-      "total": 40,
-      "confirmados": 3,
-      "por_severidad": {
-        "alto": 5,
-        "medio": 15,
-        "bajo": 13,
-        "critico": 5,
-        "sin_clasificar": 2
-      },
-      "indice_gravedad": 2.05,
       "severidad_mapa": "medio"
     },
     {
@@ -423,7 +423,8 @@
       "orden_publico": 16,
       "infraestructura_agua": 1,
       "salud_publica": 5,
-      "infraestructura_electrica": 4
+      "infraestructura_electrica": 4,
+      "incendio": 1
     },
     "Sucre": {
       "inundacion": 4,
@@ -587,7 +588,7 @@
   "por_severidad": {
     "alto": 173,
     "critico": 94,
-    "medio": 244,
+    "medio": 245,
     "bajo": 201,
     "sin_clasificar": 33
   },
@@ -655,7 +656,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 3
+      "2026-12": 4
     },
     "vialidad": {
       "2026-08": 10,
