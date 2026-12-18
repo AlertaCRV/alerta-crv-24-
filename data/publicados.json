@@ -1,46 +1,4 @@
 {
-  "orden_publico::Distrito Capital::2026-12-14": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-14T23:01:17.223752+00:00",
-    "fecha_evento_temprana": "2026-12-14T20:01:16+00:00",
-    "municipio": null
-  },
-  "orden_publico::La Guaira::2026-12-14": {
-    "severidad": "bajo",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-14T23:01:22.217148+00:00",
-    "fecha_evento_temprana": "2026-12-14T15:40:02+00:00",
-    "municipio": null
-  },
-  "orden_publico::Zulia::2026-12-14": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-14T23:02:26.301511+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:44:20+00:00",
-    "municipio": null
-  },
-  "vialidad::Anzoategui::2026-12-14": {
-    "severidad": "critico",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-14T23:02:30.823420+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "municipio": null
-  },
-  "vialidad::Distrito Capital::2026-12-14": {
-    "severidad": "critico",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-14T23:02:57.844244+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "municipio": null
-  },
-  "vialidad::Miranda::2026-12-14": {
-    "severidad": "critico",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-14T23:03:02.304362+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "municipio": null
-  },
   "orden_publico::Zulia::2026-12-15": {
     "severidad": "alto",
     "confirmado": false,

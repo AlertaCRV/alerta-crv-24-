@@ -3,15 +3,15 @@
   "tipo": "orden_publico",
   "tipo_label": "Orden público",
   "cerrado": false,
-  "generado": "2026-12-17T00:37:38.398933+00:00",
-  "actualizado_hasta": "2026-12-16T18:29:36.262926+00:00",
-  "total_eventos": 14,
+  "generado": "2026-12-18T01:49:07.504541+00:00",
+  "actualizado_hasta": "2026-12-17T13:47:20.442974+00:00",
+  "total_eventos": 17,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 67,
-    "actual": 14
+    "actual": 17
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron 14 incidentes de orden público, una reducción notable respecto a los 67 eventos del mes anterior (noviembre de 2026). Esta disminución se refleja en la menor cantidad de episodios con daños materiales o personas lesionadas, aunque persisten situaciones de alta severidad en algunos estados.\n\nEn el estado Lara, una caravana que acompañaba a la líder opositoria María Corina Machado fue agredida por simpatizantes del chavismo al salir del estado, en un tramo donde se aprovechó un peaje para atacar los vehículos con palos, piedras y las manos. Los agresores causaron daños en vidrios, retrovisores y carrocerías, pero no se reportaron personas lesionadas (La Verdad).\n\nEn el estado Zulia, las autoridades del Cuerpo de Policía Bolivariana del Estado Zulia detuvieron a cuatro personas tras su participación en hechos de violencia física, lesiones y alteración del orden público en los municipios de Maracaibo y Francisco Javier Pulgar. Los incidentes incluyeron el uso de una botella, un tubo y confrontaciones en un punto de venta, lo que derivó en la privación de libertad de los implicados (Noticia al Dia).",
+  "narrativa": "En el mes de diciembre de 2026 se registraron 17 eventos de orden público, una disminución notable respecto a los 67 eventos contabilizados en noviembre de 2026. Esta reducción se observa pese a la persistencia de incidentes de alta severidad en distintas regiones del país.\n\nEn el estado Lara, grupos de simpatizantes del chavismo agredieron la caravana que acompañaba a la líder opositora María Corina Machado en su paso hacia Guanare, estado Portuguesa. Los agresores golpearon vehículos con palos y piedras, provocando daños en vidrios, retrovisores y carrocerías, aunque no se reportaron personas lesionadas (La Verdad). El ataque se produjo en un tramo de salida del estado Lara, donde los manifestantes se interpusieron en la vía y aprovecharon un peaje para perpetrar la violencia.\n\nEn el estado Zulia, cuatro personas fueron privadas de libertad por el Cuerpo de Policía Bolivariana del Estado Zulia tras participar en hechos de violencia física, lesiones y alteración del orden público en los municipios de Maracaibo y Francisco Javier Pulgar. Los detenidos fueron acusados de herir a otras personas con una botella, golpear con un tubo y generar disturbios en un punto de venta (Noticia al Dia).",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
@@ -56,6 +56,10 @@
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/familiares-exigen-una-navidad-sin-presos-politicos-en-el-pais/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
     },
     {
       "nombre": "Maturin News",
