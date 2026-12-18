@@ -1,5 +1,57 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": "Rivas Dávila",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/",
+        "fecha": "2026-12-18T13:49:44+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-18T13:49:44+00:00",
+    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
+    "fecha_deteccion": "2026-12-18T14:16:37.555597+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-18",
+    "titulo": "Incendio en Municipio Rivas Dávila, Merida",
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 18/12/2026, 9:49 a.m.\n🔎 Detectado por el sistema: 18/12/2026, 10:16 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": "Samuel Darío Maldonado",
+    "parroquia": "Hernández",
+    "severidad": "alto",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/",
+        "fecha": "2026-12-18T13:49:44+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-18T13:49:44+00:00",
+    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
+    "fecha_deteccion": "2026-12-18T14:16:41.587240+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-18",
+    "titulo": "Incendio en Parroquia Hernández, Municipio Samuel Darío Maldonado, Tachira",
+    "texto": "📌 Incendio en Parroquia Hernández, Municipio Samuel Darío Maldonado, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Hernández, Municipio Samuel Darío Maldonado, Tachira\n🕒 Hecho reportado: 18/12/2026, 9:49 a.m.\n🔎 Detectado por el sistema: 18/12/2026, 10:16 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Distrito Capital",
     "municipio": null,
