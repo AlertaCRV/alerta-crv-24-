@@ -5,25 +5,35 @@
     "municipio": "Rivas Dávila",
     "parroquia": null,
     "severidad": "alto",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
+    "score": 1.65,
+    "confirmado": true,
+    "num_fuentes": 3,
     "fuentes": [
       {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/",
-        "fecha": "2026-12-18T13:49:44+00:00"
+        "nombre": "La Verdad de Monagas",
+        "link": "https://laverdaddemonagas.com/2026/12/18/organismos-de-rescate-trabajan-para-controlar-incendio-forestal-entre-merida-y-tachira/",
+        "fecha": "2026-12-18T18:59:22+00:00"
+      },
+      {
+        "nombre": "La Prensa de Lara",
+        "link": "https://laprensadelara.com/nacionales/incendio-forestal-en-merida-se-extiende/",
+        "fecha": "2026-12-18T17:00:02+00:00"
+      },
+      {
+        "nombre": "Primicia (Bolivar)",
+        "link": "https://primicia.com.ve/sucesos/incendio-forestal-merida-avanza-hacia-tachira/",
+        "fecha": "2026-12-18T16:15:43+00:00"
       }
     ],
     "es_reporte_filial": false,
     "resumen_consolidado": null,
-    "fecha_evento": "2026-12-18T13:49:44+00:00",
-    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
-    "fecha_deteccion": "2026-12-18T14:16:37.555597+00:00",
+    "fecha_evento": "2026-12-18T18:59:22+00:00",
+    "fecha_evento_temprana": "2026-12-18T16:15:43+00:00",
+    "fecha_deteccion": "2026-12-18T19:03:45.925353+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "incendio::Merida::2026-12-18",
     "titulo": "Incendio en Municipio Rivas Dávila, Merida",
-    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 18/12/2026, 9:49 a.m.\n🔎 Detectado por el sistema: 18/12/2026, 10:16 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/"
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 18/12/2026, 2:59 p.m.\n🔎 Detectado por el sistema: 18/12/2026, 3:03 p.m.\n📊 Fuentes independientes: 3 (score 1.65)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad de Monagas: https://laverdaddemonagas.com/2026/12/18/organismos-de-rescate-trabajan-para-controlar-incendio-forestal-entre-merida-y-tachira/\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/incendio-forestal-en-merida-se-extiende/\n  • Primicia (Bolivar): https://primicia.com.ve/sucesos/incendio-forestal-merida-avanza-hacia-tachira/"
   },
   {
     "tipo": "incendio",
