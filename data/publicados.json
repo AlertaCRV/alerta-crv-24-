@@ -1,11 +1,4 @@
 {
-  "orden_publico::Zulia::2026-12-15": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-15T16:37:37.281618+00:00",
-    "fecha_evento_temprana": "2026-12-15T15:31:10+00:00",
-    "municipio": null
-  },
   "incendio::Distrito Capital::2026-12-16": {
     "severidad": "medio",
     "confirmado": false,
@@ -71,9 +64,9 @@
   },
   "incendio::Merida::2026-12-18": {
     "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-18T14:16:37.555597+00:00",
-    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-18T19:03:45.925353+00:00",
+    "fecha_evento_temprana": "2026-12-18T16:15:43+00:00",
     "municipio": "Rivas Dávila"
   },
   "incendio::Tachira::2026-12-18": {

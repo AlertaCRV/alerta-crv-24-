@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18T14:16:47.373142+00:00",
+  "actualizado": "2026-12-18T19:03:51.697967+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-18T13:49:44+00:00"
+    "hasta": "2026-12-18T18:59:22+00:00"
   },
-  "total_eventos": 751,
+  "total_eventos": 752,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,7 +14,7 @@
     "orden_publico": 283,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 79,
+    "incendio": 80,
     "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
@@ -169,15 +169,15 @@
     },
     {
       "estado": "Merida",
-      "total": 25,
-      "confirmados": 0,
+      "total": 26,
+      "confirmados": 1,
       "por_severidad": {
-        "alto": 14,
+        "alto": 15,
         "bajo": 6,
         "medio": 4,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.33,
+      "indice_gravedad": 2.36,
       "severidad_mapa": "medio"
     },
     {
@@ -561,7 +561,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 4,
+      "incendio": 5,
       "salud_publica": 1,
       "tormenta_electrica": 1
     },
@@ -586,7 +586,7 @@
     }
   },
   "por_severidad": {
-    "alto": 175,
+    "alto": 176,
     "critico": 94,
     "medio": 248,
     "bajo": 201,
@@ -656,7 +656,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 6
+      "2026-12": 7
     },
     "vialidad": {
       "2026-08": 10,
