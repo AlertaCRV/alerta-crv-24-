@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18T19:03:51.697967+00:00",
+  "actualizado": "2026-12-18T22:46:48.832850+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-18T18:59:22+00:00"
+    "hasta": "2026-12-18T22:27:28+00:00"
   },
-  "total_eventos": 752,
+  "total_eventos": 754,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,7 +14,7 @@
     "orden_publico": 283,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 80,
+    "incendio": 81,
     "vialidad": 42,
     "sismo": 10,
     "escasez_combustible": 2,
@@ -23,7 +23,7 @@
     "infraestructura_agua": 29,
     "accidente_transporte": 4,
     "derrame_petrolero": 8,
-    "ataque_armado": 11,
+    "ataque_armado": 12,
     "emergencia_metro": 2,
     "motin_carcelario": 1
   },
@@ -58,10 +58,10 @@
     },
     {
       "estado": "Tachira",
-      "total": 59,
-      "confirmados": 5,
+      "total": 60,
+      "confirmados": 6,
       "por_severidad": {
-        "alto": 25,
+        "alto": 26,
         "bajo": 8,
         "medio": 12,
         "critico": 9,
@@ -128,15 +128,15 @@
     },
     {
       "estado": "Falcon",
-      "total": 39,
+      "total": 40,
       "confirmados": 8,
       "por_severidad": {
         "alto": 9,
         "bajo": 9,
         "medio": 18,
-        "critico": 3
+        "critico": 4
       },
-      "indice_gravedad": 2.15,
+      "indice_gravedad": 2.2,
       "severidad_mapa": "medio"
     },
     {
@@ -457,7 +457,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 11,
+      "incendio": 12,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -501,7 +501,8 @@
       "incendio": 5,
       "infraestructura_electrica": 1,
       "sismo": 1,
-      "vialidad": 1
+      "vialidad": 1,
+      "ataque_armado": 1
     },
     "Yaracuy": {
       "inundacion": 6,
@@ -586,8 +587,8 @@
     }
   },
   "por_severidad": {
-    "alto": 176,
-    "critico": 94,
+    "alto": 177,
+    "critico": 95,
     "medio": 248,
     "bajo": 201,
     "sin_clasificar": 33
@@ -656,7 +657,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 7
+      "2026-12": 8
     },
     "vialidad": {
       "2026-08": 10,
@@ -702,7 +703,7 @@
       "2026-08": 1,
       "2026-10": 7,
       "2026-11": 1,
-      "2026-12": 2
+      "2026-12": 3
     },
     "emergencia_metro": {
       "2026-08": 1,
