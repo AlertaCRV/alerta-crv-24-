@@ -68,5 +68,19 @@
     "fecha_deteccion": "2026-12-17T13:47:20.442974+00:00",
     "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
     "municipio": "Urdaneta"
+  },
+  "incendio::Merida::2026-12-18": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-18T14:16:37.555597+00:00",
+    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
+    "municipio": "Rivas Dávila"
+  },
+  "incendio::Tachira::2026-12-18": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-18T14:16:41.587240+00:00",
+    "fecha_evento_temprana": "2026-12-18T13:49:44+00:00",
+    "municipio": "Samuel Darío Maldonado"
   }
 }
