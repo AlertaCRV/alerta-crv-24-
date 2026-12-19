@@ -1,18 +1,4 @@
 {
-  "orden_publico::Distrito Capital::2026-12-16": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-16T18:29:36.262926+00:00",
-    "fecha_evento_temprana": "2026-12-16T16:51:02+00:00",
-    "municipio": null
-  },
-  "incendio::Tachira::2026-12-16": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-16T18:29:40.986356+00:00",
-    "fecha_evento_temprana": "2026-12-16T13:00:03+00:00",
-    "municipio": "García De Hevia"
-  },
   "ataque_armado::Distrito Capital::2026-12-16": {
     "severidad": "bajo",
     "confirmado": false,
