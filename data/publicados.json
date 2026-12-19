@@ -75,5 +75,12 @@
     "fecha_deteccion": "2026-12-19T07:05:03.604395+00:00",
     "fecha_evento_temprana": "2026-12-19T02:48:17+00:00",
     "municipio": "Simón Rodríguez"
+  },
+  "incendio::Merida::2026-12-19": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-19T17:44:14.882366+00:00",
+    "fecha_evento_temprana": "2026-12-19T17:20:47+00:00",
+    "municipio": null
   }
 }
