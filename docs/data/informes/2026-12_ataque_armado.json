@@ -3,19 +3,23 @@
   "tipo": "ataque_armado",
   "tipo_label": "Ataque armado",
   "cerrado": false,
-  "generado": "2026-12-18T01:47:50.806320+00:00",
-  "actualizado_hasta": "2026-12-17T00:35:22.880830+00:00",
-  "total_eventos": 2,
+  "generado": "2026-12-19T01:48:30.399930+00:00",
+  "actualizado_hasta": "2026-12-18T22:46:30.767356+00:00",
+  "total_eventos": 3,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 1,
-    "actual": 2
+    "actual": 3
   },
-  "narrativa": "En el mes de diciembre de 2026 se contabilizaron dos eventos de ataque armado, frente a uno registrado en el período anterior (noviembre de 2026). Esta duplicación de incidentes evidencia un incremento en la actividad violenta en la zona durante el último mes.\n\nEl primer hecho ocurrió en La Guaira, donde se reportó un ataque armado de severidad crítica que provocó daños materiales y generó preocupación en la población local (La Verdad). Los detalles sobre el número de heridos o víctimas fatales no fueron especificados en la fuente, pero la calificación de \"crítico\" indica un impacto significativo.\n\nEl segundo evento tuvo lugar en Maracaibo, en el barrio 5 de Julio, donde las fuerzas del Cuerpo de Policía Nacional Bolivariana lograron frustrar un intento de sicariato al capturar en flagrancia a Robinson Antonio Zárraga Atencio, presunto integrante de la banda criminal \"El Caracas\" (Noticia al Dia). La detención evitó posibles homicidios y se consideró un éxito operativo para la autoridad policial.\n\nEn conjunto, los dos incidentes de diciembre reflejan una tendencia al alza en los ataques armados, lo que obliga a reforzar las medidas de seguridad y la coordinación entre las fuerzas de seguridad y la Cruz Roja Venezolana para atender a posibles víctimas y mitigar los daños materiales.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron tres eventos de ataque armado, frente a uno solo en el mes anterior (2026‑11) (Comparación con el período anterior). Este incremento refleja una escalada de la violencia en distintas regiones del país.\n\nEn La Guaira se reportó un ataque armado de severidad crítica, que provocó daños materiales y generó preocupación en la población local (La Verdad). Los detalles específicos del incidente no fueron divulgados en la fuente, pero se confirmó la gravedad del hecho.\n\nEn el estado Falcón, dentro de la urbanización Los Médanos de Coro, un disparo mortal dejó a Emirto José Graterol Graterol, de 67 años, con una herida de arma de fuego; su cuerpo fue hallado en la vivienda de la manzana E (Nuevo Dia). Las autoridades sospechan que desconocidos derribaron la puerta y el protector de la vivienda para perpetrar el ataque, aunque la hora exacta del hecho sigue sin confirmarse.\n\nAdicionalmente, en Maracaibo se frustró un intento de sicariato cuando la Policía Nacional Bolivariana detuvo a Robinson Antonio Zárraga Atencio, presunto integrante de la banda \"El Caracas\", evitando así un posible ataque armado (Noticia al Dia).",
   "fuentes": [
     {
       "nombre": "La Verdad (Zulia)",
       "link": "https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/"
+    },
+    {
+      "nombre": "Nuevo Dia (Falcon)",
+      "link": "https://nuevodia.com.ve/dentro-de-su-casa-asesinaron-a-sexagenario-en-coro/"
     },
     {
       "nombre": "Noticia al Dia (Zulia)",
