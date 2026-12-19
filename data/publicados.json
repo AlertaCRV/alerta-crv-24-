@@ -82,5 +82,12 @@
     "fecha_deteccion": "2026-12-18T22:46:30.767356+00:00",
     "fecha_evento_temprana": "2026-12-18T19:33:13+00:00",
     "municipio": null
+  },
+  "incendio::Tachira::2026-12-19": {
+    "severidad": "alto",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-19T07:05:03.604395+00:00",
+    "fecha_evento_temprana": "2026-12-19T02:48:17+00:00",
+    "municipio": "Simón Rodríguez"
   }
 }
