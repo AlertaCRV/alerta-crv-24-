@@ -3,23 +3,55 @@
   "tipo": "incendio",
   "tipo_label": "Incendio",
   "cerrado": false,
-  "generado": "2026-12-18T01:48:28.531130+00:00",
-  "actualizado_hasta": "2026-12-17T06:38:25.398293+00:00",
-  "total_eventos": 4,
+  "generado": "2026-12-20T02:24:13.639145+00:00",
+  "actualizado_hasta": "2026-12-19T17:44:14.882366+00:00",
+  "total_eventos": 10,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 4
+    "actual": 10
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron cuatro incendios, una reducción notable respecto a los doce eventos del mes anterior (2026‑11) (12 evento(s) registrados entonces vs. 4 en este período). La disminución se observa en la cantidad total de incidentes, aunque algunos de los incendios que sí se presentaron tuvieron consecuencias graves.\n\nEn el estado Falcón se reportó un incendio de severidad crítica, que provocó la pérdida total de varios vehículos y causó dos fallecidos, según la información suministrada por Notiapure (Notiapure). Este suceso se destacó por la rápida propagación del fuego y la dificultad de las labores de rescate.\n\nEn La Fría, Táchira, una explosión en un almacén de pirotecnia desencadenó un incendio de alta severidad, dejando al menos quince heridos y generando una gran alarma en la comunidad local (Diario El Tiempo (Trujillo)). El incidente ocurrió en el mercado del sector 19 de Abril y requirió la intervención de los servicios de emergencia para controlar la llama y atender a los lesionados.\n\nOtros incidentes menores también fueron atendidos durante el mismo período: en la carretera nacional Barinas‑Guanare, el incendio en el sector Los Palencias fue controlado por la protección civil (La Noticia de Barinas); y en Caracas, la quema de basura provocó un incendio de vegetación que alcanzó tres casas en el barrio Camboya, 23 de Enero (La Prensa de Monagas).",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron diez incendios, una disminución respecto a los doce eventos del mes anterior (2026‑11) (Comparación con el período anterior). La reducción de incidentes no implica una menor gravedad, pues varios de los siniestros causaron daños materiales significativos y dejaron heridos.\n\nEn el estado Falcón se reportó un incendio de severidad crítica, catalogado como tal por la fuente Notiapure (Notiapure). En Táchira, la explosión en un almacén de pirotecnia en La Fría provocó al menos quince heridos, situación descrita como incendio de alta severidad por el Diario El Tiempo (Trujillo) (Diario El Tiempo (Trujillo)).\n\nEn Mérida, un incendio de vegetación originado por una falla eléctrica en el sector La Bolsa se extendió hacia Táchira, alcanzando bosques y fuentes de agua; la gravedad del suceso fue calificada como alta por La Verdad (Zulia) (La Verdad (Zulia)). La misma fuente informó que el fuego cruzó al estado vecino, manteniendo la misma severidad. Asimismo, organismos de rescate trabajaron para controlar el incendio que se propagó entre Mérida y Táchira, según La Verdad de Monagas (La Verdad de Monagas).\n\nDos reportes del Diario La Nacion (Tachira) describen la evolución del incendio forestal en la zona de Bailadores: inicialmente no representaba amenaza para los municipios, pero posteriormente avanzó desde Mérida hacia Táchira, manteniéndose como incendio de alta severidad (Diario La Nacion (Tachira)). Finalmente, Primicia (Bolivar) informó que el incendio forestal que avanza entre Mérida y Táchira amenaza caseríos y fuentes de agua, y que más de ciento noventa funcionarios fueron desplegados para su control, también con severidad alta (Primicia (Bolivar)).",
   "fuentes": [
     {
       "nombre": "Diario El Tiempo (Trujillo)",
       "link": "https://diarioeltiempo.com.ve/explosion-en-almacen-de-pirotecnia-en-la-fria-tachira-deja-al-menos-15-heridos/"
     },
     {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/regional/incendio-forestal-de-bailadores-aun-no-representa-amenaza-para-municipios-del-tachira/"
+    },
+    {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/sucesos/incendio-forestal-avanza-desde-merida-a-tachira/"
+    },
+    {
+      "nombre": "La Prensa de Lara",
+      "link": "https://laprensadelara.com/nacionales/incendio-forestal-en-merida-se-extiende/"
+    },
+    {
+      "nombre": "La Verdad (Zulia)",
+      "link": "https://laverdad.com/incendio-de-vegetacion-originado-por-falla-electrica-en-merida-se-extiende-a-tachira/"
+    },
+    {
+      "nombre": "La Verdad de Monagas",
+      "link": "https://laverdaddemonagas.com/2026/12/18/organismos-de-rescate-trabajan-para-controlar-incendio-forestal-entre-merida-y-tachira/"
+    },
+    {
       "nombre": "Notiapure",
       "link": "https://notiapure.com.ve/sucesos/accidente-en-la-coro-moron-deja-dos-fallecidos/"
+    },
+    {
+      "nombre": "Noticia al Dia (Zulia)",
+      "link": "https://www.noticialdia.com/al-dia/incendio-de-bailadores-cruza-hacia-tachira-270-personas-combaten-el-avance-del-fuego-en-los-andes/"
+    },
+    {
+      "nombre": "Primicia (Bolivar)",
+      "link": "https://primicia.com.ve/sucesos/incendio-forestal-merida-avanza-hacia-tachira/"
+    },
+    {
+      "nombre": "Primicia (Bolivar)",
+      "link": "https://primicia.com.ve/nacion/despliegan-mas-de-190-funcionarios-para-controlar-incendio-forestal-en-merida/"
     },
     {
       "nombre": "La Noticia de Barinas",
