@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-19T17:44:19.059918+00:00",
+  "actualizado": "2026-12-20T14:52:07.129865+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-19T17:20:47+00:00"
+    "hasta": "2026-12-20T13:51:01+00:00"
   },
-  "total_eventos": 756,
+  "total_eventos": 757,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 61,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 283,
+    "orden_publico": 284,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 83,
@@ -30,12 +30,12 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 118,
+      "total": 119,
       "confirmados": 21,
       "por_severidad": {
         "alto": 22,
         "medio": 34,
-        "bajo": 40,
+        "bajo": 41,
         "critico": 16,
         "sin_clasificar": 6
       },
@@ -395,7 +395,7 @@
     "Distrito Capital": {
       "deslizamiento": 6,
       "inundacion": 19,
-      "orden_publico": 44,
+      "orden_publico": 45,
       "incendio": 21,
       "vialidad": 8,
       "infraestructura_electrica": 9,
@@ -590,7 +590,7 @@
     "alto": 179,
     "critico": 95,
     "medio": 248,
-    "bajo": 201,
+    "bajo": 202,
     "sin_clasificar": 33
   },
   "serie_mensual_por_tipo": {
@@ -636,7 +636,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 17
+      "2026-12": 18
     },
     "salud_publica": {
       "2026-07": 1,
