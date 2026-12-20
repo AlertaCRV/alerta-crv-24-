@@ -1,5 +1,109 @@
 [
   {
+    "tipo": "vialidad",
+    "ubicacion": "Miranda",
+    "municipio": "Pedro Gual",
+    "parroquia": "Cupira",
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/sucesos/tragedia-vial-cinco-muertos-y-dos-heridos-deja-colision-entre-una-camioneta-y-dos-motos/",
+        "fecha": "2026-12-20T18:56:36+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-20T18:56:36+00:00",
+    "fecha_evento_temprana": "2026-12-20T18:56:36+00:00",
+    "fecha_deteccion": "2026-12-20T19:10:16.245053+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Miranda::2026-12-20",
+    "titulo": "Incidente vial en Parroquia Cupira, Municipio Pedro Gual, Miranda",
+    "texto": "📌 Incidente vial en Parroquia Cupira, Municipio Pedro Gual, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Cupira, Municipio Pedro Gual, Miranda\n🕒 Hecho reportado: 20/12/2026, 2:56 p.m.\n🔎 Detectado por el sistema: 20/12/2026, 3:10 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/tragedia-vial-cinco-muertos-y-dos-heridos-deja-colision-entre-una-camioneta-y-dos-motos/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Miranda",
+    "municipio": "Chacao",
+    "parroquia": "Chacao",
+    "severidad": "critico",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/politica/ninguna-mesa-esta-completa-familiares-y-excarcelados-piden-una-navidad-sin-presos-politicos/",
+        "fecha": "2026-12-20T17:32:54+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-20T17:32:54+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:32:54+00:00",
+    "fecha_deteccion": "2026-12-20T19:10:19.986705+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Miranda::2026-12-20",
+    "titulo": "Orden público en Parroquia Chacao, Municipio Chacao, Miranda",
+    "texto": "📌 Orden público en Parroquia Chacao, Municipio Chacao, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Chacao, Municipio Chacao, Miranda\n🕒 Hecho reportado: 20/12/2026, 1:32 p.m.\n🔎 Detectado por el sistema: 20/12/2026, 3:10 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/politica/ninguna-mesa-esta-completa-familiares-y-excarcelados-piden-una-navidad-sin-presos-politicos/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": null,
+    "parroquia": "San Antonio",
+    "severidad": "critico",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/frontera/bomberos-de-san-antonio-se-suman-a-combate-de-incendio-forestal-merida-tachira/",
+        "fecha": "2026-12-20T17:56:28+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-20T17:56:28+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:56:28+00:00",
+    "fecha_deteccion": "2026-12-20T19:10:24.350603+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-20",
+    "titulo": "Incendio en Parroquia San Antonio, Merida",
+    "texto": "📌 Incendio en Parroquia San Antonio, Merida\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia San Antonio, Merida\n🕒 Hecho reportado: 20/12/2026, 1:56 p.m.\n🔎 Detectado por el sistema: 20/12/2026, 3:10 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/bomberos-de-san-antonio-se-suman-a-combate-de-incendio-forestal-merida-tachira/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": "Bolívar",
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/frontera/bomberos-de-san-antonio-se-suman-a-combate-de-incendio-forestal-merida-tachira/",
+        "fecha": "2026-12-20T17:56:28+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-20T17:56:28+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:56:28+00:00",
+    "fecha_deteccion": "2026-12-20T19:10:28.543070+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-20",
+    "titulo": "Incendio en Municipio Bolívar, Tachira",
+    "texto": "📌 Incendio en Municipio Bolívar, Tachira\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Bolívar, Tachira\n🕒 Hecho reportado: 20/12/2026, 1:56 p.m.\n🔎 Detectado por el sistema: 20/12/2026, 3:10 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/frontera/bomberos-de-san-antonio-se-suman-a-combate-de-incendio-forestal-merida-tachira/"
+  },
+  {
     "tipo": "orden_publico",
     "ubicacion": "Distrito Capital",
     "municipio": null,
