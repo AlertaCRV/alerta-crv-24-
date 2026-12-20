@@ -40,5 +40,33 @@
     "fecha_deteccion": "2026-12-20T14:52:06.322925+00:00",
     "fecha_evento_temprana": "2026-12-20T13:51:01+00:00",
     "municipio": null
+  },
+  "vialidad::Miranda::2026-12-20": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-20T19:10:16.245053+00:00",
+    "fecha_evento_temprana": "2026-12-20T18:56:36+00:00",
+    "municipio": "Pedro Gual"
+  },
+  "orden_publico::Miranda::2026-12-20": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-20T19:10:19.986705+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:32:54+00:00",
+    "municipio": "Chacao"
+  },
+  "incendio::Merida::2026-12-20": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-20T19:10:24.350603+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:56:28+00:00",
+    "municipio": null
+  },
+  "incendio::Tachira::2026-12-20": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-20T19:10:28.543070+00:00",
+    "fecha_evento_temprana": "2026-12-20T17:56:28+00:00",
+    "municipio": "Bolívar"
   }
 }

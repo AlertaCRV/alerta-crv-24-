@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-20T14:52:07.129865+00:00",
+  "actualizado": "2026-12-20T19:10:31.867615+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-20T13:51:01+00:00"
+    "hasta": "2026-12-20T18:56:36+00:00"
   },
-  "total_eventos": 757,
+  "total_eventos": 761,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
     "infraestructura_electrica": 61,
     "deslizamiento": 46,
     "colapso_estructural": 6,
-    "orden_publico": 284,
+    "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 83,
-    "vialidad": 42,
+    "incendio": 85,
+    "vialidad": 43,
     "sismo": 10,
     "escasez_combustible": 2,
     "sequia": 6,
@@ -58,16 +58,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 61,
+      "total": 62,
       "confirmados": 7,
       "por_severidad": {
         "alto": 27,
         "bajo": 8,
         "medio": 12,
-        "critico": 9,
+        "critico": 10,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.66,
+      "indice_gravedad": 2.68,
       "severidad_mapa": "alto"
     },
     {
@@ -99,6 +99,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Miranda",
+      "total": 43,
+      "confirmados": 5,
+      "por_severidad": {
+        "alto": 8,
+        "medio": 12,
+        "critico": 9,
+        "bajo": 13,
+        "sin_clasificar": 1
+      },
+      "indice_gravedad": 2.31,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Barinas",
       "total": 41,
       "confirmados": 3,
@@ -110,20 +124,6 @@
         "sin_clasificar": 2
       },
       "indice_gravedad": 2.05,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Miranda",
-      "total": 41,
-      "confirmados": 5,
-      "por_severidad": {
-        "alto": 8,
-        "medio": 12,
-        "critico": 7,
-        "bajo": 13,
-        "sin_clasificar": 1
-      },
-      "indice_gravedad": 2.23,
       "severidad_mapa": "medio"
     },
     {
@@ -169,15 +169,16 @@
     },
     {
       "estado": "Merida",
-      "total": 27,
+      "total": 28,
       "confirmados": 1,
       "por_severidad": {
         "alto": 16,
         "bajo": 6,
         "medio": 4,
-        "sin_clasificar": 1
+        "sin_clasificar": 1,
+        "critico": 1
       },
-      "indice_gravedad": 2.38,
+      "indice_gravedad": 2.44,
       "severidad_mapa": "medio"
     },
     {
@@ -457,7 +458,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 13,
+      "incendio": 14,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -481,9 +482,9 @@
       "explosion": 1,
       "inundacion": 6,
       "deslizamiento": 1,
-      "orden_publico": 19,
+      "orden_publico": 20,
       "infraestructura_agua": 2,
-      "vialidad": 1
+      "vialidad": 2
     },
     "Nueva Esparta": {
       "incendio": 2,
@@ -562,7 +563,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 6,
+      "incendio": 7,
       "salud_publica": 1,
       "tormenta_electrica": 1
     },
@@ -588,7 +589,7 @@
   },
   "por_severidad": {
     "alto": 179,
-    "critico": 95,
+    "critico": 99,
     "medio": 248,
     "bajo": 202,
     "sin_clasificar": 33
@@ -636,7 +637,7 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 18
+      "2026-12": 19
     },
     "salud_publica": {
       "2026-07": 1,
@@ -657,14 +658,14 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 10
+      "2026-12": 12
     },
     "vialidad": {
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 5
+      "2026-12": 6
     },
     "sismo": {
       "2026-08": 5,
