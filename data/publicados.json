@@ -1,25 +1,4 @@
 {
-  "orden_publico::Distrito Capital::2026-12-17": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-17T13:47:11.622488+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "municipio": null
-  },
-  "orden_publico::Falcon::2026-12-17": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-17T13:47:15.914314+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "municipio": null
-  },
-  "orden_publico::Lara::2026-12-17": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-17T13:47:20.442974+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "municipio": "Urdaneta"
-  },
   "incendio::Merida::2026-12-18": {
     "severidad": "alto",
     "confirmado": true,
@@ -53,6 +32,13 @@
     "confirmado": false,
     "fecha_deteccion": "2026-12-19T17:44:14.882366+00:00",
     "fecha_evento_temprana": "2026-12-19T17:20:47+00:00",
+    "municipio": null
+  },
+  "orden_publico::Distrito Capital::2026-12-20": {
+    "severidad": "bajo",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-20T14:52:06.322925+00:00",
+    "fecha_evento_temprana": "2026-12-20T13:51:01+00:00",
     "municipio": null
   }
 }
