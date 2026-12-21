@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-20T19:10:31.867615+00:00",
+  "actualizado": "2026-12-21T07:49:59.926784+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-20T18:56:36+00:00"
+    "hasta": "2026-12-21T05:00:00+00:00"
   },
-  "total_eventos": 761,
+  "total_eventos": 764,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,10 +14,10 @@
     "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 85,
+    "incendio": 87,
     "vialidad": 43,
     "sismo": 10,
-    "escasez_combustible": 2,
+    "escasez_combustible": 3,
     "sequia": 6,
     "explosion": 2,
     "infraestructura_agua": 29,
@@ -43,6 +43,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Tachira",
+      "total": 63,
+      "confirmados": 7,
+      "por_severidad": {
+        "alto": 27,
+        "bajo": 8,
+        "medio": 13,
+        "critico": 10,
+        "sin_clasificar": 5
+      },
+      "indice_gravedad": 2.67,
+      "severidad_mapa": "alto"
+    },
+    {
       "estado": "Zulia",
       "total": 62,
       "confirmados": 12,
@@ -55,20 +69,6 @@
       },
       "indice_gravedad": 2.36,
       "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Tachira",
-      "total": 62,
-      "confirmados": 7,
-      "por_severidad": {
-        "alto": 27,
-        "bajo": 8,
-        "medio": 12,
-        "critico": 10,
-        "sin_clasificar": 5
-      },
-      "indice_gravedad": 2.68,
-      "severidad_mapa": "alto"
     },
     {
       "estado": "Lara",
@@ -169,16 +169,16 @@
     },
     {
       "estado": "Merida",
-      "total": 28,
-      "confirmados": 1,
+      "total": 30,
+      "confirmados": 2,
       "por_severidad": {
         "alto": 16,
         "bajo": 6,
-        "medio": 4,
+        "medio": 6,
         "sin_clasificar": 1,
         "critico": 1
       },
-      "indice_gravedad": 2.44,
+      "indice_gravedad": 2.41,
       "severidad_mapa": "medio"
     },
     {
@@ -458,7 +458,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 14,
+      "incendio": 15,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -563,9 +563,10 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 7,
+      "incendio": 8,
       "salud_publica": 1,
-      "tormenta_electrica": 1
+      "tormenta_electrica": 1,
+      "escasez_combustible": 1
     },
     "Delta Amacuro": {
       "derrame_petrolero": 1,
@@ -590,7 +591,7 @@
   "por_severidad": {
     "alto": 179,
     "critico": 99,
-    "medio": 248,
+    "medio": 251,
     "bajo": 202,
     "sin_clasificar": 33
   },
@@ -658,7 +659,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 12
+      "2026-12": 14
     },
     "vialidad": {
       "2026-08": 10,
@@ -676,7 +677,8 @@
     },
     "escasez_combustible": {
       "2026-08": 1,
-      "2026-09": 1
+      "2026-09": 1,
+      "2026-12": 1
     },
     "sequia": {
       "2026-08": 6

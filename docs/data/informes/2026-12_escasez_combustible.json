@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "escasez_combustible",
+  "tipo_label": "Escasez de combustible",
+  "cerrado": false,
+  "generado": "2026-12-21T07:51:05.107436+00:00",
+  "actualizado_hasta": "2026-12-21T07:49:58.582695+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 0,
+    "actual": 1
+  },
+  "narrativa": "Durante el mes de diciembre de 2026 se registró un único caso de escasez de combustible en el estado Mérida, lo que representa un aumento respecto al período anterior, en el que no se reportó ningún evento de esta naturaleza (Comparación proporcionada). Esta diferencia se evidencia en la comparación con noviembre de 2026, donde se contabilizaron 0 eventos frente a 1 en el presente mes.\n\nEn Mérida, las familias y comerciantes enfrentaron interrupciones eléctricas que oscilaron entre 8 y 16 horas diarias, acompañadas de largas colas en las estaciones de servicio durante la temporada decembrina (Reporteros de Merida). El dirigente Claudio Bárcenas denunció que la constante inestabilidad del suministro eléctrico y la falta de gasolina mantienen a la población en una situación crítica, calificando el problema como \"gravísimo\" y exigiendo una rectificación inmediata por parte del gobierno (Reporteros de Merida). Estas condiciones obligaron a muchos hogares a permanecer sin luz durante hasta 16 horas continuas, lo que agravó la escasez de combustible al impedir el uso de generadores y otros equipos de respaldo.\n\nEl escenario descrito ha generado preocupación entre los actores sociales y autoridades locales, quienes señalan la necesidad de acciones urgentes para restablecer tanto el suministro eléctrico como el abastecimiento de gasolina antes de que la falta de recursos afecte de manera más profunda la vida cotidiana y la actividad comercial en la región (Reporteros de Merida).",
+  "fuentes": [
+    {
+      "nombre": "Reporteros de Merida",
+      "link": "https://www.reporterosdemerida.com.ve/2026/12/claudio-barcenas-hasta-16-horas-sin-luz.html"
+    }
+  ]
+}

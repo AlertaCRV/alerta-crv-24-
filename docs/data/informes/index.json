@@ -12,7 +12,7 @@
     "tipo": "sismo",
     "tipo_label": "Sismo",
     "cerrado": false,
-    "generado": "2026-12-20T02:25:04.142605+00:00",
+    "generado": "2026-12-21T07:52:10.038805+00:00",
     "total_eventos": 1
   },
   {
@@ -46,6 +46,14 @@
     "cerrado": false,
     "generado": "2026-12-13T14:25:43.987749+00:00",
     "total_eventos": 16
+  },
+  {
+    "periodo": "2026-12",
+    "tipo": "escasez_combustible",
+    "tipo_label": "Escasez de combustible",
+    "cerrado": false,
+    "generado": "2026-12-21T07:51:05.107436+00:00",
+    "total_eventos": 1
   },
   {
     "periodo": "2026-12",
