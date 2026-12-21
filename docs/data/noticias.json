@@ -1,5 +1,88 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": "Rivas Dávila",
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 1.2,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/",
+        "fecha": "2026-12-21T05:00:00+00:00"
+      },
+      {
+        "nombre": "Reporteros de Merida",
+        "link": "https://www.reporterosdemerida.com.ve/2026/12/gobernador-arnaldo-sanchez-respalda.html",
+        "fecha": "2026-12-21T03:10:39+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-21T05:00:00+00:00",
+    "fecha_evento_temprana": "2026-12-21T03:10:39+00:00",
+    "fecha_deteccion": "2026-12-21T07:49:50.100204+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-21",
+    "titulo": "Incendio en Municipio Rivas Dávila, Merida",
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 21/12/2026, 1:00 a.m.\n🔎 Detectado por el sistema: 21/12/2026, 3:49 a.m.\n📊 Fuentes independientes: 2 (score 1.2)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/gobernador-arnaldo-sanchez-respalda.html"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": "Simón Rodríguez",
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/",
+        "fecha": "2026-12-21T05:00:00+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-21T05:00:00+00:00",
+    "fecha_evento_temprana": "2026-12-21T05:00:00+00:00",
+    "fecha_deteccion": "2026-12-21T07:49:54.581776+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-21",
+    "titulo": "Incendio en Municipio Simón Rodríguez, Tachira",
+    "texto": "📌 Incendio en Municipio Simón Rodríguez, Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Simón Rodríguez, Tachira\n🕒 Hecho reportado: 21/12/2026, 1:00 a.m.\n🔎 Detectado por el sistema: 21/12/2026, 3:49 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/"
+  },
+  {
+    "tipo": "escasez_combustible",
+    "ubicacion": "Merida",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Reporteros de Merida",
+        "link": "https://www.reporterosdemerida.com.ve/2026/12/claudio-barcenas-hasta-16-horas-sin-luz.html",
+        "fecha": "2026-12-21T03:07:51+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-21T03:07:51+00:00",
+    "fecha_evento_temprana": "2026-12-21T03:07:51+00:00",
+    "fecha_deteccion": "2026-12-21T07:49:58.582695+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "escasez_combustible::Merida::2026-12-21",
+    "titulo": "Escasez de combustible en Merida",
+    "texto": "📌 Escasez de combustible en Merida\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 20/12/2026, 11:07 p.m.\n🔎 Detectado por el sistema: 21/12/2026, 3:49 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/claudio-barcenas-hasta-16-horas-sin-luz.html"
+  },
+  {
     "tipo": "vialidad",
     "ubicacion": "Miranda",
     "municipio": "Pedro Gual",
@@ -896,31 +979,5 @@
     "clave_dedup": "infraestructura_electrica::Miranda::2026-12-07",
     "titulo": "Falla eléctrica en Parroquia Los Teques, Miranda",
     "texto": "📌 Falla eléctrica en Parroquia Los Teques, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Los Teques, Miranda\n🕒 Hecho reportado: 07/12/2026, 2:53 p.m.\n🔎 Detectado por el sistema: 07/12/2026, 7:47 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Portuguesa",
-    "municipio": "Guanare",
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/",
-        "fecha": "2026-12-06T14:01:39+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-06T14:01:39+00:00",
-    "fecha_evento_temprana": "2026-12-06T14:01:39+00:00",
-    "fecha_deteccion": "2026-12-06T19:12:24.695127+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Portuguesa::2026-12-06",
-    "titulo": "Orden público en Municipio Guanare, Portuguesa",
-    "texto": "📌 Orden público en Municipio Guanare, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Guanare, Portuguesa\n🕒 Hecho reportado: 06/12/2026, 10:01 a.m.\n🔎 Detectado por el sistema: 06/12/2026, 3:12 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/delcy-rodriguez-pide-frenar-la-violencia-politica-tras-enfrentamientos-en-guanare/"
   }
 ]
