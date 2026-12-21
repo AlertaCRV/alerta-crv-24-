@@ -1,25 +1,4 @@
 {
-  "incendio::Merida::2026-12-18": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-18T19:03:45.925353+00:00",
-    "fecha_evento_temprana": "2026-12-18T16:15:43+00:00",
-    "municipio": "Rivas Dávila"
-  },
-  "incendio::Tachira::2026-12-18": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-18T22:46:05.373690+00:00",
-    "fecha_evento_temprana": "2026-12-18T17:00:02+00:00",
-    "municipio": "Jáuregui"
-  },
-  "ataque_armado::Falcon::2026-12-18": {
-    "severidad": "critico",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-18T22:46:30.767356+00:00",
-    "fecha_evento_temprana": "2026-12-18T19:33:13+00:00",
-    "municipio": null
-  },
   "incendio::Tachira::2026-12-19": {
     "severidad": "alto",
     "confirmado": true,
