@@ -3,7 +3,7 @@
   "tipo": "infraestructura_electrica",
   "tipo_label": "Falla eléctrica",
   "cerrado": false,
-  "generado": "2026-12-20T02:24:26.160139+00:00",
+  "generado": "2026-12-21T01:33:35.951263+00:00",
   "actualizado_hasta": "2026-12-16T07:50:08.763458+00:00",
   "total_eventos": 2,
   "comparacion_mes_anterior": {
@@ -11,7 +11,7 @@
     "anterior": 12,
     "actual": 2
   },
-  "narrativa": "Durante el mes de diciembre de 2026, el sistema de monitoreo de emergencias registró un total de 2 eventos de falla eléctrica, una disminución respecto a los 12 eventos registrados en noviembre de 2026 (12 evento(s) registrados entonces vs. 2 en este período).\n\nEl incidente más grave ocurrió en el estado Miranda, en la capital Los Teques, donde dos hombres fallecieron al caer en una alcantarilla inundada y energizada después de que Corpoelec sustituyera un transformador en la calle Miquilén. Las víctimas fueron identificadas como Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años, y murieron de forma instantánea la noche del 6 de diciembre (El Pitazo).\n\nEn otro estado, la Corporación Eléctrica Nacional (CORPOELEC) llevó a cabo trabajos correctivos en las redes de distribución de cinco municipios del estado Barinas, con el objetivo de restablecer el suministro eléctrico a las comunidades afectadas (La Noticia de Barinas).\n\nEstos hechos son registrados por la Cruz Roja Venezolana para orientar la respuesta humanitaria y la coordinación con las autoridades eléctricas, manteniendo la vigilancia sobre la seguridad de la población ante fallas de infraestructura crítica.",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron únicamente dos eventos de fallas eléctricas, una reducción notable respecto a los doce eventos reportados en noviembre de 2026 (12 evento(s) registrados entonces vs. 2 en este período).\n\nEl incidente más grave ocurrió en el estado Miranda, en la capital Los Teques, donde dos hombres fallecieron al caer en una alcantarilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec. Los fallecidos fueron identificados como Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años, y murieron de forma instantánea la noche del 6 de diciembre en la calle Miquilén (El Pitazo).\n\nEn el estado Barinas, CORPOELEC llevó a cabo trabajos correctivos en las redes de distribución con el objetivo de restablecer el suministro eléctrico en comunidades de cinco municipios, sin reportarse daños materiales ni víctimas (La Noticia de Barinas).\n\nEl monitoreo continuo de la Cruz Roja Venezolana seguirá evaluando la respuesta de los servicios de emergencia y la efectividad de las medidas correctivas para minimizar futuros incidentes y atender a la población afectada.",
   "fuentes": [
     {
       "nombre": "El Pitazo",
