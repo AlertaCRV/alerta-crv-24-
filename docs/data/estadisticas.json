@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-22T19:09:34.414606+00:00",
+  "actualizado": "2026-12-22T23:52:45.571578+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-22T14:04:04+00:00"
+    "hasta": "2026-12-22T20:54:33+00:00"
   },
-  "total_eventos": 771,
+  "total_eventos": 774,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,7 +14,7 @@
     "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 91,
+    "incendio": 94,
     "vialidad": 43,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -44,10 +44,10 @@
     },
     {
       "estado": "Tachira",
-      "total": 64,
-      "confirmados": 7,
+      "total": 65,
+      "confirmados": 8,
       "por_severidad": {
-        "alto": 28,
+        "alto": 29,
         "bajo": 8,
         "medio": 13,
         "critico": 10,
@@ -100,16 +100,16 @@
     },
     {
       "estado": "Miranda",
-      "total": 44,
-      "confirmados": 6,
+      "total": 45,
+      "confirmados": 7,
       "por_severidad": {
-        "alto": 8,
+        "alto": 9,
         "medio": 13,
         "critico": 9,
         "bajo": 13,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.3,
+      "indice_gravedad": 2.32,
       "severidad_mapa": "medio"
     },
     {
@@ -154,6 +154,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Merida",
+      "total": 32,
+      "confirmados": 3,
+      "por_severidad": {
+        "alto": 18,
+        "bajo": 6,
+        "medio": 6,
+        "sin_clasificar": 1,
+        "critico": 1
+      },
+      "indice_gravedad": 2.45,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Bolivar",
       "total": 31,
       "confirmados": 3,
@@ -165,20 +179,6 @@
         "sin_clasificar": 3
       },
       "indice_gravedad": 2.07,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Merida",
-      "total": 31,
-      "confirmados": 2,
-      "por_severidad": {
-        "alto": 17,
-        "bajo": 6,
-        "medio": 6,
-        "sin_clasificar": 1,
-        "critico": 1
-      },
-      "indice_gravedad": 2.43,
       "severidad_mapa": "medio"
     },
     {
@@ -460,7 +460,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 16,
+      "incendio": 17,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -479,7 +479,7 @@
       "vialidad": 1
     },
     "Miranda": {
-      "incendio": 7,
+      "incendio": 8,
       "infraestructura_electrica": 5,
       "explosion": 1,
       "inundacion": 6,
@@ -565,7 +565,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 9,
+      "incendio": 10,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -592,7 +592,7 @@
     }
   },
   "por_severidad": {
-    "alto": 183,
+    "alto": 186,
     "critico": 99,
     "medio": 253,
     "bajo": 202,
@@ -662,7 +662,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 18
+      "2026-12": 21
     },
     "vialidad": {
       "2026-08": 10,
