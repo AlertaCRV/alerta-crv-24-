@@ -1,11 +1,4 @@
 {
-  "incendio::Tachira::2026-12-19": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-19T07:05:03.604395+00:00",
-    "fecha_evento_temprana": "2026-12-19T02:48:17+00:00",
-    "municipio": "Simón Rodríguez"
-  },
   "incendio::Merida::2026-12-19": {
     "severidad": "alto",
     "confirmado": false,
@@ -84,9 +77,9 @@
     "municipio": null
   },
   "infraestructura_electrica::Monagas::2026-12-22": {
-    "severidad": "sin_clasificar",
+    "severidad": "medio",
     "confirmado": false,
-    "fecha_deteccion": "2026-12-22T04:26:25.401775+00:00",
+    "fecha_deteccion": "2026-12-22T12:00:10.862702+00:00",
     "fecha_evento_temprana": "2026-12-22T00:45:49+00:00",
     "municipio": "Maturín"
   },
