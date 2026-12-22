@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-22T04:27:56.262868+00:00",
+  "actualizado": "2026-12-22T12:00:31.517133+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
     "hasta": "2026-12-22T03:24:35+00:00"
   },
-  "total_eventos": 769,
+  "total_eventos": 770,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 62,
+    "infraestructura_electrica": 63,
     "deslizamiento": 46,
     "colapso_estructural": 6,
     "orden_publico": 285,
@@ -183,10 +183,10 @@
     },
     {
       "estado": "Monagas",
-      "total": 24,
+      "total": 25,
       "confirmados": 1,
       "por_severidad": {
-        "medio": 7,
+        "medio": 8,
         "alto": 5,
         "bajo": 9,
         "critico": 2,
@@ -531,7 +531,7 @@
       "salud_publica": 1,
       "vialidad": 4,
       "infraestructura_agua": 4,
-      "infraestructura_electrica": 2,
+      "infraestructura_electrica": 3,
       "incendio": 3,
       "orden_publico": 10
     },
@@ -594,7 +594,7 @@
   "por_severidad": {
     "alto": 183,
     "critico": 99,
-    "medio": 251,
+    "medio": 252,
     "bajo": 202,
     "sin_clasificar": 34
   },
@@ -618,7 +618,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 3
+      "2026-12": 4
     },
     "deslizamiento": {
       "2026-07": 3,
