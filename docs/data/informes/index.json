@@ -12,7 +12,7 @@
     "tipo": "sismo",
     "tipo_label": "Sismo",
     "cerrado": false,
-    "generado": "2026-12-21T07:52:10.038805+00:00",
+    "generado": "2026-12-22T04:31:00.016231+00:00",
     "total_eventos": 1
   },
   {
@@ -20,7 +20,7 @@
     "tipo": "orden_publico",
     "tipo_label": "Orden público",
     "cerrado": false,
-    "generado": "2026-12-21T01:33:48.653073+00:00",
+    "generado": "2026-12-22T04:30:47.786785+00:00",
     "total_eventos": 19
   },
   {
@@ -28,8 +28,8 @@
     "tipo": "infraestructura_electrica",
     "tipo_label": "Falla eléctrica",
     "cerrado": false,
-    "generado": "2026-12-21T01:33:35.951263+00:00",
-    "total_eventos": 2
+    "generado": "2026-12-22T04:30:22.097306+00:00",
+    "total_eventos": 3
   },
   {
     "periodo": "2026-12",
@@ -52,7 +52,7 @@
     "tipo": "escasez_combustible",
     "tipo_label": "Escasez de combustible",
     "cerrado": false,
-    "generado": "2026-12-21T07:51:05.107436+00:00",
+    "generado": "2026-12-22T04:29:17.330019+00:00",
     "total_eventos": 1
   },
   {
@@ -60,7 +60,15 @@
     "tipo": "deslizamiento",
     "tipo_label": "Deslizamiento/Derrumbe",
     "cerrado": false,
-    "generado": "2026-12-21T01:32:30.620195+00:00",
+    "generado": "2026-12-22T04:29:04.980232+00:00",
+    "total_eventos": 1
+  },
+  {
+    "periodo": "2026-12",
+    "tipo": "derrame_petrolero",
+    "tipo_label": "Derrame petrolero",
+    "cerrado": false,
+    "generado": "2026-12-22T04:28:52.733643+00:00",
     "total_eventos": 1
   },
   {
@@ -68,7 +76,7 @@
     "tipo": "ataque_armado",
     "tipo_label": "Ataque armado",
     "cerrado": false,
-    "generado": "2026-12-21T01:32:18.101024+00:00",
+    "generado": "2026-12-22T04:28:40.252885+00:00",
     "total_eventos": 3
   },
   {
