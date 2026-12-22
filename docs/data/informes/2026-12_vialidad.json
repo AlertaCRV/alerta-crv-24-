@@ -3,15 +3,15 @@
   "tipo": "vialidad",
   "tipo_label": "Incidente vial",
   "cerrado": false,
-  "generado": "2026-12-19T17:45:29.363064+00:00",
-  "actualizado_hasta": "2026-12-14T23:03:02.304362+00:00",
-  "total_eventos": 5,
+  "generado": "2026-12-22T19:10:58.474189+00:00",
+  "actualizado_hasta": "2026-12-20T19:10:16.245053+00:00",
+  "total_eventos": 6,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 11,
-    "actual": 5
+    "actual": 6
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron cinco incidentes viales, una disminución respecto a los once eventos del mes anterior (2026‑11) (Comparación con el período anterior). La reducción se refleja en la menor cantidad de colisiones reportadas, aunque los accidentes que ocurrieron mantuvieron una alta gravedad.\n\nEn el municipio fronterizo de Bolívar, estado Táchira, se documentaron tres colisiones el viernes 4 de diciembre, que dejaron cinco lesionados, entre ellos tres menores y dos adultos (Diario La Nacion (Tachira)). Una de las colisiones involucró a dos motocicletas frente a la urbanización Villa Bolívar, provocando un traumatismo de rodilla en una mujer de 34 años; otra ocurrió cuatro horas después, cuando una mujer de 39 años y un niño de cuatro años resultaron con traumatismo craneoencefálico leve y polilesiones tras el choque entre un camión y una moto (Diario La Nacion (Tachira)). Estos hechos se clasifican con severidad alta en Bolívar y en el estado Táchira (Diario La Nacion (Tachira)).\n\nEn el estado Anzoátegui, un choque mortal se produjo el domingo 13 de diciembre en la carretera Troncal 9, tramo que comunica Cúpira (Miranda) con Boca de Uchire (Anzoátegui). La colisión cobró la vida de la pareja de jóvenes Daniel Arturo Sifontes Amundaray (24) y Yessica Victoria Mejías Velásquez (23), y dejó a otras dos personas heridas (El Pitazo). Este accidente se registra con severidad crítica en Anzoátegui (El Pitazo).\n\nEl mismo accidente también afectó al estado Miranda, donde se ubicó el punto de la colisión en el tramo de la Troncal 9 que parte de Cúpira. Además de las víctimas fatales, dos personas resultaron lesionadas, lo que eleva la gravedad del suceso a nivel crítico en Miranda (El Pitazo).\n\nPor último, en el Distrito Capital se reportó otro choque de gravedad crítica durante el mismo período, con víctimas fatales y heridos, según los informes de la prensa local (El Pitazo).",
+  "narrativa": "En el mes de diciembre de 2026 se registraron seis incidentes viales, una disminución respecto al período anterior en el que se contabilizaron once eventos (comparación con el período anterior: 11 evento(s) registrados entonces vs. 6 en este período). Esta reducción se refleja en la menor cantidad de colisiones reportadas, aunque varios de los incidentes presentaron alta o crítica severidad.\n\nEn el estado Táchira, específicamente en el municipio Bolívar, se reportaron tres colisiones el 4 y 5 de diciembre que dejaron cinco lesionados, entre ellos tres menores y dos adultos (Diario La Nacion). La primera colisión involucró a dos motocicletas y provocó un traumatismo de rodilla en una mujer de 34 años; la segunda, entre un camión y una moto, causó traumatismo craneoencefálico leve en una mujer de 39 años y polilesiones en un niño de cuatro años (Diario La Nacion). Ambos hechos fueron catalogados con severidad alta.\n\nEn el estado Anzoátegui, una pareja de jóvenes falleció en un choque mientras regresaba de un concierto en Caracas; el accidente ocurrió en la carretera Troncal 9, en el tramo que comunica Cúpira, Miranda, con Boca de Uchire (El Pitazo). Además, en el mismo tramo de la Troncal 9, en la parroquia Cúpira del municipio Pedro Gual, se registró una colisión entre una camioneta y dos motos que dejó cinco muertos, entre ellos una adolescente de 16 años, y dos heridos (El Pitazo). Ambos incidentes fueron calificados con severidad crítica.\n\nOtro accidente crítico se reportó en el Distrito Capital, según informó El Pitazo, aunque los detalles específicos no fueron suministrados en los fragmentos disponibles; se menciona que la gravedad del suceso fue crítica. Asimismo, en Miranda se registró una tragedia vial adicional en el sector Los Tomusa de la carretera nacional Troncal 9, donde una camioneta chocó contra dos motocicletas, resultando en cinco fallecidos y dos heridos (El Pitazo). Todos estos eventos destacan la necesidad de reforzar las medidas de seguridad vial en distintas regiones del país.",
   "fuentes": [
     {
       "nombre": "Diario La Nacion (Tachira)",
@@ -20,6 +20,10 @@
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/sucesos/tragedia-vial-cinco-muertos-y-dos-heridos-deja-colision-entre-una-camioneta-y-dos-motos/"
     }
   ]
 }
