@@ -1,10 +1,72 @@
 [
   {
     "tipo": "incendio",
-    "ubicacion": "Miranda",
+    "ubicacion": "Merida",
+    "municipio": "Rivas Dávila",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 1.25,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/",
+        "fecha": "2026-12-22T20:54:33+00:00"
+      },
+      {
+        "nombre": "La Prensa de Monagas",
+        "link": "https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/",
+        "fecha": "2026-12-22T20:05:39+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T20:54:33+00:00",
+    "fecha_evento_temprana": "2026-12-22T20:05:39+00:00",
+    "fecha_deteccion": "2026-12-22T23:52:10.509115+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-21",
+    "titulo": "Incendio en Municipio Rivas Dávila, Merida",
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 22/12/2026, 4:54 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 7:52 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
     "municipio": null,
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 1.25,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "La Verdad (Zulia)",
+        "link": "https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/",
+        "fecha": "2026-12-22T20:54:33+00:00"
+      },
+      {
+        "nombre": "La Prensa de Monagas",
+        "link": "https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/",
+        "fecha": "2026-12-22T20:05:39+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T20:54:33+00:00",
+    "fecha_evento_temprana": "2026-12-22T20:05:39+00:00",
+    "fecha_deteccion": "2026-12-22T23:52:14.706417+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-22",
+    "titulo": "Incendio en Tachira",
+    "texto": "📌 Incendio en Tachira\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 22/12/2026, 4:54 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 7:52 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Miranda",
+    "municipio": "Zamora",
     "parroquia": "Guatire",
-    "severidad": "medio",
+    "severidad": "alto",
     "score": 1.7,
     "confirmado": true,
     "num_fuentes": 3,
@@ -16,8 +78,8 @@
       },
       {
         "nombre": "Nuevo Dia (Falcon)",
-        "link": "https://nuevodia.com.ve/incendio-de-gran-magnitud-consume-galpones-de-tiendas-damasco-en-guatire/",
-        "fecha": "2026-12-22T14:04:04+00:00"
+        "link": "https://nuevodia.com.ve/incendio-en-tiendas-damasco-provoco-colapso-de-dos-galpones/",
+        "fecha": "2026-12-22T19:08:12+00:00"
       },
       {
         "nombre": "El Periodico de Monagas",
@@ -27,13 +89,13 @@
     ],
     "es_reporte_filial": false,
     "resumen_consolidado": null,
-    "fecha_evento": "2026-12-22T14:04:04+00:00",
+    "fecha_evento": "2026-12-22T19:08:12+00:00",
     "fecha_evento_temprana": "2026-12-22T13:20:28+00:00",
-    "fecha_deteccion": "2026-12-22T19:09:33.901001+00:00",
+    "fecha_deteccion": "2026-12-22T23:52:43.744780+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "incendio::Miranda::2026-12-22",
-    "titulo": "Incendio en Parroquia Guatire, Miranda",
-    "texto": "📌 Incendio en Parroquia Guatire, Miranda\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Guatire, Miranda\n🕒 Hecho reportado: 22/12/2026, 10:04 a.m.\n🔎 Detectado por el sistema: 22/12/2026, 3:09 p.m.\n📊 Fuentes independientes: 3 (score 1.7)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Reporte Confidencial (Nueva Esparta): https://reporteconfidencial.info/2026/12/22/guatire/\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/incendio-de-gran-magnitud-consume-galpones-de-tiendas-damasco-en-guatire/\n  • El Periodico de Monagas: https://elperiodicodemonagas.com.ve/sucesos/incendio-consume-galpones-de-tienda-de-electrodomesticos/"
+    "titulo": "Incendio en Parroquia Guatire, Municipio Zamora, Miranda",
+    "texto": "📌 Incendio en Parroquia Guatire, Municipio Zamora, Miranda\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Guatire, Municipio Zamora, Miranda\n🕒 Hecho reportado: 22/12/2026, 3:08 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 7:52 p.m.\n📊 Fuentes independientes: 3 (score 1.7)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporte Confidencial (Nueva Esparta): https://reporteconfidencial.info/2026/12/22/guatire/\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/incendio-en-tiendas-damasco-provoco-colapso-de-dos-galpones/\n  • El Periodico de Monagas: https://elperiodicodemonagas.com.ve/sucesos/incendio-consume-galpones-de-tienda-de-electrodomesticos/"
   },
   {
     "tipo": "infraestructura_electrica",
@@ -86,58 +148,6 @@
     "clave_dedup": "incendio::La Guaira::2026-12-22",
     "titulo": "Incendio en Parroquia Catia La Mar, La Guaira",
     "texto": "📌 Incendio en Parroquia Catia La Mar, La Guaira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Catia La Mar, La Guaira\n🕒 Hecho reportado: 21/12/2026, 8:04 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/incendio-afecta-campamento-donde-vivian-109-damnificados-en-la-guaira/"
-  },
-  {
-    "tipo": "incendio",
-    "ubicacion": "Merida",
-    "municipio": "Rivas Dávila",
-    "parroquia": null,
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Reporteros de Merida",
-        "link": "https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html",
-        "fecha": "2026-12-22T03:24:35+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-22T03:24:35+00:00",
-    "fecha_evento_temprana": "2026-12-22T03:24:35+00:00",
-    "fecha_deteccion": "2026-12-22T04:26:17.105929+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "incendio::Merida::2026-12-21",
-    "titulo": "Incendio en Municipio Rivas Dávila, Merida",
-    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 21/12/2026, 11:24 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html"
-  },
-  {
-    "tipo": "incendio",
-    "ubicacion": "Tachira",
-    "municipio": null,
-    "parroquia": "Juan Pablo Peñaloza",
-    "severidad": "alto",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Reporteros de Merida",
-        "link": "https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html",
-        "fecha": "2026-12-22T03:24:35+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-22T03:24:35+00:00",
-    "fecha_evento_temprana": "2026-12-22T03:24:35+00:00",
-    "fecha_deteccion": "2026-12-22T04:26:20.679869+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "incendio::Tachira::2026-12-22",
-    "titulo": "Incendio en Parroquia Juan Pablo Peñaloza, Tachira",
-    "texto": "📌 Incendio en Parroquia Juan Pablo Peñaloza, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Juan Pablo Peñaloza, Tachira\n🕒 Hecho reportado: 21/12/2026, 11:24 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html"
   },
   {
     "tipo": "derrame_petrolero",
