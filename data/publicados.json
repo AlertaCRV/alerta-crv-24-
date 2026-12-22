@@ -1,11 +1,4 @@
 {
-  "incendio::Merida::2026-12-19": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-19T17:44:14.882366+00:00",
-    "fecha_evento_temprana": "2026-12-19T17:20:47+00:00",
-    "municipio": null
-  },
   "orden_publico::Distrito Capital::2026-12-20": {
     "severidad": "bajo",
     "confirmado": false,
@@ -89,5 +82,12 @@
     "fecha_deteccion": "2026-12-22T04:27:15.433451+00:00",
     "fecha_evento_temprana": "2026-12-21T19:16:11+00:00",
     "municipio": "Puerto Cabello"
+  },
+  "incendio::Miranda::2026-12-22": {
+    "severidad": "medio",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-22T19:09:33.901001+00:00",
+    "fecha_evento_temprana": "2026-12-22T13:20:28+00:00",
+    "municipio": null
   }
 }

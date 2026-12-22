@@ -1,5 +1,41 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Miranda",
+    "municipio": null,
+    "parroquia": "Guatire",
+    "severidad": "medio",
+    "score": 1.7,
+    "confirmado": true,
+    "num_fuentes": 3,
+    "fuentes": [
+      {
+        "nombre": "Reporte Confidencial (Nueva Esparta)",
+        "link": "https://reporteconfidencial.info/2026/12/22/guatire/",
+        "fecha": "2026-12-22T13:20:28+00:00"
+      },
+      {
+        "nombre": "Nuevo Dia (Falcon)",
+        "link": "https://nuevodia.com.ve/incendio-de-gran-magnitud-consume-galpones-de-tiendas-damasco-en-guatire/",
+        "fecha": "2026-12-22T14:04:04+00:00"
+      },
+      {
+        "nombre": "El Periodico de Monagas",
+        "link": "https://elperiodicodemonagas.com.ve/sucesos/incendio-consume-galpones-de-tienda-de-electrodomesticos/",
+        "fecha": "2026-12-22T13:25:34+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T14:04:04+00:00",
+    "fecha_evento_temprana": "2026-12-22T13:20:28+00:00",
+    "fecha_deteccion": "2026-12-22T19:09:33.901001+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Miranda::2026-12-22",
+    "titulo": "Incendio en Parroquia Guatire, Miranda",
+    "texto": "📌 Incendio en Parroquia Guatire, Miranda\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Guatire, Miranda\n🕒 Hecho reportado: 22/12/2026, 10:04 a.m.\n🔎 Detectado por el sistema: 22/12/2026, 3:09 p.m.\n📊 Fuentes independientes: 3 (score 1.7)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Reporte Confidencial (Nueva Esparta): https://reporteconfidencial.info/2026/12/22/guatire/\n  • Nuevo Dia (Falcon): https://nuevodia.com.ve/incendio-de-gran-magnitud-consume-galpones-de-tiendas-damasco-en-guatire/\n  • El Periodico de Monagas: https://elperiodicodemonagas.com.ve/sucesos/incendio-consume-galpones-de-tienda-de-electrodomesticos/"
+  },
+  {
     "tipo": "infraestructura_electrica",
     "ubicacion": "Monagas",
     "municipio": "Maturín",

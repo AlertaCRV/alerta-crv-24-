@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-22T12:00:31.517133+00:00",
+  "actualizado": "2026-12-22T19:09:34.414606+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-22T03:24:35+00:00"
+    "hasta": "2026-12-22T14:04:04+00:00"
   },
-  "total_eventos": 770,
+  "total_eventos": 771,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,7 +14,7 @@
     "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 90,
+    "incendio": 91,
     "vialidad": 43,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -100,16 +100,16 @@
     },
     {
       "estado": "Miranda",
-      "total": 43,
-      "confirmados": 5,
+      "total": 44,
+      "confirmados": 6,
       "por_severidad": {
         "alto": 8,
-        "medio": 12,
+        "medio": 13,
         "critico": 9,
         "bajo": 13,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.31,
+      "indice_gravedad": 2.3,
       "severidad_mapa": "medio"
     },
     {
@@ -479,7 +479,7 @@
       "vialidad": 1
     },
     "Miranda": {
-      "incendio": 6,
+      "incendio": 7,
       "infraestructura_electrica": 5,
       "explosion": 1,
       "inundacion": 6,
@@ -594,7 +594,7 @@
   "por_severidad": {
     "alto": 183,
     "critico": 99,
-    "medio": 252,
+    "medio": 253,
     "bajo": 202,
     "sin_clasificar": 34
   },
@@ -662,7 +662,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 17
+      "2026-12": 18
     },
     "vialidad": {
       "2026-08": 10,
