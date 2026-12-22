@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-21T07:49:59.926784+00:00",
+  "actualizado": "2026-12-22T04:27:56.262868+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-21T05:00:00+00:00"
+    "hasta": "2026-12-22T03:24:35+00:00"
   },
-  "total_eventos": 764,
+  "total_eventos": 769,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 61,
+    "infraestructura_electrica": 62,
     "deslizamiento": 46,
     "colapso_estructural": 6,
     "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 87,
+    "incendio": 90,
     "vialidad": 43,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -22,7 +22,7 @@
     "explosion": 2,
     "infraestructura_agua": 29,
     "accidente_transporte": 4,
-    "derrame_petrolero": 8,
+    "derrame_petrolero": 9,
     "ataque_armado": 12,
     "emergencia_metro": 2,
     "motin_carcelario": 1
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 63,
+      "total": 64,
       "confirmados": 7,
       "por_severidad": {
-        "alto": 27,
+        "alto": 28,
         "bajo": 8,
         "medio": 13,
         "critico": 10,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.67,
+      "indice_gravedad": 2.68,
       "severidad_mapa": "alto"
     },
     {
@@ -169,27 +169,28 @@
     },
     {
       "estado": "Merida",
-      "total": 30,
+      "total": 31,
       "confirmados": 2,
       "por_severidad": {
-        "alto": 16,
+        "alto": 17,
         "bajo": 6,
         "medio": 6,
         "sin_clasificar": 1,
         "critico": 1
       },
-      "indice_gravedad": 2.41,
+      "indice_gravedad": 2.43,
       "severidad_mapa": "medio"
     },
     {
       "estado": "Monagas",
-      "total": 23,
+      "total": 24,
       "confirmados": 1,
       "por_severidad": {
         "medio": 7,
         "alto": 5,
         "bajo": 9,
-        "critico": 2
+        "critico": 2,
+        "sin_clasificar": 1
       },
       "indice_gravedad": 2.0,
       "severidad_mapa": "medio"
@@ -238,29 +239,29 @@
     },
     {
       "estado": "Carabobo",
-      "total": 19,
+      "total": 20,
       "confirmados": 1,
       "por_severidad": {
-        "alto": 4,
+        "alto": 5,
         "bajo": 4,
         "medio": 8,
         "critico": 3
       },
-      "indice_gravedad": 2.32,
+      "indice_gravedad": 2.35,
       "severidad_mapa": "medio"
     },
     {
       "estado": "La Guaira",
-      "total": 19,
+      "total": 20,
       "confirmados": 1,
       "por_severidad": {
         "medio": 4,
         "sin_clasificar": 1,
-        "alto": 7,
+        "alto": 8,
         "bajo": 3,
         "critico": 4
       },
-      "indice_gravedad": 2.67,
+      "indice_gravedad": 2.68,
       "severidad_mapa": "alto"
     },
     {
@@ -362,7 +363,8 @@
       "vialidad": 2,
       "incendio": 1,
       "accidente_transporte": 1,
-      "deslizamiento": 1
+      "deslizamiento": 1,
+      "derrame_petrolero": 1
     },
     "Lara": {
       "inundacion": 5,
@@ -458,7 +460,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 15,
+      "incendio": 16,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -529,7 +531,7 @@
       "salud_publica": 1,
       "vialidad": 4,
       "infraestructura_agua": 4,
-      "infraestructura_electrica": 1,
+      "infraestructura_electrica": 2,
       "incendio": 3,
       "orden_publico": 10
     },
@@ -563,7 +565,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 8,
+      "incendio": 9,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -579,7 +581,8 @@
       "sismo": 1,
       "orden_publico": 4,
       "crisis_migratoria": 2,
-      "ataque_armado": 1
+      "ataque_armado": 1,
+      "incendio": 1
     },
     "Amazonas": {
       "salud_publica": 1,
@@ -589,11 +592,11 @@
     }
   },
   "por_severidad": {
-    "alto": 179,
+    "alto": 183,
     "critico": 99,
     "medio": 251,
     "bajo": 202,
-    "sin_clasificar": 33
+    "sin_clasificar": 34
   },
   "serie_mensual_por_tipo": {
     "tormenta_electrica": {
@@ -615,7 +618,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 2
+      "2026-12": 3
     },
     "deslizamiento": {
       "2026-07": 3,
@@ -659,7 +662,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 14
+      "2026-12": 17
     },
     "vialidad": {
       "2026-08": 10,
@@ -700,7 +703,8 @@
     "derrame_petrolero": {
       "2026-08": 2,
       "2026-09": 2,
-      "2026-11": 4
+      "2026-11": 4,
+      "2026-12": 1
     },
     "ataque_armado": {
       "2026-08": 1,

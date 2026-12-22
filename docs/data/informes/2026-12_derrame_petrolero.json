@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "derrame_petrolero",
+  "tipo_label": "Derrame petrolero",
+  "cerrado": false,
+  "generado": "2026-12-22T04:28:52.733643+00:00",
+  "actualizado_hasta": "2026-12-22T04:27:15.433451+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 4,
+    "actual": 1
+  },
+  "narrativa": "En el mes de diciembre de 2026 se registró un único evento de derrame petrolero, frente a los cuatro que se contabilizaron en noviembre del mismo año, lo que indica una disminución en la frecuencia de incidentes para este período. \n\nEl único incidente ocurrió en el estado Carabobo, específicamente en la zona portuaria de Puerto Cabello, donde la tarde del lunes 21 de diciembre se detectó una fuga de petróleo que obligó al desalojo de turistas de tres playas: La Rosa, El Huequito y Club Latino (Yaracuy al Dia). La medida se tomó de manera preventiva para evitar riesgos a la salud pública y daños ambientales, y las autoridades locales coordinaron la evacuación de los visitantes que se encontraban en la zona. \n\nLas autoridades municipales y la Cruz Roja Venezolana activaron protocolos de emergencia, estableciendo perímetros de seguridad y desplegando equipos de contención para limitar la propagación del contaminante (Yaracuy al Dia). Hasta el momento no se reportaron heridos ni víctimas fatales, y se mantiene una vigilancia continua para evaluar posibles impactos a la fauna marina y a la actividad turística en la región.",
+  "fuentes": [
+    {
+      "nombre": "Yaracuy al Dia",
+      "link": "https://yaracuyaldia.com/venezuela/en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero/?utm_source=rss&utm_medium=rss&utm_campaign=en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero"
+    }
+  ]
+}

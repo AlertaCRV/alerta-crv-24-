@@ -1,34 +1,133 @@
 [
   {
     "tipo": "incendio",
-    "ubicacion": "Merida",
-    "municipio": "Rivas Dávila",
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 1.2,
-    "confirmado": true,
-    "num_fuentes": 2,
+    "ubicacion": "La Guaira",
+    "municipio": null,
+    "parroquia": "Catia La Mar",
+    "severidad": "alto",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
     "fuentes": [
       {
-        "nombre": "Diario La Nacion (Tachira)",
-        "link": "https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/",
-        "fecha": "2026-12-21T05:00:00+00:00"
-      },
-      {
-        "nombre": "Reporteros de Merida",
-        "link": "https://www.reporterosdemerida.com.ve/2026/12/gobernador-arnaldo-sanchez-respalda.html",
-        "fecha": "2026-12-21T03:10:39+00:00"
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/regiones/incendio-afecta-campamento-donde-vivian-109-damnificados-en-la-guaira/",
+        "fecha": "2026-12-22T00:04:36+00:00"
       }
     ],
     "es_reporte_filial": false,
     "resumen_consolidado": null,
-    "fecha_evento": "2026-12-21T05:00:00+00:00",
-    "fecha_evento_temprana": "2026-12-21T03:10:39+00:00",
-    "fecha_deteccion": "2026-12-21T07:49:50.100204+00:00",
+    "fecha_evento": "2026-12-22T00:04:36+00:00",
+    "fecha_evento_temprana": "2026-12-22T00:04:36+00:00",
+    "fecha_deteccion": "2026-12-22T04:26:13.286977+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::La Guaira::2026-12-22",
+    "titulo": "Incendio en Parroquia Catia La Mar, La Guaira",
+    "texto": "📌 Incendio en Parroquia Catia La Mar, La Guaira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Catia La Mar, La Guaira\n🕒 Hecho reportado: 21/12/2026, 8:04 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/incendio-afecta-campamento-donde-vivian-109-damnificados-en-la-guaira/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": "Rivas Dávila",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Reporteros de Merida",
+        "link": "https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html",
+        "fecha": "2026-12-22T03:24:35+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T03:24:35+00:00",
+    "fecha_evento_temprana": "2026-12-22T03:24:35+00:00",
+    "fecha_deteccion": "2026-12-22T04:26:17.105929+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "incendio::Merida::2026-12-21",
     "titulo": "Incendio en Municipio Rivas Dávila, Merida",
-    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 21/12/2026, 1:00 a.m.\n🔎 Detectado por el sistema: 21/12/2026, 3:49 a.m.\n📊 Fuentes independientes: 2 (score 1.2)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/sucesos/equipos-de-merida-y-tachira-mantienen-sofocacion-de-incendio/\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/gobernador-arnaldo-sanchez-respalda.html"
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 21/12/2026, 11:24 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": null,
+    "parroquia": "Juan Pablo Peñaloza",
+    "severidad": "alto",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Reporteros de Merida",
+        "link": "https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html",
+        "fecha": "2026-12-22T03:24:35+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T03:24:35+00:00",
+    "fecha_evento_temprana": "2026-12-22T03:24:35+00:00",
+    "fecha_deteccion": "2026-12-22T04:26:20.679869+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-22",
+    "titulo": "Incendio en Parroquia Juan Pablo Peñaloza, Tachira",
+    "texto": "📌 Incendio en Parroquia Juan Pablo Peñaloza, Tachira\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Juan Pablo Peñaloza, Tachira\n🕒 Hecho reportado: 21/12/2026, 11:24 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Reporteros de Merida: https://www.reporterosdemerida.com.ve/2026/12/sonia-castro-exigen-apoyo-aereo.html"
+  },
+  {
+    "tipo": "infraestructura_electrica",
+    "ubicacion": "Monagas",
+    "municipio": "Maturín",
+    "parroquia": null,
+    "severidad": "sin_clasificar",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Maturin News",
+        "link": "https://maturinnews.com/vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad/?utm_source=rss&utm_medium=rss&utm_campaign=vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad",
+        "fecha": "2026-12-22T00:45:49+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T00:45:49+00:00",
+    "fecha_evento_temprana": "2026-12-22T00:45:49+00:00",
+    "fecha_deteccion": "2026-12-22T04:26:25.401775+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Monagas::2026-12-22",
+    "titulo": "Falla eléctrica en Municipio Maturín, Monagas",
+    "texto": "📌 Falla eléctrica en Municipio Maturín, Monagas\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Municipio Maturín, Monagas\n🕒 Hecho reportado: 21/12/2026, 8:45 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:26 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • Maturin News: https://maturinnews.com/vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad/?utm_source=rss&utm_medium=rss&utm_campaign=vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad"
+  },
+  {
+    "tipo": "derrame_petrolero",
+    "ubicacion": "Carabobo",
+    "municipio": "Puerto Cabello",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Yaracuy al Dia",
+        "link": "https://yaracuyaldia.com/venezuela/en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero/?utm_source=rss&utm_medium=rss&utm_campaign=en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero",
+        "fecha": "2026-12-21T19:16:11+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-21T19:16:11+00:00",
+    "fecha_evento_temprana": "2026-12-21T19:16:11+00:00",
+    "fecha_deteccion": "2026-12-22T04:27:15.433451+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "derrame_petrolero::Carabobo::2026-12-21",
+    "titulo": "Derrame petrolero en Municipio Puerto Cabello, Carabobo",
+    "texto": "📌 Derrame petrolero en Municipio Puerto Cabello, Carabobo\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Puerto Cabello, Carabobo\n🕒 Hecho reportado: 21/12/2026, 3:16 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 12:27 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Yaracuy al Dia: https://yaracuyaldia.com/venezuela/en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero/?utm_source=rss&utm_medium=rss&utm_campaign=en-puerto-cabello-desalojaron-a-turistas-en-tres-playas-tras-derrame-petrolero"
   },
   {
     "tipo": "incendio",
@@ -953,31 +1052,5 @@
     "clave_dedup": "incendio::Falcon::2026-12-08",
     "titulo": "Incendio en Parroquia Tucacas, Municipio Silva, Falcon",
     "texto": "📌 Incendio en Parroquia Tucacas, Municipio Silva, Falcon\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Tucacas, Municipio Silva, Falcon\n🕒 Hecho reportado: 08/12/2026, 7:00 p.m.\n🔎 Detectado por el sistema: 09/12/2026, 1:31 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Notiapure: https://notiapure.com.ve/sucesos/accidente-en-la-coro-moron-deja-dos-fallecidos/"
-  },
-  {
-    "tipo": "infraestructura_electrica",
-    "ubicacion": "Miranda",
-    "municipio": null,
-    "parroquia": "Los Teques",
-    "severidad": "critico",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/",
-        "fecha": "2026-12-07T18:53:40+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-07T18:53:40+00:00",
-    "fecha_evento_temprana": "2026-12-07T18:53:40+00:00",
-    "fecha_deteccion": "2026-12-07T23:47:39.875832+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "infraestructura_electrica::Miranda::2026-12-07",
-    "titulo": "Falla eléctrica en Parroquia Los Teques, Miranda",
-    "texto": "📌 Falla eléctrica en Parroquia Los Teques, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Los Teques, Miranda\n🕒 Hecho reportado: 07/12/2026, 2:53 p.m.\n🔎 Detectado por el sistema: 07/12/2026, 7:47 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/"
   }
 ]
