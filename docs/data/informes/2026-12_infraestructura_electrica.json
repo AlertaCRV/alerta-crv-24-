@@ -3,15 +3,15 @@
   "tipo": "infraestructura_electrica",
   "tipo_label": "Falla eléctrica",
   "cerrado": false,
-  "generado": "2026-12-22T04:30:22.097306+00:00",
-  "actualizado_hasta": "2026-12-22T04:26:25.401775+00:00",
-  "total_eventos": 3,
+  "generado": "2026-12-23T03:48:40.797584+00:00",
+  "actualizado_hasta": "2026-12-23T03:45:26.588912+00:00",
+  "total_eventos": 5,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 3
+    "actual": 5
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron tres incidentes de falla eléctrica, una reducción notable frente a los doce eventos reportados en noviembre de 2026 (12 evento(s) registrados entonces vs. 3 en este período). Esta disminución se refleja en la menor cantidad de interrupciones y daños reportados a nivel nacional.\n\nEl hecho más grave ocurrió en el estado Miranda, donde una falla crítica provocó la muerte de dos hombres al caer en una alcantarilla electrificada en la calle Miquilén de Los Teques, capital del estado, la noche del 6 de diciembre (El Pitazo). Las víctimas fueron identificadas como Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años, quienes fallecieron de manera instantánea tras el accidente.\n\nEn el estado Barinas, CORPOELEC llevó a cabo trabajos correctivos en las redes de distribución para restablecer el suministro eléctrico en comunidades de cinco municipios, sin reportarse heridos ni víctimas fatales, pero sí se registraron daños materiales temporales durante la intervención (La Noticia de Barinas). Asimismo, en Maturín, residentes del Barrio Obrero denunciaron una interrupción de más de 12 horas del servicio eléctrico, afectando a familias vulnerables del sector desde las 7:00 a.m. del lunes, con cortes que abarcaron varias veredas y la zona cercana a la catedral (Maturin News).\n\nEstas incidencias, aunque reducidas en número, subrayan la necesidad de mantener una vigilancia constante y de reforzar los protocolos de seguridad y respuesta rápida ante fallas eléctricas, con el objetivo de minimizar tanto los daños materiales como el riesgo de víctimas en futuras emergencias.",
+  "narrativa": "En el mes de diciembre de 2026 se registraron cinco eventos de fallas eléctricas, una disminución respecto a los doce incidentes reportados en noviembre del mismo año (comparación con el período anterior). Esta reducción se observa a nivel nacional, aunque persisten casos de alta gravedad que generan consecuencias materiales y pérdidas humanas.\n\nEl caso más crítico ocurrió en el estado Miranda, en la calle Miquilén de Los Teques, donde dos ciudadanos fallecieron al caer en una tanquilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec (El Pitazo). Los fallecidos fueron identificados como Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años, y murieron de forma instantánea el domingo 6 de diciembre.\n\nEn el estado Barinas, Corpoelec llevó a cabo trabajos correctivos en redes de distribución para restablecer el suministro eléctrico en cinco municipios (La Noticia de Barinas). Asimismo, la empresa ejecutó labores en la subestación Barinas III, logrando reconectar a más de 40 mil usuarios de las parroquias Alto Barinas, Corazón de Jesús y Ramón Ignacio Méndez (La Noticia de Barinas).\n\nEn Maturín, los residentes del Barrio Obrero denunciaron una interrupción del servicio que se prolongó por más de 12 horas, iniciando a las 7:00 a.m. del lunes, afectando a familias vulnerables en la zona comprendida entre la calle Monagas, la vereda 6‑A y las inmediaciones de la catedral (Maturin News).",
   "fuentes": [
     {
       "nombre": "El Pitazo",
@@ -20,6 +20,10 @@
     {
       "nombre": "La Noticia de Barinas",
       "link": "https://lanoticiadebarinas.com/2026/12/corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas"
+    },
+    {
+      "nombre": "La Noticia de Barinas",
+      "link": "https://lanoticiadebarinas.com/2026/12/corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas"
     },
     {
       "nombre": "Maturin News",

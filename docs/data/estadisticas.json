@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-22T23:52:45.571578+00:00",
+  "actualizado": "2026-12-23T03:45:57.535421+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-22T20:54:33+00:00"
+    "hasta": "2026-12-22T23:59:23+00:00"
   },
-  "total_eventos": 774,
+  "total_eventos": 776,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 63,
+    "infraestructura_electrica": 64,
     "deslizamiento": 46,
     "colapso_estructural": 6,
     "orden_publico": 285,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 94,
+    "incendio": 95,
     "vialidad": 43,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -114,11 +114,11 @@
     },
     {
       "estado": "Barinas",
-      "total": 41,
+      "total": 42,
       "confirmados": 3,
       "por_severidad": {
         "alto": 5,
-        "medio": 16,
+        "medio": 17,
         "bajo": 13,
         "critico": 5,
         "sin_clasificar": 2
@@ -155,17 +155,17 @@
     },
     {
       "estado": "Merida",
-      "total": 32,
-      "confirmados": 3,
+      "total": 33,
+      "confirmados": 4,
       "por_severidad": {
         "alto": 18,
         "bajo": 6,
         "medio": 6,
         "sin_clasificar": 1,
-        "critico": 1
+        "critico": 2
       },
-      "indice_gravedad": 2.45,
-      "severidad_mapa": "medio"
+      "indice_gravedad": 2.5,
+      "severidad_mapa": "alto"
     },
     {
       "estado": "Bolivar",
@@ -426,7 +426,7 @@
       "orden_publico": 16,
       "infraestructura_agua": 1,
       "salud_publica": 5,
-      "infraestructura_electrica": 4,
+      "infraestructura_electrica": 5,
       "incendio": 1
     },
     "Sucre": {
@@ -565,7 +565,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 10,
+      "incendio": 11,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -593,8 +593,8 @@
   },
   "por_severidad": {
     "alto": 186,
-    "critico": 99,
-    "medio": 253,
+    "critico": 100,
+    "medio": 254,
     "bajo": 202,
     "sin_clasificar": 34
   },
@@ -618,7 +618,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 4
+      "2026-12": 5
     },
     "deslizamiento": {
       "2026-07": 3,
@@ -662,7 +662,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 21
+      "2026-12": 22
     },
     "vialidad": {
       "2026-08": 10,
