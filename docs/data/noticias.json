@@ -4,7 +4,7 @@
     "ubicacion": "Merida",
     "municipio": "Rivas Dávila",
     "parroquia": null,
-    "severidad": "alto",
+    "severidad": "critico",
     "score": 1.25,
     "confirmado": true,
     "num_fuentes": 2,
@@ -24,11 +24,37 @@
     "resumen_consolidado": null,
     "fecha_evento": "2026-12-22T20:54:33+00:00",
     "fecha_evento_temprana": "2026-12-22T20:05:39+00:00",
-    "fecha_deteccion": "2026-12-22T23:52:10.509115+00:00",
+    "fecha_deteccion": "2026-12-23T03:45:18.394834+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "incendio::Merida::2026-12-21",
     "titulo": "Incendio en Municipio Rivas Dávila, Merida",
-    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 22/12/2026, 4:54 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 7:52 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/"
+    "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 22/12/2026, 4:54 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 11:45 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/un-total-de-350-funcionarios-combaten-incendio-forestal-en-merida-y-tachira/\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-320-bomberos-y-guardaparques-combaten-incendios-forestales-en-paramos-de-merida-y-tachira/"
+  },
+  {
+    "tipo": "infraestructura_electrica",
+    "ubicacion": "Barinas",
+    "municipio": "Barinas",
+    "parroquia": "Corazón De Jesús",
+    "severidad": "medio",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Noticia de Barinas",
+        "link": "https://lanoticiadebarinas.com/2026/12/corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas",
+        "fecha": "2026-12-22T23:59:23+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-22T23:59:23+00:00",
+    "fecha_evento_temprana": "2026-12-22T23:59:23+00:00",
+    "fecha_deteccion": "2026-12-23T03:45:26.588912+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Barinas::2026-12-22",
+    "titulo": "Falla eléctrica en Parroquia Corazón De Jesús, Municipio Barinas, Barinas",
+    "texto": "📌 Falla eléctrica en Parroquia Corazón De Jesús, Municipio Barinas, Barinas\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Corazón De Jesús, Municipio Barinas, Barinas\n🕒 Hecho reportado: 22/12/2026, 7:59 p.m.\n🔎 Detectado por el sistema: 22/12/2026, 11:45 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Noticia de Barinas: https://lanoticiadebarinas.com/2026/12/corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas"
   },
   {
     "tipo": "incendio",
