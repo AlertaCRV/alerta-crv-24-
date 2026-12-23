@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-23T17:54:38.828072+00:00",
+  "actualizado": "2026-12-23T22:44:51.709533+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-23T16:08:04+00:00"
+    "hasta": "2026-12-23T19:46:48+00:00"
   },
-  "total_eventos": 780,
+  "total_eventos": 783,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,8 +14,8 @@
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 97,
-    "vialidad": 43,
+    "incendio": 99,
+    "vialidad": 44,
     "sismo": 10,
     "escasez_combustible": 3,
     "sequia": 7,
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 66,
+      "total": 67,
       "confirmados": 8,
       "por_severidad": {
-        "alto": 29,
+        "alto": 30,
         "bajo": 8,
         "medio": 14,
         "critico": 10,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.67,
+      "indice_gravedad": 2.68,
       "severidad_mapa": "alto"
     },
     {
@@ -141,31 +141,31 @@
     },
     {
       "estado": "Aragua",
-      "total": 37,
+      "total": 38,
       "confirmados": 1,
       "por_severidad": {
         "bajo": 8,
         "medio": 10,
-        "alto": 13,
+        "alto": 14,
         "critico": 4,
         "sin_clasificar": 2
       },
-      "indice_gravedad": 2.37,
+      "indice_gravedad": 2.39,
       "severidad_mapa": "medio"
     },
     {
       "estado": "Merida",
-      "total": 34,
+      "total": 35,
       "confirmados": 4,
       "por_severidad": {
-        "alto": 18,
+        "alto": 19,
         "bajo": 6,
         "medio": 7,
         "sin_clasificar": 1,
         "critico": 2
       },
-      "indice_gravedad": 2.48,
-      "severidad_mapa": "medio"
+      "indice_gravedad": 2.5,
+      "severidad_mapa": "alto"
     },
     {
       "estado": "Bolivar",
@@ -461,7 +461,7 @@
       "inundacion": 7,
       "sismo": 1,
       "infraestructura_electrica": 4,
-      "incendio": 18,
+      "incendio": 19,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -526,7 +526,7 @@
       "tormenta_electrica": 1,
       "incendio": 1,
       "infraestructura_electrica": 3,
-      "vialidad": 2
+      "vialidad": 3
     },
     "Monagas": {
       "salud_publica": 1,
@@ -566,7 +566,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 12,
+      "incendio": 13,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -593,7 +593,7 @@
     }
   },
   "por_severidad": {
-    "alto": 187,
+    "alto": 190,
     "critico": 100,
     "medio": 256,
     "bajo": 203,
@@ -663,14 +663,14 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 24
+      "2026-12": 26
     },
     "vialidad": {
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 6
+      "2026-12": 7
     },
     "sismo": {
       "2026-08": 5,
