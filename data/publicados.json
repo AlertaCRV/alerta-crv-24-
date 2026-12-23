@@ -1,11 +1,4 @@
 {
-  "orden_publico::Distrito Capital::2026-12-20": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-20T14:52:06.322925+00:00",
-    "fecha_evento_temprana": "2026-12-20T13:51:01+00:00",
-    "municipio": null
-  },
   "vialidad::Miranda::2026-12-20": {
     "severidad": "critico",
     "confirmado": false,
@@ -96,5 +89,33 @@
     "fecha_deteccion": "2026-12-23T03:45:26.588912+00:00",
     "fecha_evento_temprana": "2026-12-22T23:59:23+00:00",
     "municipio": "Barinas"
+  },
+  "orden_publico::Cojedes::2026-12-23": {
+    "severidad": "bajo",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-23T17:53:10.443568+00:00",
+    "fecha_evento_temprana": "2026-12-23T16:08:04+00:00",
+    "municipio": null
+  },
+  "sequia::Distrito Capital::2026-12-23": {
+    "severidad": "alto",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-23T17:53:14.626922+00:00",
+    "fecha_evento_temprana": "2026-12-23T15:11:40+00:00",
+    "municipio": null
+  },
+  "incendio::Merida::2026-12-23": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-23T17:53:42.923922+00:00",
+    "fecha_evento_temprana": "2026-12-23T15:15:10+00:00",
+    "municipio": null
+  },
+  "incendio::Tachira::2026-12-23": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-23T17:54:08.004177+00:00",
+    "fecha_evento_temprana": "2026-12-23T15:15:10+00:00",
+    "municipio": null
   }
 }
