@@ -1,0 +1,25 @@
+{
+  "periodo": "2026-12",
+  "tipo": "sequia",
+  "tipo_label": "Sequía",
+  "cerrado": false,
+  "generado": "2026-12-23T17:56:22.887689+00:00",
+  "actualizado_hasta": "2026-12-23T17:53:14.626922+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 0,
+    "actual": 1
+  },
+  "narrativa": "En diciembre de 2026 se registró un único evento de sequía, en contraste con ninguno en el mes anterior (comparación con el período anterior). \n\nEl único incidente registrado corresponde a una sequía de alta severidad en el Distrito Capital (El Pitazo). La escasez de agua provocó una caída de siete metros en el nivel del embalse de Guri, lo que llevó a la presidenta encargada, Delcy Rodríguez, a crear una comisión especial para atender el impacto de la sequía en los embalses (El Pitazo). Además, la falta de agua se acompañó de cortes eléctricos de hasta ocho horas diarias, generando protestas en varias regiones del país (El Pitazo).\n\nAnte esta situación, Delcy Rodríguez solicitó a la población ahorrar electricidad y agua para enfrentar la sequía prevista entre enero y marzo de 2027 (Maturin News). En el interior del país, los racionamientos eléctricos alcanzaron un promedio de seis horas diarias sin luz, mientras que Caracas no está sometida a esos cortes programados, aunque registra fallas puntuales (Maturin News).\n\nLos cortes prolongados y la escasez de recursos provocaron daños materiales y malestar social, aunque no se reportaron heridos ni víctimas fatales durante este período (El Pitazo).",
+  "fuentes": [
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/apagones-de-hasta-ocho-horas-desatan-protestas-mientras-delcy-rodriguez-alerta-caida-de-siete-metros-en-el-guri/"
+    },
+    {
+      "nombre": "Maturin News",
+      "link": "https://maturinnews.com/delcy-rodriguez-pide-a-la-poblacion-ahorrar-electricidad-mientras-en-el-interior-del-pais-pasan-seis-horas-diarias-sin-luz/?utm_source=rss&utm_medium=rss&utm_campaign=delcy-rodriguez-pide-a-la-poblacion-ahorrar-electricidad-mientras-en-el-interior-del-pais-pasan-seis-horas-diarias-sin-luz"
+    }
+  ]
+}
