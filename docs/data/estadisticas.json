@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-24T17:16:00.082045+00:00",
+  "actualizado": "2026-12-24T22:05:22.786362+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-24T15:38:53+00:00"
+    "hasta": "2026-12-24T20:47:48+00:00"
   },
-  "total_eventos": 787,
+  "total_eventos": 790,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 64,
+    "infraestructura_electrica": 65,
     "deslizamiento": 47,
     "colapso_estructural": 6,
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 100,
+    "incendio": 102,
     "vialidad": 46,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 67,
+      "total": 69,
       "confirmados": 8,
       "por_severidad": {
         "alto": 30,
         "bajo": 8,
-        "medio": 14,
+        "medio": 16,
         "critico": 10,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.68,
+      "indice_gravedad": 2.66,
       "severidad_mapa": "alto"
     },
     {
@@ -155,16 +155,16 @@
     },
     {
       "estado": "Merida",
-      "total": 36,
+      "total": 37,
       "confirmados": 4,
       "por_severidad": {
-        "alto": 19,
+        "alto": 20,
         "bajo": 6,
         "medio": 7,
         "sin_clasificar": 1,
         "critico": 3
       },
-      "indice_gravedad": 2.54,
+      "indice_gravedad": 2.56,
       "severidad_mapa": "alto"
     },
     {
@@ -460,8 +460,8 @@
       "orden_publico": 13,
       "inundacion": 7,
       "sismo": 1,
-      "infraestructura_electrica": 4,
-      "incendio": 19,
+      "infraestructura_electrica": 5,
+      "incendio": 20,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -566,7 +566,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 14,
+      "incendio": 15,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -593,9 +593,9 @@
     }
   },
   "por_severidad": {
-    "alto": 190,
+    "alto": 191,
     "critico": 104,
-    "medio": 256,
+    "medio": 258,
     "bajo": 203,
     "sin_clasificar": 34
   },
@@ -619,7 +619,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 5
+      "2026-12": 6
     },
     "deslizamiento": {
       "2026-07": 3,
@@ -663,7 +663,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 27
+      "2026-12": 29
     },
     "vialidad": {
       "2026-08": 10,

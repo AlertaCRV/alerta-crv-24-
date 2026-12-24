@@ -103,5 +103,26 @@
     "fecha_deteccion": "2026-12-24T17:15:59.227833+00:00",
     "fecha_evento_temprana": "2026-12-24T14:33:59+00:00",
     "municipio": "Lagunillas"
+  },
+  "incendio::Merida::2026-12-24": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T22:04:54.243766+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:47:48+00:00",
+    "municipio": null
+  },
+  "incendio::Tachira::2026-12-24": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T22:04:57.970667+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:47:48+00:00",
+    "municipio": "Uribante"
+  },
+  "infraestructura_electrica::Tachira::2026-12-24": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T22:05:02.396977+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:14:01+00:00",
+    "municipio": null
   }
 }
