@@ -4,7 +4,7 @@
     "ubicacion": "Merida",
     "municipio": null,
     "parroquia": null,
-    "severidad": "alto",
+    "severidad": "critico",
     "score": 0.55,
     "confirmado": false,
     "num_fuentes": 1,
@@ -19,11 +19,37 @@
     "resumen_consolidado": null,
     "fecha_evento": "2026-12-23T17:21:14+00:00",
     "fecha_evento_temprana": "2026-12-23T17:21:14+00:00",
-    "fecha_deteccion": "2026-12-23T22:44:05.306947+00:00",
+    "fecha_deteccion": "2026-12-24T02:59:04.993121+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "incendio::Merida::2026-12-23",
     "titulo": "Incendio en Merida",
-    "texto": "📌 Incendio en Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 23/12/2026, 1:21 p.m.\n🔎 Detectado por el sistema: 23/12/2026, 6:44 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-500-combatientes-en-despliegue-asi-enfrentan-los-incendios-forestales-en-merida-tachira-y-el-henri-pittier/"
+    "texto": "📌 Incendio en Merida\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 23/12/2026, 1:21 p.m.\n🔎 Detectado por el sistema: 23/12/2026, 10:59 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • La Prensa de Monagas: https://laprensademonagas.com/mas-de-500-combatientes-en-despliegue-asi-enfrentan-los-incendios-forestales-en-merida-tachira-y-el-henri-pittier/"
+  },
+  {
+    "tipo": "vialidad",
+    "ubicacion": "Anzoategui",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.85,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario El Vistazo (Anzoategui)",
+        "link": "https://diarioelvistazo.com/tragedia-en-anzoategui-colision-frontal-en-la-troncal-9-dejo-seis-fallecidos-incluida-la-hija-de-gualberto-ibarreto/",
+        "fecha": "2026-12-24T02:24:05+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-24T02:24:05+00:00",
+    "fecha_evento_temprana": "2026-12-24T02:24:05+00:00",
+    "fecha_deteccion": "2026-12-24T02:59:41.786768+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Anzoategui::2026-12-24",
+    "titulo": "Incidente vial en Anzoategui",
+    "texto": "📌 Incidente vial en Anzoategui\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Anzoategui\n🕒 Hecho reportado: 23/12/2026, 10:24 p.m.\n🔎 Detectado por el sistema: 23/12/2026, 10:59 p.m.\n📊 Fuentes independientes: 1 (score 0.85)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • Diario El Vistazo (Anzoategui): https://diarioelvistazo.com/tragedia-en-anzoategui-colision-frontal-en-la-troncal-9-dejo-seis-fallecidos-incluida-la-hija-de-gualberto-ibarreto/"
   },
   {
     "tipo": "incendio",

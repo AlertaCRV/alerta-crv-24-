@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-23T22:44:51.709533+00:00",
+  "actualizado": "2026-12-24T02:59:42.892042+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-23T19:46:48+00:00"
+    "hasta": "2026-12-24T02:24:05+00:00"
   },
-  "total_eventos": 783,
+  "total_eventos": 785,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
@@ -14,8 +14,8 @@
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 99,
-    "vialidad": 44,
+    "incendio": 100,
+    "vialidad": 45,
     "sismo": 10,
     "escasez_combustible": 3,
     "sequia": 7,
@@ -155,16 +155,16 @@
     },
     {
       "estado": "Merida",
-      "total": 35,
+      "total": 36,
       "confirmados": 4,
       "por_severidad": {
         "alto": 19,
         "bajo": 6,
         "medio": 7,
         "sin_clasificar": 1,
-        "critico": 2
+        "critico": 3
       },
-      "indice_gravedad": 2.5,
+      "indice_gravedad": 2.54,
       "severidad_mapa": "alto"
     },
     {
@@ -196,6 +196,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Anzoategui",
+      "total": 23,
+      "confirmados": 1,
+      "por_severidad": {
+        "alto": 2,
+        "critico": 4,
+        "bajo": 8,
+        "medio": 8,
+        "sin_clasificar": 1
+      },
+      "indice_gravedad": 2.09,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Trujillo",
       "total": 22,
       "confirmados": 1,
@@ -207,20 +221,6 @@
         "sin_clasificar": 2
       },
       "indice_gravedad": 2.25,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Anzoategui",
-      "total": 22,
-      "confirmados": 1,
-      "por_severidad": {
-        "alto": 2,
-        "critico": 3,
-        "bajo": 8,
-        "medio": 8,
-        "sin_clasificar": 1
-      },
-      "indice_gravedad": 2.0,
       "severidad_mapa": "medio"
     },
     {
@@ -448,7 +448,7 @@
     },
     "Anzoategui": {
       "crisis_migratoria": 1,
-      "vialidad": 2,
+      "vialidad": 3,
       "orden_publico": 8,
       "infraestructura_agua": 2,
       "inundacion": 3,
@@ -566,7 +566,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 13,
+      "incendio": 14,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -594,7 +594,7 @@
   },
   "por_severidad": {
     "alto": 190,
-    "critico": 100,
+    "critico": 102,
     "medio": 256,
     "bajo": 203,
     "sin_clasificar": 34
@@ -663,14 +663,14 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 26
+      "2026-12": 27
     },
     "vialidad": {
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 7
+      "2026-12": 8
     },
     "sismo": {
       "2026-08": 5,

@@ -77,9 +77,9 @@
     "municipio": null
   },
   "incendio::Merida::2026-12-23": {
-    "severidad": "alto",
+    "severidad": "critico",
     "confirmado": false,
-    "fecha_deteccion": "2026-12-23T22:44:05.306947+00:00",
+    "fecha_deteccion": "2026-12-24T02:59:04.993121+00:00",
     "fecha_evento_temprana": "2026-12-23T17:21:14+00:00",
     "municipio": null
   },
@@ -95,6 +95,13 @@
     "confirmado": false,
     "fecha_deteccion": "2026-12-23T22:44:50.484612+00:00",
     "fecha_evento_temprana": "2026-12-23T19:44:37+00:00",
+    "municipio": null
+  },
+  "vialidad::Anzoategui::2026-12-24": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T02:59:41.786768+00:00",
+    "fecha_evento_temprana": "2026-12-24T02:24:05+00:00",
     "municipio": null
   }
 }
