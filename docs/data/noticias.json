@@ -1,5 +1,83 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Runrun.es",
+        "link": "https://runrun.es/rr-es-plus/628537/incendio-en-el-parque-nacional-general-juan-pablo-penaloza-lleva-11-dias-quemando-los-paramos-el-batallon-y-la-negra/",
+        "fecha": "2026-12-24T20:47:48+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-24T20:47:48+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:47:48+00:00",
+    "fecha_deteccion": "2026-12-24T22:04:54.243766+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-24",
+    "titulo": "Incendio en Merida",
+    "texto": "📌 Incendio en Merida\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 24/12/2026, 4:47 p.m.\n🔎 Detectado por el sistema: 24/12/2026, 6:04 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Runrun.es: https://runrun.es/rr-es-plus/628537/incendio-en-el-parque-nacional-general-juan-pablo-penaloza-lleva-11-dias-quemando-los-paramos-el-batallon-y-la-negra/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": "Uribante",
+    "parroquia": "Juan Pablo Peñaloza",
+    "severidad": "medio",
+    "score": 0.7,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Runrun.es",
+        "link": "https://runrun.es/rr-es-plus/628537/incendio-en-el-parque-nacional-general-juan-pablo-penaloza-lleva-11-dias-quemando-los-paramos-el-batallon-y-la-negra/",
+        "fecha": "2026-12-24T20:47:48+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-24T20:47:48+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:47:48+00:00",
+    "fecha_deteccion": "2026-12-24T22:04:57.970667+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-24",
+    "titulo": "Incendio en Parroquia Juan Pablo Peñaloza, Municipio Uribante, Tachira",
+    "texto": "📌 Incendio en Parroquia Juan Pablo Peñaloza, Municipio Uribante, Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Juan Pablo Peñaloza, Municipio Uribante, Tachira\n🕒 Hecho reportado: 24/12/2026, 4:47 p.m.\n🔎 Detectado por el sistema: 24/12/2026, 6:04 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/rr-es-plus/628537/incendio-en-el-parque-nacional-general-juan-pablo-penaloza-lleva-11-dias-quemando-los-paramos-el-batallon-y-la-negra/"
+  },
+  {
+    "tipo": "infraestructura_electrica",
+    "ubicacion": "Tachira",
+    "municipio": null,
+    "parroquia": "San Joaquín De Navay",
+    "severidad": "medio",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario La Nacion (Tachira)",
+        "link": "https://lanacionweb.com/regional/cortes-de-luz-marcan-la-vispera-de-la-navidad-en-varios-sectores-del-tachira/",
+        "fecha": "2026-12-24T20:14:01+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-24T20:14:01+00:00",
+    "fecha_evento_temprana": "2026-12-24T20:14:01+00:00",
+    "fecha_deteccion": "2026-12-24T22:05:02.396977+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Tachira::2026-12-24",
+    "titulo": "Falla eléctrica en Parroquia San Joaquín De Navay, Tachira",
+    "texto": "📌 Falla eléctrica en Parroquia San Joaquín De Navay, Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia San Joaquín De Navay, Tachira\n🕒 Hecho reportado: 24/12/2026, 4:14 p.m.\n🔎 Detectado por el sistema: 24/12/2026, 6:05 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario La Nacion (Tachira): https://lanacionweb.com/regional/cortes-de-luz-marcan-la-vispera-de-la-navidad-en-varios-sectores-del-tachira/"
+  },
+  {
     "tipo": "deslizamiento",
     "ubicacion": "Bolivar",
     "municipio": null,
