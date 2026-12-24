@@ -89,5 +89,19 @@
     "fecha_deteccion": "2026-12-24T02:59:41.786768+00:00",
     "fecha_evento_temprana": "2026-12-24T02:24:05+00:00",
     "municipio": null
+  },
+  "deslizamiento::Bolivar::2026-12-24": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T17:15:55.496843+00:00",
+    "fecha_evento_temprana": "2026-12-24T15:38:53+00:00",
+    "municipio": null
+  },
+  "vialidad::Zulia::2026-12-24": {
+    "severidad": "critico",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-24T17:15:59.227833+00:00",
+    "fecha_evento_temprana": "2026-12-24T14:33:59+00:00",
+    "municipio": "Lagunillas"
   }
 }
