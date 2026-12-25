@@ -1,10 +1,41 @@
 [
   {
     "tipo": "infraestructura_electrica",
+    "ubicacion": "Zulia",
+    "municipio": "Maracaibo",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 1.4,
+    "confirmado": true,
+    "num_fuentes": 2,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/regiones/maracaibo-sin-luz-ciudadanos-reportan-apagon-general-en-noche-de-navidad/",
+        "fecha": "2026-12-25T00:19:13+00:00"
+      },
+      {
+        "nombre": "Noticia al Dia (Zulia)",
+        "link": "https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/",
+        "fecha": "2026-12-25T01:19:34+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-25T01:19:34+00:00",
+    "fecha_evento_temprana": "2026-12-25T00:19:13+00:00",
+    "fecha_deteccion": "2026-12-25T09:27:42.982370+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Zulia::2026-12-25",
+    "titulo": "Falla eléctrica en Municipio Maracaibo, Zulia",
+    "texto": "📌 Falla eléctrica en Municipio Maracaibo, Zulia\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Maracaibo, Zulia\n🕒 Hecho reportado: 24/12/2026, 9:19 p.m.\n🔎 Detectado por el sistema: 25/12/2026, 5:27 a.m.\n📊 Fuentes independientes: 2 (score 1.4)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/maracaibo-sin-luz-ciudadanos-reportan-apagon-general-en-noche-de-navidad/\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/"
+  },
+  {
+    "tipo": "infraestructura_electrica",
     "ubicacion": "Carabobo",
     "municipio": null,
     "parroquia": null,
-    "severidad": "sin_clasificar",
+    "severidad": "alto",
     "score": 0.55,
     "confirmado": false,
     "num_fuentes": 1,
@@ -19,37 +50,11 @@
     "resumen_consolidado": null,
     "fecha_evento": "2026-12-25T00:06:06+00:00",
     "fecha_evento_temprana": "2026-12-25T00:06:06+00:00",
-    "fecha_deteccion": "2026-12-25T02:31:56.604549+00:00",
+    "fecha_deteccion": "2026-12-25T09:28:15.175464+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "infraestructura_electrica::Carabobo::2026-12-25",
     "titulo": "Falla eléctrica en Carabobo",
-    "texto": "📌 Falla eléctrica en Carabobo\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Carabobo\n🕒 Hecho reportado: 24/12/2026, 8:06 p.m.\n🔎 Detectado por el sistema: 24/12/2026, 10:31 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/reportan-apagon-varios-estados-pais-3/"
-  },
-  {
-    "tipo": "infraestructura_electrica",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/",
-        "fecha": "2026-12-25T01:19:34+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-25T01:19:34+00:00",
-    "fecha_evento_temprana": "2026-12-25T01:19:34+00:00",
-    "fecha_deteccion": "2026-12-25T02:32:22.083606+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "infraestructura_electrica::Zulia::2026-12-25",
-    "titulo": "Falla eléctrica en Zulia",
-    "texto": "📌 Falla eléctrica en Zulia\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Zulia\n🕒 Hecho reportado: 24/12/2026, 9:19 p.m.\n🔎 Detectado por el sistema: 24/12/2026, 10:32 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/"
+    "texto": "📌 Falla eléctrica en Carabobo\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Carabobo\n🕒 Hecho reportado: 24/12/2026, 8:06 p.m.\n🔎 Detectado por el sistema: 25/12/2026, 5:28 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/reportan-apagon-varios-estados-pais-3/"
   },
   {
     "tipo": "incendio",

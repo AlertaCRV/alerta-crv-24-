@@ -6,13 +6,6 @@
     "fecha_evento_temprana": "2026-12-22T20:05:39+00:00",
     "municipio": "Rivas Dávila"
   },
-  "incendio::La Guaira::2026-12-22": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-22T04:26:13.286977+00:00",
-    "fecha_evento_temprana": "2026-12-22T00:04:36+00:00",
-    "municipio": null
-  },
   "incendio::Tachira::2026-12-22": {
     "severidad": "alto",
     "confirmado": true,
@@ -26,13 +19,6 @@
     "fecha_deteccion": "2026-12-22T12:00:10.862702+00:00",
     "fecha_evento_temprana": "2026-12-22T00:45:49+00:00",
     "municipio": "Maturín"
-  },
-  "derrame_petrolero::Carabobo::2026-12-21": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-22T04:27:15.433451+00:00",
-    "fecha_evento_temprana": "2026-12-21T19:16:11+00:00",
-    "municipio": "Puerto Cabello"
   },
   "incendio::Miranda::2026-12-22": {
     "severidad": "alto",
@@ -126,17 +112,17 @@
     "municipio": null
   },
   "infraestructura_electrica::Carabobo::2026-12-25": {
-    "severidad": "sin_clasificar",
+    "severidad": "alto",
     "confirmado": false,
-    "fecha_deteccion": "2026-12-25T02:31:56.604549+00:00",
+    "fecha_deteccion": "2026-12-25T09:28:15.175464+00:00",
     "fecha_evento_temprana": "2026-12-25T00:06:06+00:00",
     "municipio": null
   },
   "infraestructura_electrica::Zulia::2026-12-25": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-25T02:32:22.083606+00:00",
-    "fecha_evento_temprana": "2026-12-25T01:19:34+00:00",
-    "municipio": null
+    "severidad": "alto",
+    "confirmado": true,
+    "fecha_deteccion": "2026-12-25T09:27:42.982370+00:00",
+    "fecha_evento_temprana": "2026-12-25T00:19:13+00:00",
+    "municipio": "Maracaibo"
   }
 }
