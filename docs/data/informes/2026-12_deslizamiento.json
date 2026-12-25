@@ -3,19 +3,23 @@
   "tipo": "deslizamiento",
   "tipo_label": "Deslizamiento/Derrumbe",
   "cerrado": false,
-  "generado": "2026-12-24T03:01:04.674058+00:00",
-  "actualizado_hasta": "2026-12-04T23:25:44.814332+00:00",
-  "total_eventos": 1,
+  "generado": "2026-12-25T02:33:39.937351+00:00",
+  "actualizado_hasta": "2026-12-24T17:15:55.496843+00:00",
+  "total_eventos": 2,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 5,
-    "actual": 1
+    "actual": 2
   },
-  "narrativa": "En el mes de diciembre de 2026, el registro de eventos de deslizamiento o derrumbe disminuyó significativamente, pasando de cinco incidentes en noviembre de 2026 a uno solo en el presente período (comparación con el período anterior).\n\nEl único suceso registrado fue el deslizamiento/derrumbe en el estado Bolívar, catalogado con severidad crítica. El accidente ocurrió el jueves 3 de diciembre de 2026 en la mina a cielo abierto Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes (El Pitazo). En el incidente fallecieron al menos dos mineros y otro resultó herido (El Pitazo).\n\nLa Cruz Roja Venezolana continuará monitoreando la situación y brindando apoyo a las comunidades afectadas.",
+  "narrativa": "En el mes de diciembre de 2026 se registraron dos eventos de deslizamiento/derrumbe, frente a los cinco registrados en el mes anterior (comparación con el período anterior). Ambos incidentes ocurrieron en el estado Bolívar y presentaron una severidad crítica.\n\nEl 3 de diciembre se produjo un derrumbe en la mina Relave Blanco, ubicada en la zona de Las Claritas, kilómetro 88, municipio Sifontes, estado Bolívar. El accidente dejó al menos dos mineros muertos y otro herido, entre los miles que laboran diariamente en la extracción de oro a cielo abierto (El Pitazo).\n\nEn Ciudad Bolívar, otro deslizamiento se desencadenó de forma repentina cuando el terraplén de un aljibe cedió, sepultando a un adolescente que perdió la vida. Familiares y vecinos intentaron iniciar labores de auxilio, pero la magnitud del alud impidió el rescate manual (Noticia al Dia (Zulia)).\n\nEstos dos incidentes resaltan la vulnerabilidad de las actividades mineras y de infraestructura en la región, y la necesidad de reforzar medidas de prevención y respuesta ante fenómenos de deslizamiento y derrumbe.",
   "fuentes": [
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/guayana-2/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/"
+    },
+    {
+      "nombre": "Noticia al Dia (Zulia)",
+      "link": "https://www.noticialdia.com/sucesos/adolescente-muere-sepultado-por-el-derrumbe-de-un-aljibe-en-ciudad-bolivar/"
     }
   ]
 }
