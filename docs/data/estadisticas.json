@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-24T22:05:22.786362+00:00",
+  "actualizado": "2026-12-25T02:32:23.520995+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-24T20:47:48+00:00"
+    "hasta": "2026-12-25T01:19:34+00:00"
   },
-  "total_eventos": 790,
+  "total_eventos": 792,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 65,
+    "infraestructura_electrica": 67,
     "deslizamiento": 47,
     "colapso_estructural": 6,
     "orden_publico": 286,
@@ -58,16 +58,16 @@
     },
     {
       "estado": "Zulia",
-      "total": 63,
+      "total": 64,
       "confirmados": 12,
       "por_severidad": {
-        "medio": 26,
+        "medio": 27,
         "critico": 10,
         "bajo": 11,
         "sin_clasificar": 1,
         "alto": 15
       },
-      "indice_gravedad": 2.39,
+      "indice_gravedad": 2.38,
       "severidad_mapa": "medio"
     },
     {
@@ -224,6 +224,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Carabobo",
+      "total": 21,
+      "confirmados": 1,
+      "por_severidad": {
+        "alto": 5,
+        "bajo": 4,
+        "medio": 8,
+        "critico": 3,
+        "sin_clasificar": 1
+      },
+      "indice_gravedad": 2.35,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Yaracuy",
       "total": 21,
       "confirmados": 1,
@@ -235,19 +249,6 @@
         "alto": 1
       },
       "indice_gravedad": 2.3,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Carabobo",
-      "total": 20,
-      "confirmados": 1,
-      "por_severidad": {
-        "alto": 5,
-        "bajo": 4,
-        "medio": 8,
-        "critico": 3
-      },
-      "indice_gravedad": 2.35,
       "severidad_mapa": "medio"
     },
     {
@@ -358,7 +359,7 @@
     "Carabobo": {
       "tormenta_electrica": 1,
       "orden_publico": 7,
-      "infraestructura_electrica": 2,
+      "infraestructura_electrica": 3,
       "inundacion": 4,
       "vialidad": 2,
       "incendio": 1,
@@ -381,7 +382,7 @@
     },
     "Zulia": {
       "tormenta_electrica": 2,
-      "infraestructura_electrica": 7,
+      "infraestructura_electrica": 8,
       "colapso_estructural": 1,
       "inundacion": 6,
       "sequia": 1,
@@ -595,9 +596,9 @@
   "por_severidad": {
     "alto": 191,
     "critico": 104,
-    "medio": 258,
+    "medio": 259,
     "bajo": 203,
-    "sin_clasificar": 34
+    "sin_clasificar": 35
   },
   "serie_mensual_por_tipo": {
     "tormenta_electrica": {
@@ -619,7 +620,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 6
+      "2026-12": 8
     },
     "deslizamiento": {
       "2026-07": 3,
