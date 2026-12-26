@@ -1,5 +1,57 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Impulso (Lara)",
+        "link": "https://www.elimpulso.com/2026/12/26/incendio-forestal-arraso-mas-de-540-hectareas-de-los-paramos-el-batallon-y-la-negra-entre-merida-y-tachira-26dic/",
+        "fecha": "2026-12-26T21:00:00+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-26T21:00:00+00:00",
+    "fecha_evento_temprana": "2026-12-26T21:00:00+00:00",
+    "fecha_deteccion": "2026-12-26T23:00:19.076946+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-26",
+    "titulo": "Incendio en Merida",
+    "texto": "📌 Incendio en Merida\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 26/12/2026, 5:00 p.m.\n🔎 Detectado por el sistema: 26/12/2026, 7:00 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/12/26/incendio-forestal-arraso-mas-de-540-hectareas-de-los-paramos-el-batallon-y-la-negra-entre-merida-y-tachira-26dic/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "critico",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Impulso (Lara)",
+        "link": "https://www.elimpulso.com/2026/12/26/incendio-forestal-arraso-mas-de-540-hectareas-de-los-paramos-el-batallon-y-la-negra-entre-merida-y-tachira-26dic/",
+        "fecha": "2026-12-26T21:00:00+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-26T21:00:00+00:00",
+    "fecha_evento_temprana": "2026-12-26T21:00:00+00:00",
+    "fecha_deteccion": "2026-12-26T23:00:43.927454+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-26",
+    "titulo": "Incendio en Tachira",
+    "texto": "📌 Incendio en Tachira\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 26/12/2026, 5:00 p.m.\n🔎 Detectado por el sistema: 26/12/2026, 7:00 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Impulso (Lara): https://www.elimpulso.com/2026/12/26/incendio-forestal-arraso-mas-de-540-hectareas-de-los-paramos-el-batallon-y-la-negra-entre-merida-y-tachira-26dic/"
+  },
+  {
     "tipo": "inundacion",
     "ubicacion": "Tachira",
     "municipio": "Pedro María Ureña",
