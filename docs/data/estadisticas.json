@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-26T01:54:09.616891+00:00",
+  "actualizado": "2026-12-26T19:27:24.639813+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-25T22:18:54+00:00"
+    "hasta": "2026-12-26T16:45:02+00:00"
   },
-  "total_eventos": 795,
+  "total_eventos": 798,
   "por_tipo": {
     "tormenta_electrica": 6,
-    "inundacion": 97,
-    "infraestructura_electrica": 70,
+    "inundacion": 98,
+    "infraestructura_electrica": 71,
     "deslizamiento": 47,
     "colapso_estructural": 6,
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 102,
+    "incendio": 103,
     "vialidad": 46,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -30,11 +30,11 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 121,
+      "total": 122,
       "confirmados": 22,
       "por_severidad": {
         "alto": 23,
-        "medio": 35,
+        "medio": 36,
         "bajo": 41,
         "critico": 16,
         "sin_clasificar": 6
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 69,
+      "total": 70,
       "confirmados": 8,
       "por_severidad": {
         "alto": 30,
-        "bajo": 8,
+        "bajo": 9,
         "medio": 16,
         "critico": 10,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.66,
+      "indice_gravedad": 2.63,
       "severidad_mapa": "alto"
     },
     {
@@ -72,14 +72,14 @@
     },
     {
       "estado": "Lara",
-      "total": 58,
+      "total": 59,
       "confirmados": 5,
       "por_severidad": {
         "critico": 6,
         "alto": 11,
         "medio": 21,
         "bajo": 16,
-        "sin_clasificar": 4
+        "sin_clasificar": 5
       },
       "indice_gravedad": 2.13,
       "severidad_mapa": "medio"
@@ -377,7 +377,7 @@
       "infraestructura_agua": 3,
       "sequia": 1,
       "vialidad": 2,
-      "infraestructura_electrica": 5,
+      "infraestructura_electrica": 6,
       "tormenta_electrica": 1
     },
     "Zulia": {
@@ -400,7 +400,7 @@
       "deslizamiento": 6,
       "inundacion": 19,
       "orden_publico": 45,
-      "incendio": 21,
+      "incendio": 22,
       "vialidad": 8,
       "infraestructura_electrica": 10,
       "colapso_estructural": 1,
@@ -459,7 +459,7 @@
     "Tachira": {
       "deslizamiento": 4,
       "orden_publico": 13,
-      "inundacion": 7,
+      "inundacion": 8,
       "sismo": 1,
       "infraestructura_electrica": 5,
       "incendio": 20,
@@ -596,9 +596,9 @@
   "por_severidad": {
     "alto": 193,
     "critico": 104,
-    "medio": 260,
-    "bajo": 203,
-    "sin_clasificar": 35
+    "medio": 261,
+    "bajo": 204,
+    "sin_clasificar": 36
   },
   "serie_mensual_por_tipo": {
     "tormenta_electrica": {
@@ -612,7 +612,8 @@
       "2026-08": 48,
       "2026-09": 16,
       "2026-10": 20,
-      "2026-11": 6
+      "2026-11": 6,
+      "2026-12": 1
     },
     "infraestructura_electrica": {
       "2026-07": 1,
@@ -620,7 +621,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 11
+      "2026-12": 12
     },
     "deslizamiento": {
       "2026-07": 3,
@@ -664,7 +665,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 29
+      "2026-12": 30
     },
     "vialidad": {
       "2026-08": 10,
