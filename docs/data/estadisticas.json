@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-25T09:28:16.325656+00:00",
+  "actualizado": "2026-12-26T01:54:09.616891+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-25T01:19:34+00:00"
+    "hasta": "2026-12-25T22:18:54+00:00"
   },
-  "total_eventos": 794,
+  "total_eventos": 795,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 97,
-    "infraestructura_electrica": 69,
+    "infraestructura_electrica": 70,
     "deslizamiento": 47,
     "colapso_estructural": 6,
     "orden_publico": 286,
@@ -30,11 +30,11 @@
   "ranking_estados": [
     {
       "estado": "Distrito Capital",
-      "total": 120,
+      "total": 121,
       "confirmados": 22,
       "por_severidad": {
         "alto": 23,
-        "medio": 34,
+        "medio": 35,
         "bajo": 41,
         "critico": 16,
         "sin_clasificar": 6
@@ -402,7 +402,7 @@
       "orden_publico": 45,
       "incendio": 21,
       "vialidad": 8,
-      "infraestructura_electrica": 9,
+      "infraestructura_electrica": 10,
       "colapso_estructural": 1,
       "sismo": 2,
       "emergencia_metro": 2,
@@ -596,7 +596,7 @@
   "por_severidad": {
     "alto": 193,
     "critico": 104,
-    "medio": 259,
+    "medio": 260,
     "bajo": 203,
     "sin_clasificar": 35
   },
@@ -620,7 +620,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 10
+      "2026-12": 11
     },
     "deslizamiento": {
       "2026-07": 3,
