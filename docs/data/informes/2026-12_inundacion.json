@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "inundacion",
+  "tipo_label": "Inundación",
+  "cerrado": false,
+  "generado": "2026-12-26T19:29:08.362951+00:00",
+  "actualizado_hasta": "2026-12-26T19:26:45.463596+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 6,
+    "actual": 1
+  },
+  "narrativa": "Durante el mes de diciembre de 2026 se registró una única incidencia de inundación, en contraste con los seis eventos reportados en el mes anterior, noviembre de 2026. Esta reducción refleja una menor frecuencia de fenómenos de crecida en el período analizado.\n\nEl único caso ocurrido el sábado 26 de diciembre de 2026 se localizó en la quebrada La Mulata, en el municipio Pedro María Ureña, estado Táchira, donde el caudal del río Táchira y de la propia quebrada se mantuvieron moderados tras las fuertes precipitaciones registradas en las últimas horas en Ureña y otras zonas de la frontera colombo‑venezolana (Diario La Nacion).\n\nFuncionarios de Protección Civil realizaron un recorrido por la zona y constataron la elevación del nivel del agua, por lo que instaron a los lugareños que cruzan habitualmente la quebrada para comunicarse con otros sectores a abstenerse de hacerlo, a fin de evitar riesgos de ahogamiento o daños materiales (Diario La Nacion).\n\nEsta medida preventiva constituye la principal acción de respuesta ante la crecida, y la ausencia de otros incidentes de inundación en el mes indica que, a diferencia del período anterior, la actividad hidrológica no generó nuevos eventos críticos en la región durante diciembre de 2026.",
+  "fuentes": [
+    {
+      "nombre": "Diario La Nacion (Tachira)",
+      "link": "https://lanacionweb.com/frontera/piden-a-lugarenos-evitar-cruzar-quebrada-la-mulata-por-crecida-del-caudal/"
+    }
+  ]
+}

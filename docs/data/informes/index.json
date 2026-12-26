@@ -33,6 +33,14 @@
   },
   {
     "periodo": "2026-12",
+    "tipo": "inundacion",
+    "tipo_label": "Inundación",
+    "cerrado": false,
+    "generado": "2026-12-26T19:29:08.362951+00:00",
+    "total_eventos": 1
+  },
+  {
+    "periodo": "2026-12",
     "tipo": "infraestructura_electrica",
     "tipo_label": "Falla eléctrica",
     "cerrado": false,
