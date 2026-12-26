@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-26T19:27:24.639813+00:00",
+  "actualizado": "2026-12-26T23:00:44.967237+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-26T16:45:02+00:00"
+    "hasta": "2026-12-26T21:00:00+00:00"
   },
-  "total_eventos": 798,
+  "total_eventos": 800,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
@@ -14,7 +14,7 @@
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 103,
+    "incendio": 105,
     "vialidad": 46,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 70,
+      "total": 71,
       "confirmados": 8,
       "por_severidad": {
         "alto": 30,
         "bajo": 9,
         "medio": 16,
-        "critico": 10,
+        "critico": 11,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.63,
+      "indice_gravedad": 2.65,
       "severidad_mapa": "alto"
     },
     {
@@ -155,16 +155,16 @@
     },
     {
       "estado": "Merida",
-      "total": 37,
+      "total": 38,
       "confirmados": 4,
       "por_severidad": {
         "alto": 20,
         "bajo": 6,
         "medio": 7,
         "sin_clasificar": 1,
-        "critico": 3
+        "critico": 4
       },
-      "indice_gravedad": 2.56,
+      "indice_gravedad": 2.59,
       "severidad_mapa": "alto"
     },
     {
@@ -462,7 +462,7 @@
       "inundacion": 8,
       "sismo": 1,
       "infraestructura_electrica": 5,
-      "incendio": 20,
+      "incendio": 21,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -567,7 +567,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 15,
+      "incendio": 16,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -595,7 +595,7 @@
   },
   "por_severidad": {
     "alto": 193,
-    "critico": 104,
+    "critico": 106,
     "medio": 261,
     "bajo": 204,
     "sin_clasificar": 36
@@ -665,7 +665,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 30
+      "2026-12": 32
     },
     "vialidad": {
       "2026-08": 10,
