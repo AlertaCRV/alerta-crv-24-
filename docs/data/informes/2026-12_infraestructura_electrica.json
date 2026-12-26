@@ -3,23 +3,39 @@
   "tipo": "infraestructura_electrica",
   "tipo_label": "Falla eléctrica",
   "cerrado": false,
-  "generado": "2026-12-25T02:34:57.253488+00:00",
-  "actualizado_hasta": "2026-12-25T02:32:22.083606+00:00",
-  "total_eventos": 8,
+  "generado": "2026-12-26T01:57:09.086826+00:00",
+  "actualizado_hasta": "2026-12-26T01:53:33.146764+00:00",
+  "total_eventos": 11,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 8
+    "actual": 11
   },
-  "narrativa": "En el mes de diciembre de 2026 se registraron ocho incidentes de fallas eléctricas, una disminución respecto a los doce reportados en noviembre del mismo año (comparación con el período anterior). Esta reducción se observa a pesar de la persistencia de interrupciones que afectaron a varias regiones del país.\n\nEl evento más grave fue la falla eléctrica en Miranda, donde dos hombres fallecieron al caer en una alcantarilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec; los fallecidos fueron Gabriel Alexander Olivero Dagger (37) y Juan José Acosta Arguinzones (27) (El Pitazo). La tragedia ocurrió en la calle Miquilén de Los Teques, capital del estado, la noche del 6 de diciembre.\n\nEn el estado Táchira, los residentes de Rubio reportaron apagones de más de siete horas continuas el 24 de diciembre, bajo un esquema de \"12 horas sin luz y 12 horas con luz\" que complicó los preparativos navideños (Diario La Nacion). En Barinas, Corpoelec realizó trabajos correctivos en redes de distribución y en la subestación Barinas III, logrando restablecer el suministro a más de 40 mil usuarios en las parroquias Alto Barinas, Corazón de Jesús y Ramón Ignacio Méndez (La Noticia de Barinas). En Maturín, los vecinos del Barrio Obrero denunciaron una interrupción de aproximadamente 12 horas desde las 7:00 a.m., afectando a familias vulnerables del sector (Maturin News).\n\nEl 24 de diciembre también se registró el desprendimiento de un conductor en la subestación Cuatricentenario, en la Costa Occidental del Lago, Zulia, lo que dejó sin energía a varios municipios mientras cuadrillas de Corpoelec trabajaban para restablecer el servicio (Noticia al Dia). Finalmente, usuarios de redes sociales reportaron apagones simultáneos en Carabobo, Mérida, Táchira, Aragua y Zulia, indicando una afectación más amplia del sistema eléctrico nacional (Primicia).",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron once fallas eléctricas, una cifra ligeramente inferior a los doce eventos reportados en noviembre del mismo año (12 evento(s) registrados entonces vs. 11 en este período). Las incidencias se concentraron en varios estados, provocando apagones, daños materiales y, en un caso, víctimas fatales.\n\nEn Miranda, la falla alcanzó una gravedad crítica cuando dos hombres cayeron en una alcantarilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec. Los fallecidos, Gabriel Alexander Olivero Dagger (37) y Juan José Acosta Arguinzones (27), murieron al instante el domingo 6 de diciembre en la calle Miquilén, Los Teques (El Pitazo).\n\nEn Zulia se produjo un apagón de alta severidad el 24 de diciembre, afectando a Maracaibo y a ocho municipios de la Costa Occidental del Lago. La interrupción se originó por un bajón en el fluido eléctrico y el desprendimiento de un conductor en la subestación Cuatricentenario, lo que dejó sin luz a la zona mientras Corpoelec ejecutaba maniobras de restablecimiento (El Pitazo; Noticia al Dia).\n\nCarabobo también experimentó una interrupción eléctrica de alta severidad, reportada a través de redes sociales y confirmada por fuentes oficiales, que formó parte de un apagón que afectó a varios estados del país (Primicia (Bolivar)).",
   "fuentes": [
     {
       "nombre": "El Pitazo",
       "link": "https://elpitazo.net/sucesos/dos-hombres-mueren-electrocutados-al-caer-en-alcantarilla-alcalde-de-los-teques-responsabiliza-a-corpoelec/"
     },
     {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/maracaibo-sin-luz-ciudadanos-reportan-apagon-general-en-noche-de-navidad/"
+    },
+    {
+      "nombre": "Noticia al Dia (Zulia)",
+      "link": "https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/"
+    },
+    {
+      "nombre": "Primicia (Bolivar)",
+      "link": "https://primicia.com.ve/nacion/reportan-apagon-varios-estados-pais-3/"
+    },
+    {
       "nombre": "Diario La Nacion (Tachira)",
       "link": "https://lanacionweb.com/regional/cortes-de-luz-marcan-la-vispera-de-la-navidad-en-varios-sectores-del-tachira/"
+    },
+    {
+      "nombre": "El Pitazo",
+      "link": "https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/"
     },
     {
       "nombre": "La Noticia de Barinas",
@@ -32,14 +48,6 @@
     {
       "nombre": "Maturin News",
       "link": "https://maturinnews.com/vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad/?utm_source=rss&utm_medium=rss&utm_campaign=vecinos-de-barrio-obrero-en-el-centro-de-maturin-denuncian-mas-de-12-horas-sin-electricidad"
-    },
-    {
-      "nombre": "Noticia al Dia (Zulia)",
-      "link": "https://www.noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/"
-    },
-    {
-      "nombre": "Primicia (Bolivar)",
-      "link": "https://primicia.com.ve/nacion/reportan-apagon-varios-estados-pais-3/"
     }
   ]
 }

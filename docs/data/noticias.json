@@ -1,6 +1,32 @@
 [
   {
     "tipo": "infraestructura_electrica",
+    "ubicacion": "Distrito Capital",
+    "municipio": null,
+    "parroquia": "Candelaria",
+    "severidad": "medio",
+    "score": 0.75,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "El Pitazo",
+        "link": "https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/",
+        "fecha": "2026-12-25T22:18:54+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-25T22:18:54+00:00",
+    "fecha_evento_temprana": "2026-12-25T22:18:54+00:00",
+    "fecha_deteccion": "2026-12-26T01:53:33.146764+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_electrica::Distrito Capital::2026-12-25",
+    "titulo": "Falla eléctrica en Parroquia Candelaria, Distrito Capital",
+    "texto": "📌 Falla eléctrica en Parroquia Candelaria, Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Parroquia Candelaria, Distrito Capital\n🕒 Hecho reportado: 25/12/2026, 6:18 p.m.\n🔎 Detectado por el sistema: 25/12/2026, 9:53 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/"
+  },
+  {
+    "tipo": "infraestructura_electrica",
     "ubicacion": "Zulia",
     "municipio": "Maracaibo",
     "parroquia": null,
@@ -1311,31 +1337,5 @@
     "clave_dedup": "vialidad::Miranda::2026-12-14",
     "titulo": "Incidente vial en Parroquia Charallave, Miranda",
     "texto": "📌 Incidente vial en Parroquia Charallave, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Charallave, Miranda\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:03 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
-  },
-  {
-    "tipo": "ataque_armado",
-    "ubicacion": "La Guaira",
-    "municipio": "Vargas",
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/",
-        "fecha": "2026-12-11T15:22:14+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-11T15:22:14+00:00",
-    "fecha_evento_temprana": "2026-12-11T15:22:14+00:00",
-    "fecha_deteccion": "2026-12-11T17:52:03.780591+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "ataque_armado::La Guaira::2026-12-11",
-    "titulo": "Ataque armado en Municipio Vargas, La Guaira",
-    "texto": "📌 Ataque armado en Municipio Vargas, La Guaira\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Municipio Vargas, La Guaira\n🕒 Hecho reportado: 11/12/2026, 11:22 a.m.\n🔎 Detectado por el sistema: 11/12/2026, 1:52 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/suben-a-20-los-muertos-en-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/"
   }
 ]
