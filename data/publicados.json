@@ -103,5 +103,12 @@
     "fecha_deteccion": "2026-12-26T23:00:43.927454+00:00",
     "fecha_evento_temprana": "2026-12-26T21:00:00+00:00",
     "municipio": null
+  },
+  "infraestructura_electrica::Zulia::2026-12-26": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-27T02:26:13.998498+00:00",
+    "fecha_evento_temprana": "2026-12-26T21:25:08+00:00",
+    "municipio": "Maracaibo"
   }
 }
