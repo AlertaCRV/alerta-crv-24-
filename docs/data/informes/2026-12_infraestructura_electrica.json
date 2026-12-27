@@ -3,15 +3,15 @@
   "tipo": "infraestructura_electrica",
   "tipo_label": "Falla eléctrica",
   "cerrado": false,
-  "generado": "2026-12-26T01:57:09.086826+00:00",
-  "actualizado_hasta": "2026-12-26T01:53:33.146764+00:00",
-  "total_eventos": 11,
+  "generado": "2026-12-27T02:30:27.682571+00:00",
+  "actualizado_hasta": "2026-12-27T02:26:13.998498+00:00",
+  "total_eventos": 13,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 12,
-    "actual": 11
+    "actual": 13
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registraron once fallas eléctricas, una cifra ligeramente inferior a los doce eventos reportados en noviembre del mismo año (12 evento(s) registrados entonces vs. 11 en este período). Las incidencias se concentraron en varios estados, provocando apagones, daños materiales y, en un caso, víctimas fatales.\n\nEn Miranda, la falla alcanzó una gravedad crítica cuando dos hombres cayeron en una alcantarilla inundada y energizada tras la sustitución de un transformador por parte de Corpoelec. Los fallecidos, Gabriel Alexander Olivero Dagger (37) y Juan José Acosta Arguinzones (27), murieron al instante el domingo 6 de diciembre en la calle Miquilén, Los Teques (El Pitazo).\n\nEn Zulia se produjo un apagón de alta severidad el 24 de diciembre, afectando a Maracaibo y a ocho municipios de la Costa Occidental del Lago. La interrupción se originó por un bajón en el fluido eléctrico y el desprendimiento de un conductor en la subestación Cuatricentenario, lo que dejó sin luz a la zona mientras Corpoelec ejecutaba maniobras de restablecimiento (El Pitazo; Noticia al Dia).\n\nCarabobo también experimentó una interrupción eléctrica de alta severidad, reportada a través de redes sociales y confirmada por fuentes oficiales, que formó parte de un apagón que afectó a varios estados del país (Primicia (Bolivar)).",
+  "narrativa": "Durante el mes de diciembre de 2026 se registraron 13 fallas eléctricas, superando ligeramente los 12 eventos del mes anterior (2026‑11). Esta ligera alza refleja la continuidad de la crisis energética que afecta a varias regiones del país.\n\nEn el estado Miranda, una falla eléctrica de severidad crítica cobró la vida de dos hombres que cayeron en una alcantarilla energizada tras la sustitución de un transformador por Corpoelec (El Pitazo). El accidente ocurrió en la calle Miquilén de Los Teques el 6 de diciembre, provocando la muerte instantánea de Gabriel Alexander Olivero Dagger, de 37 años, y Juan José Acosta Arguinzones, de 27 años.\n\nEn el estado Zulia, una falla eléctrica de severidad alta dejó a la población sin suministro eléctrico durante la noche de Navidad, cuando un bajón en el fluido eléctrico provocó un apagón general que afectó a Maracaibo y a ocho municipios de la Costa Occidental del Lago (El Pitazo). La interrupción se registró a las 19:17 h del 24 de diciembre, generando amplias quejas de los usuarios.\n\nOtro episodio de alta severidad se reportó en el estado Carabobo, donde usuarios denunciaron la interrupción del servicio eléctrico, formando parte de un apagón que también impactó a varios estados del país (Primicia (Bolivar)). La falta de energía afectó a comunidades residenciales y a actividades productivas en la zona.\n\nFinalmente, una segunda falla eléctrica de severidad alta en Zulia fue descrita en un informe que cubría la Nochebuena del 24 de diciembre, señalando que Zulia, junto a otros diez estados, experimentó apagones, fluctuaciones de voltaje y racionamientos prolongados (Turimiquire (Sucre)). Estas interrupciones coincidieron con la celebración de la Nochebuena, generando dificultades para los hogares que se preparaban para la festividad.",
   "fuentes": [
     {
       "nombre": "El Pitazo",
@@ -30,6 +30,10 @@
       "link": "https://primicia.com.ve/nacion/reportan-apagon-varios-estados-pais-3/"
     },
     {
+      "nombre": "Turimiquire (Sucre)",
+      "link": "https://turimiquire.net/2026/12/26/11-estados-de-venezuela-pasaron-las-navidades-sin-luz/"
+    },
+    {
       "nombre": "Diario La Nacion (Tachira)",
       "link": "https://lanacionweb.com/regional/cortes-de-luz-marcan-la-vispera-de-la-navidad-en-varios-sectores-del-tachira/"
     },
@@ -44,6 +48,10 @@
     {
       "nombre": "La Noticia de Barinas",
       "link": "https://lanoticiadebarinas.com/2026/12/corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-restablece-el-servicio-a-mas-de-40-mil-usuarios-en-barinas"
+    },
+    {
+      "nombre": "La Prensa de Lara",
+      "link": "https://laprensadelara.com/locales/activos-por-la-luz-apagones-en-lara/"
     },
     {
       "nombre": "Maturin News",

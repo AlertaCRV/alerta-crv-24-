@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-26T23:00:44.967237+00:00",
+  "actualizado": "2026-12-27T02:27:37.752528+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-26T21:00:00+00:00"
+    "hasta": "2026-12-26T21:25:08+00:00"
   },
-  "total_eventos": 800,
+  "total_eventos": 801,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
-    "infraestructura_electrica": 71,
+    "infraestructura_electrica": 72,
     "deslizamiento": 47,
     "colapso_estructural": 6,
     "orden_publico": 286,
@@ -58,16 +58,16 @@
     },
     {
       "estado": "Zulia",
-      "total": 65,
+      "total": 66,
       "confirmados": 13,
       "por_severidad": {
         "medio": 27,
         "critico": 10,
         "bajo": 11,
         "sin_clasificar": 1,
-        "alto": 16
+        "alto": 17
       },
-      "indice_gravedad": 2.39,
+      "indice_gravedad": 2.4,
       "severidad_mapa": "medio"
     },
     {
@@ -382,7 +382,7 @@
     },
     "Zulia": {
       "tormenta_electrica": 2,
-      "infraestructura_electrica": 9,
+      "infraestructura_electrica": 10,
       "colapso_estructural": 1,
       "inundacion": 6,
       "sequia": 1,
@@ -594,7 +594,7 @@
     }
   },
   "por_severidad": {
-    "alto": 193,
+    "alto": 194,
     "critico": 106,
     "medio": 261,
     "bajo": 204,
@@ -621,7 +621,7 @@
       "2026-09": 22,
       "2026-10": 9,
       "2026-11": 12,
-      "2026-12": 12
+      "2026-12": 13
     },
     "deslizamiento": {
       "2026-07": 3,
