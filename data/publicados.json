@@ -1,18 +1,4 @@
 {
-  "infraestructura_electrica::Carabobo::2026-12-25": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-25T09:28:15.175464+00:00",
-    "fecha_evento_temprana": "2026-12-25T00:06:06+00:00",
-    "municipio": null
-  },
-  "infraestructura_electrica::Zulia::2026-12-25": {
-    "severidad": "alto",
-    "confirmado": true,
-    "fecha_deteccion": "2026-12-25T09:27:42.982370+00:00",
-    "fecha_evento_temprana": "2026-12-25T00:19:13+00:00",
-    "municipio": "Maracaibo"
-  },
   "infraestructura_electrica::Distrito Capital::2026-12-25": {
     "severidad": "medio",
     "confirmado": false,
