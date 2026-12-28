@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-27T02:27:37.752528+00:00",
+  "actualizado": "2026-12-28T07:32:21.446849+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-26T21:25:08+00:00"
+    "hasta": "2026-12-27T23:45:07+00:00"
   },
-  "total_eventos": 801,
+  "total_eventos": 802,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
@@ -14,7 +14,7 @@
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 105,
+    "incendio": 106,
     "vialidad": 46,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -140,6 +140,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Merida",
+      "total": 39,
+      "confirmados": 4,
+      "por_severidad": {
+        "alto": 21,
+        "bajo": 6,
+        "medio": 7,
+        "sin_clasificar": 1,
+        "critico": 4
+      },
+      "indice_gravedad": 2.61,
+      "severidad_mapa": "alto"
+    },
+    {
       "estado": "Aragua",
       "total": 38,
       "confirmados": 1,
@@ -152,20 +166,6 @@
       },
       "indice_gravedad": 2.39,
       "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Merida",
-      "total": 38,
-      "confirmados": 4,
-      "por_severidad": {
-        "alto": 20,
-        "bajo": 6,
-        "medio": 7,
-        "sin_clasificar": 1,
-        "critico": 4
-      },
-      "indice_gravedad": 2.59,
-      "severidad_mapa": "alto"
     },
     {
       "estado": "Bolivar",
@@ -567,7 +567,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 16,
+      "incendio": 17,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -594,7 +594,7 @@
     }
   },
   "por_severidad": {
-    "alto": 194,
+    "alto": 195,
     "critico": 106,
     "medio": 261,
     "bajo": 204,
@@ -665,7 +665,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 32
+      "2026-12": 33
     },
     "vialidad": {
       "2026-08": 10,
