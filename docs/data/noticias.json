@@ -1,6 +1,84 @@
 [
   {
     "tipo": "incendio",
+    "ubicacion": "Tachira",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario El Tiempo (Trujillo)",
+        "link": "https://diarioeltiempo.com.ve/autoridades-controlan-incendios-forestales-en-diversos-estados-del-pais-sin-registrar-heridos-ni-fallecidos/",
+        "fecha": "2026-12-29T13:44:44+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-29T13:44:44+00:00",
+    "fecha_evento_temprana": "2026-12-29T13:44:44+00:00",
+    "fecha_deteccion": "2026-12-29T17:02:06.619827+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Tachira::2026-12-29",
+    "titulo": "Incendio en Tachira",
+    "texto": "📌 Incendio en Tachira\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Tachira\n🕒 Hecho reportado: 29/12/2026, 9:44 a.m.\n🔎 Detectado por el sistema: 29/12/2026, 1:02 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario El Tiempo (Trujillo): https://diarioeltiempo.com.ve/autoridades-controlan-incendios-forestales-en-diversos-estados-del-pais-sin-registrar-heridos-ni-fallecidos/"
+  },
+  {
+    "tipo": "vialidad",
+    "ubicacion": "Portuguesa",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "La Prensa de Monagas",
+        "link": "https://laprensademonagas.com/reportan-volcamiento-de-autobus-de-dos-pisos-con-55-viajeros-a-bordo-en-portuguesa/",
+        "fecha": "2026-12-29T15:05:23+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-29T15:05:23+00:00",
+    "fecha_evento_temprana": "2026-12-29T15:05:23+00:00",
+    "fecha_deteccion": "2026-12-29T17:02:10.407902+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "vialidad::Portuguesa::2026-12-29",
+    "titulo": "Incidente vial en Portuguesa",
+    "texto": "📌 Incidente vial en Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Portuguesa\n🕒 Hecho reportado: 29/12/2026, 11:05 a.m.\n🔎 Detectado por el sistema: 29/12/2026, 1:02 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Prensa de Monagas: https://laprensademonagas.com/reportan-volcamiento-de-autobus-de-dos-pisos-con-55-viajeros-a-bordo-en-portuguesa/"
+  },
+  {
+    "tipo": "incendio",
+    "ubicacion": "Merida",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Diario El Tiempo (Trujillo)",
+        "link": "https://diarioeltiempo.com.ve/autoridades-controlan-incendios-forestales-en-diversos-estados-del-pais-sin-registrar-heridos-ni-fallecidos/",
+        "fecha": "2026-12-29T13:44:44+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-29T13:44:44+00:00",
+    "fecha_evento_temprana": "2026-12-29T13:44:44+00:00",
+    "fecha_deteccion": "2026-12-29T17:02:14.313545+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Merida::2026-12-29",
+    "titulo": "Incendio en Merida",
+    "texto": "📌 Incendio en Merida\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Merida\n🕒 Hecho reportado: 29/12/2026, 9:44 a.m.\n🔎 Detectado por el sistema: 29/12/2026, 1:02 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Diario El Tiempo (Trujillo): https://diarioeltiempo.com.ve/autoridades-controlan-incendios-forestales-en-diversos-estados-del-pais-sin-registrar-heridos-ni-fallecidos/"
+  },
+  {
+    "tipo": "incendio",
     "ubicacion": "Merida",
     "municipio": null,
     "parroquia": null,
@@ -1337,192 +1415,5 @@
     "clave_dedup": "infraestructura_electrica::Barinas::2026-12-16",
     "titulo": "Falla eléctrica en Barinas",
     "texto": "📌 Falla eléctrica en Barinas\n\n⚠️ SIN CONFIRMAR | ⚪ SEVERIDAD SIN CLASIFICAR\n\n📍 Ubicación: Barinas\n🕒 Hecho reportado: 15/12/2026, 10:47 p.m.\n🔎 Detectado por el sistema: 16/12/2026, 3:50 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ ⚪ SEVERIDAD SIN CLASIFICAR: El texto de las fuentes no menciona detalles suficientes para determinar la gravedad.\n\nFuentes:\n  • La Noticia de Barinas: https://lanoticiadebarinas.com/2026/12/corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas/?utm_source=rss&utm_medium=rss&utm_campaign=corpoelec-realizo-trabajos-correctivos-en-redes-de-distribucion-en-barinas"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": "Pueblo Nuevo",
-    "severidad": "alto",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/sucesos/cuatro-presos-por-herir-con-una-botella-golpear-con-un-tubo-y-renir-por-un-punto-de-venta-en-el-zulia/",
-        "fecha": "2026-12-15T15:31:10+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-15T15:31:10+00:00",
-    "fecha_evento_temprana": "2026-12-15T15:31:10+00:00",
-    "fecha_deteccion": "2026-12-15T16:37:37.281618+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Zulia::2026-12-15",
-    "titulo": "Orden público en Parroquia Pueblo Nuevo, Zulia",
-    "texto": "📌 Orden público en Parroquia Pueblo Nuevo, Zulia\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Parroquia Pueblo Nuevo, Zulia\n🕒 Hecho reportado: 15/12/2026, 11:31 a.m.\n🔎 Detectado por el sistema: 15/12/2026, 12:37 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/sucesos/cuatro-presos-por-herir-con-una-botella-golpear-con-un-tubo-y-renir-por-un-punto-de-venta-en-el-zulia/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/",
-        "fecha": "2026-12-14T20:01:16+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T20:01:16+00:00",
-    "fecha_evento_temprana": "2026-12-14T20:01:16+00:00",
-    "fecha_deteccion": "2026-12-14T23:01:17.223752+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-12-14",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 14/12/2026, 4:01 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:01 p.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "La Guaira",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 1.25,
-    "confirmado": true,
-    "num_fuentes": 2,
-    "fuentes": [
-      {
-        "nombre": "Runrun.es",
-        "link": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/",
-        "fecha": "2026-12-14T20:01:16+00:00"
-      },
-      {
-        "nombre": "Turimiquire (Sucre)",
-        "link": "https://turimiquire.net/2026/12/14/en-el-juego-caracas-la-guaira-los-estudiantes-de-la-ucv-exigieron-la-liberacion-de-presos-politicos/",
-        "fecha": "2026-12-14T15:40:02+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T20:01:16+00:00",
-    "fecha_evento_temprana": "2026-12-14T15:40:02+00:00",
-    "fecha_deteccion": "2026-12-14T23:01:22.217148+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::La Guaira::2026-12-14",
-    "titulo": "Orden público en La Guaira",
-    "texto": "📌 Orden público en La Guaira\n\n✅ CONFIRMADO | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: La Guaira\n🕒 Hecho reportado: 14/12/2026, 4:01 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:01 p.m.\n📊 Fuentes independientes: 2 (score 1.25)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Runrun.es: https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/\n  • Turimiquire (Sucre): https://turimiquire.net/2026/12/14/en-el-juego-caracas-la-guaira-los-estudiantes-de-la-ucv-exigieron-la-liberacion-de-presos-politicos/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Zulia",
-    "municipio": null,
-    "parroquia": "Elías Sánchez Rubio",
-    "severidad": "bajo",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/regiones/zulia-tres-dias-sin-luz-tienen-120-comunidades-en-guajira/",
-        "fecha": "2026-12-14T19:44:20+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T19:44:20+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:44:20+00:00",
-    "fecha_deteccion": "2026-12-14T23:02:26.301511+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Zulia::2026-12-14",
-    "titulo": "Orden público en Parroquia Elías Sánchez Rubio, Zulia",
-    "texto": "📌 Orden público en Parroquia Elías Sánchez Rubio, Zulia\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Parroquia Elías Sánchez Rubio, Zulia\n🕒 Hecho reportado: 14/12/2026, 3:44 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/regiones/zulia-tres-dias-sin-luz-tienen-120-comunidades-en-guajira/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Anzoategui",
-    "municipio": null,
-    "parroquia": "Puerto La Cruz",
-    "severidad": "critico",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
-        "fecha": "2026-12-14T19:36:19+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T19:36:19+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "fecha_deteccion": "2026-12-14T23:02:30.823420+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Anzoategui::2026-12-14",
-    "titulo": "Incidente vial en Parroquia Puerto La Cruz, Anzoategui",
-    "texto": "📌 Incidente vial en Parroquia Puerto La Cruz, Anzoategui\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Puerto La Cruz, Anzoategui\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "critico",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
-        "fecha": "2026-12-14T19:36:19+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T19:36:19+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "fecha_deteccion": "2026-12-14T23:02:57.844244+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Distrito Capital::2026-12-14",
-    "titulo": "Incidente vial en Distrito Capital",
-    "texto": "📌 Incidente vial en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:02 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
-  },
-  {
-    "tipo": "vialidad",
-    "ubicacion": "Miranda",
-    "municipio": null,
-    "parroquia": "Charallave",
-    "severidad": "critico",
-    "score": 0.75,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "El Pitazo",
-        "link": "https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/",
-        "fecha": "2026-12-14T19:36:19+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-14T19:36:19+00:00",
-    "fecha_evento_temprana": "2026-12-14T19:36:19+00:00",
-    "fecha_deteccion": "2026-12-14T23:03:02.304362+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "vialidad::Miranda::2026-12-14",
-    "titulo": "Incidente vial en Parroquia Charallave, Miranda",
-    "texto": "📌 Incidente vial en Parroquia Charallave, Miranda\n\n⚠️ SIN CONFIRMAR | 🔴 SEVERIDAD CRÍTICA\n\n📍 Ubicación: Parroquia Charallave, Miranda\n🕒 Hecho reportado: 14/12/2026, 3:36 p.m.\n🔎 Detectado por el sistema: 14/12/2026, 7:03 p.m.\n📊 Fuentes independientes: 1 (score 0.75)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🔴 SEVERIDAD CRÍTICA: Se reportan víctimas fatales o una emergencia de gran magnitud.\n\nFuentes:\n  • El Pitazo: https://elpitazo.net/sucesos/pareja-de-jovenes-muere-en-un-choque-cuando-regresaba-de-un-concierto-de-caracas-a-anzoategui/"
   }
 ]

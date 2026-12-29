@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-28T07:32:21.446849+00:00",
+  "actualizado": "2026-12-29T17:02:23.310993+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-27T23:45:07+00:00"
+    "hasta": "2026-12-29T15:05:23+00:00"
   },
-  "total_eventos": 802,
+  "total_eventos": 805,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
@@ -14,8 +14,8 @@
     "orden_publico": 286,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 106,
-    "vialidad": 46,
+    "incendio": 108,
+    "vialidad": 47,
     "sismo": 10,
     "escasez_combustible": 3,
     "sequia": 7,
@@ -44,16 +44,16 @@
     },
     {
       "estado": "Tachira",
-      "total": 71,
+      "total": 72,
       "confirmados": 8,
       "por_severidad": {
         "alto": 30,
         "bajo": 9,
-        "medio": 16,
+        "medio": 17,
         "critico": 11,
         "sin_clasificar": 5
       },
-      "indice_gravedad": 2.65,
+      "indice_gravedad": 2.64,
       "severidad_mapa": "alto"
     },
     {
@@ -86,16 +86,16 @@
     },
     {
       "estado": "Portuguesa",
-      "total": 47,
+      "total": 48,
       "confirmados": 6,
       "por_severidad": {
         "bajo": 12,
         "medio": 18,
         "critico": 4,
-        "alto": 12,
+        "alto": 13,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.17,
+      "indice_gravedad": 2.19,
       "severidad_mapa": "medio"
     },
     {
@@ -141,16 +141,16 @@
     },
     {
       "estado": "Merida",
-      "total": 39,
+      "total": 40,
       "confirmados": 4,
       "por_severidad": {
         "alto": 21,
         "bajo": 6,
-        "medio": 7,
+        "medio": 8,
         "sin_clasificar": 1,
         "critico": 4
       },
-      "indice_gravedad": 2.61,
+      "indice_gravedad": 2.59,
       "severidad_mapa": "alto"
     },
     {
@@ -462,7 +462,7 @@
       "inundacion": 8,
       "sismo": 1,
       "infraestructura_electrica": 5,
-      "incendio": 21,
+      "incendio": 22,
       "vialidad": 5,
       "motin_carcelario": 1,
       "ataque_armado": 2,
@@ -549,7 +549,7 @@
       "inundacion": 7,
       "incendio": 1,
       "infraestructura_agua": 2,
-      "vialidad": 5,
+      "vialidad": 6,
       "colapso_estructural": 1,
       "infraestructura_electrica": 3,
       "deslizamiento": 2,
@@ -567,7 +567,7 @@
       "deslizamiento": 3,
       "infraestructura_electrica": 3,
       "colapso_estructural": 1,
-      "incendio": 17,
+      "incendio": 18,
       "salud_publica": 1,
       "tormenta_electrica": 1,
       "escasez_combustible": 1
@@ -594,9 +594,9 @@
     }
   },
   "por_severidad": {
-    "alto": 195,
+    "alto": 196,
     "critico": 106,
-    "medio": 261,
+    "medio": 263,
     "bajo": 204,
     "sin_clasificar": 36
   },
@@ -665,14 +665,14 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 33
+      "2026-12": 35
     },
     "vialidad": {
       "2026-08": 10,
       "2026-09": 9,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 9
+      "2026-12": 10
     },
     "sismo": {
       "2026-08": 5,
