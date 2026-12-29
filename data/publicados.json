@@ -1,25 +1,4 @@
 {
-  "inundacion::Tachira::2026-12-26": {
-    "severidad": "bajo",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-26T19:26:45.463596+00:00",
-    "fecha_evento_temprana": "2026-12-26T16:45:02+00:00",
-    "municipio": "Pedro María Ureña"
-  },
-  "incendio::Distrito Capital::2026-12-26": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-26T19:26:49.109170+00:00",
-    "fecha_evento_temprana": "2026-12-26T16:18:33+00:00",
-    "municipio": "Libertador"
-  },
-  "infraestructura_electrica::Lara::2026-12-26": {
-    "severidad": "sin_clasificar",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-26T19:26:57.488718+00:00",
-    "fecha_evento_temprana": "2026-12-26T16:20:20+00:00",
-    "municipio": null
-  },
   "incendio::Merida::2026-12-26": {
     "severidad": "critico",
     "confirmado": false,
