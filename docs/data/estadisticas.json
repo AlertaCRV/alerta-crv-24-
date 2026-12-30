@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-30T03:08:07.734731+00:00",
+  "actualizado": "2026-12-30T23:36:50.164386+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-29T18:59:13+00:00"
+    "hasta": "2026-12-30T18:34:35+00:00"
   },
-  "total_eventos": 806,
+  "total_eventos": 807,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
@@ -18,7 +18,7 @@
     "vialidad": 47,
     "sismo": 10,
     "escasez_combustible": 3,
-    "sequia": 7,
+    "sequia": 8,
     "explosion": 2,
     "infraestructura_agua": 29,
     "accidente_transporte": 4,
@@ -58,16 +58,16 @@
     },
     {
       "estado": "Zulia",
-      "total": 66,
+      "total": 67,
       "confirmados": 13,
       "por_severidad": {
         "medio": 27,
         "critico": 10,
-        "bajo": 11,
+        "bajo": 12,
         "sin_clasificar": 1,
         "alto": 17
       },
-      "indice_gravedad": 2.4,
+      "indice_gravedad": 2.38,
       "severidad_mapa": "medio"
     },
     {
@@ -385,7 +385,7 @@
       "infraestructura_electrica": 10,
       "colapso_estructural": 1,
       "inundacion": 6,
-      "sequia": 1,
+      "sequia": 2,
       "orden_publico": 22,
       "sismo": 2,
       "salud_publica": 4,
@@ -597,7 +597,7 @@
     "alto": 196,
     "critico": 106,
     "medio": 264,
-    "bajo": 204,
+    "bajo": 205,
     "sin_clasificar": 36
   },
   "serie_mensual_por_tipo": {
@@ -688,7 +688,7 @@
     },
     "sequia": {
       "2026-08": 6,
-      "2026-12": 1
+      "2026-12": 2
     },
     "explosion": {
       "2026-08": 1,
