@@ -3,15 +3,15 @@
   "tipo": "sequia",
   "tipo_label": "Sequía",
   "cerrado": false,
-  "generado": "2026-12-30T03:11:29.241338+00:00",
-  "actualizado_hasta": "2026-12-23T17:53:14.626922+00:00",
-  "total_eventos": 1,
+  "generado": "2026-12-31T03:59:19.917586+00:00",
+  "actualizado_hasta": "2026-12-30T23:35:42.958890+00:00",
+  "total_eventos": 2,
   "comparacion_mes_anterior": {
     "periodo_anterior": "2026-11",
     "anterior": 0,
-    "actual": 1
+    "actual": 2
   },
-  "narrativa": "Durante el mes de diciembre de 2026 se registró un solo evento de sequía, en contraste con la ausencia total de eventos en noviembre de 2026 (0 evento(s) registrados entonces vs. 1 en este período). Este hecho corresponde a la única incidencia reportada en el período analizado.\n\nEl evento de sequía se manifestó en el Distrito Capital con una severidad alta, según informó El Pitazo (El Pitazo). La situación ha generado preocupación en la administración nacional, que ha creado una comisión especial para atender el impacto de la sequía en los embalses del país (El Pitazo).\n\nLos cortes eléctricos de hasta ocho horas diarias se han registrado en varias regiones, provocando protestas y malestar entre la población; sin embargo, en Caracas se han observado principalmente fallas puntuales y no cortes programados de larga duración (El Pitazo). Estas interrupciones están vinculadas al descenso de los niveles de agua en el embalse Guri, que ha descendido siete metros, según la alerta de la presidenta encargada (El Pitazo).\n\nAnte este escenario, Delcy Rodríguez solicitó a la ciudadanía ahorrar electricidad y agua para enfrentar la sequía prevista entre enero y marzo de 2027, señalando que en el interior del país los racionamientos llegan a seis horas diarias sin luz, mientras que la capital no está sujeta a esos cortes programados (Maturin News).",
+  "narrativa": "En el mes de diciembre de 2026 se registraron dos eventos de sequía, frente a ninguno en el período anterior de noviembre de 2026 (0 evento(s) registrados entonces vs. 2 en este período). Ambos incidentes se concentraron en la zona del Distrito Capital, donde la sequía alcanzó una severidad alta (El Pitazo). \n\nLa sequía en el Distrito Capital provocó apagones de hasta ocho horas diarias, generando protestas en distintas regiones del país y una creciente presión sobre la población que pasa gran parte del día a oscuras (El Pitazo). Ante esta situación, la presidenta encargada Delcy Rodríguez creó una comisión especial para evaluar el impacto de la sequía en los embalses y alertó sobre una caída de siete metros en el nivel del lago Guri (El Pitazo). \n\nComo medida de mitigación, Delcy Rodríguez solicitó a la ciudadanía ahorrar electricidad y agua para enfrentar la sequía prevista entre enero y marzo de 2027, señalando que en el interior del país los racionamientos eléctricos promedian seis horas diarias, mientras que Caracas, aunque no sufre cortes programados, registra fallas puntuales (Maturin News; El Pitazo). \n\nA nivel nacional, el Gobierno reforzó su plan ante el fenómeno de El Niño, asegurando el suministro de agua y destacando que el 62 % del territorio presenta déficit de precipitaciones y un 40 % está bajo alerta de sequía, según la Comisión Presidencial (El Periodico de Monagas). Estas acciones buscan contener los efectos de la temporada seca más intensa de las últimas décadas y reducir el riesgo de nuevos incidentes en los próximos meses.",
   "fuentes": [
     {
       "nombre": "El Pitazo",
@@ -20,6 +20,10 @@
     {
       "nombre": "Maturin News",
       "link": "https://maturinnews.com/delcy-rodriguez-pide-a-la-poblacion-ahorrar-electricidad-mientras-en-el-interior-del-pais-pasan-seis-horas-diarias-sin-luz/?utm_source=rss&utm_medium=rss&utm_campaign=delcy-rodriguez-pide-a-la-poblacion-ahorrar-electricidad-mientras-en-el-interior-del-pais-pasan-seis-horas-diarias-sin-luz"
+    },
+    {
+      "nombre": "El Periodico de Monagas",
+      "link": "https://elperiodicodemonagas.com.ve/venezuela/venezuela-refuerza-plan-ante-el-nino-y-asegura-agua/"
     }
   ]
 }
