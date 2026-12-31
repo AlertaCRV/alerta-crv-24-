@@ -33,5 +33,12 @@
     "fecha_deteccion": "2026-12-30T23:35:42.958890+00:00",
     "fecha_evento_temprana": "2026-12-30T18:34:35+00:00",
     "municipio": null
+  },
+  "infraestructura_agua::Portuguesa::2026-12-31": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2026-12-31T19:47:10.268425+00:00",
+    "fecha_evento_temprana": "2026-12-31T17:08:26+00:00",
+    "municipio": "Páez"
   }
 }

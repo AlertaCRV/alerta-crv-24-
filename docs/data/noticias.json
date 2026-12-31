@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "infraestructura_agua",
+    "ubicacion": "Portuguesa",
+    "municipio": "Páez",
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.65,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Portuguesa Reporta",
+        "link": "https://portuguesareporta.com/regionales/acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo",
+        "fecha": "2026-12-31T17:08:26+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-31T17:08:26+00:00",
+    "fecha_evento_temprana": "2026-12-31T17:08:26+00:00",
+    "fecha_deteccion": "2026-12-31T19:47:10.268425+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "infraestructura_agua::Portuguesa::2026-12-31",
+    "titulo": "Falla de agua en Municipio Páez, Portuguesa",
+    "texto": "📌 Falla de agua en Municipio Páez, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Páez, Portuguesa\n🕒 Hecho reportado: 31/12/2026, 1:08 p.m.\n🔎 Detectado por el sistema: 31/12/2026, 3:47 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Portuguesa Reporta: https://portuguesareporta.com/regionales/acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo"
+  },
+  {
     "tipo": "sequia",
     "ubicacion": "Zulia",
     "municipio": null,
@@ -1233,135 +1259,5 @@
     "clave_dedup": "incendio::Merida::2026-12-18",
     "titulo": "Incendio en Municipio Rivas Dávila, Merida",
     "texto": "📌 Incendio en Municipio Rivas Dávila, Merida\n\n✅ CONFIRMADO | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Rivas Dávila, Merida\n🕒 Hecho reportado: 18/12/2026, 2:59 p.m.\n🔎 Detectado por el sistema: 18/12/2026, 3:03 p.m.\n📊 Fuentes independientes: 3 (score 1.65)\n\nℹ️ ✅ CONFIRMADO: Corroborado por 2 o más fuentes independientes (o una fuente oficial de alta confiabilidad).\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • La Verdad de Monagas: https://laverdaddemonagas.com/2026/12/18/organismos-de-rescate-trabajan-para-controlar-incendio-forestal-entre-merida-y-tachira/\n  • La Prensa de Lara: https://laprensadelara.com/nacionales/incendio-forestal-en-merida-se-extiende/\n  • Primicia (Bolivar): https://primicia.com.ve/sucesos/incendio-forestal-merida-avanza-hacia-tachira/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
-        "fecha": "2026-12-17T12:58:58+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-17T12:58:58+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "fecha_deteccion": "2026-12-17T13:47:11.622488+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Distrito Capital::2026-12-17",
-    "titulo": "Orden público en Distrito Capital",
-    "texto": "📌 Orden público en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Falcon",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
-        "fecha": "2026-12-17T12:58:58+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-17T12:58:58+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "fecha_deteccion": "2026-12-17T13:47:15.914314+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Falcon::2026-12-17",
-    "titulo": "Orden público en Falcon",
-    "texto": "📌 Orden público en Falcon\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Falcon\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
-  },
-  {
-    "tipo": "orden_publico",
-    "ubicacion": "Lara",
-    "municipio": "Urdaneta",
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.7,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Verdad (Zulia)",
-        "link": "https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/",
-        "fecha": "2026-12-17T12:58:58+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-17T12:58:58+00:00",
-    "fecha_evento_temprana": "2026-12-17T12:58:58+00:00",
-    "fecha_deteccion": "2026-12-17T13:47:20.442974+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "orden_publico::Lara::2026-12-17",
-    "titulo": "Orden público en Municipio Urdaneta, Lara",
-    "texto": "📌 Orden público en Municipio Urdaneta, Lara\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Urdaneta, Lara\n🕒 Hecho reportado: 17/12/2026, 8:58 a.m.\n🔎 Detectado por el sistema: 17/12/2026, 9:47 a.m.\n📊 Fuentes independientes: 1 (score 0.7)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Verdad (Zulia): https://laverdad.com/jubilados-y-extrabajadores-petroleros-cierran-el-acceso-al-puente-sobre-el-lago/"
-  },
-  {
-    "tipo": "incendio",
-    "ubicacion": "Barinas",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "medio",
-    "score": 0.65,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "La Noticia de Barinas",
-        "link": "https://lanoticiadebarinas.com/2026/12/incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare/?utm_source=rss&utm_medium=rss&utm_campaign=incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare",
-        "fecha": "2026-12-17T00:34:56+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-17T00:34:56+00:00",
-    "fecha_evento_temprana": "2026-12-17T00:34:56+00:00",
-    "fecha_deteccion": "2026-12-17T06:38:25.398293+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "incendio::Barinas::2026-12-17",
-    "titulo": "Incendio en Barinas",
-    "texto": "📌 Incendio en Barinas\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Barinas\n🕒 Hecho reportado: 16/12/2026, 8:34 p.m.\n🔎 Detectado por el sistema: 17/12/2026, 2:38 a.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • La Noticia de Barinas: https://lanoticiadebarinas.com/2026/12/incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare/?utm_source=rss&utm_medium=rss&utm_campaign=incendio-fue-controlado-en-sector-los-palencias-troncal-005-carretera-nacional-barinas-guanare"
-  },
-  {
-    "tipo": "ataque_armado",
-    "ubicacion": "Distrito Capital",
-    "municipio": null,
-    "parroquia": null,
-    "severidad": "bajo",
-    "score": 0.55,
-    "confirmado": false,
-    "num_fuentes": 1,
-    "fuentes": [
-      {
-        "nombre": "Noticia al Dia (Zulia)",
-        "link": "https://www.noticialdia.com/al-dia/frustraron-sicariato-en-maracaibo-cayo-presunto-integrante-de-la-banda-el-caracas/",
-        "fecha": "2026-12-16T20:50:00+00:00"
-      }
-    ],
-    "es_reporte_filial": false,
-    "resumen_consolidado": null,
-    "fecha_evento": "2026-12-16T20:50:00+00:00",
-    "fecha_evento_temprana": "2026-12-16T20:50:00+00:00",
-    "fecha_deteccion": "2026-12-17T00:35:22.880830+00:00",
-    "estado_verificacion": "APROBADO_IA",
-    "clave_dedup": "ataque_armado::Distrito Capital::2026-12-16",
-    "titulo": "Ataque armado en Distrito Capital",
-    "texto": "📌 Ataque armado en Distrito Capital\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Distrito Capital\n🕒 Hecho reportado: 16/12/2026, 4:50 p.m.\n🔎 Detectado por el sistema: 16/12/2026, 8:35 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Noticia al Dia (Zulia): https://www.noticialdia.com/al-dia/frustraron-sicariato-en-maracaibo-cayo-presunto-integrante-de-la-banda-el-caracas/"
   }
 ]

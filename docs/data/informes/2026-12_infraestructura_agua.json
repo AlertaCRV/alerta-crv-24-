@@ -1,0 +1,21 @@
+{
+  "periodo": "2026-12",
+  "tipo": "infraestructura_agua",
+  "tipo_label": "Falla de agua",
+  "cerrado": false,
+  "generado": "2026-12-31T19:48:26.314827+00:00",
+  "actualizado_hasta": "2026-12-31T19:47:10.268425+00:00",
+  "total_eventos": 1,
+  "comparacion_mes_anterior": {
+    "periodo_anterior": "2026-11",
+    "anterior": 2,
+    "actual": 1
+  },
+  "narrativa": "En el mes de diciembre de 2026 se registró una única incidencia de falla de agua, lo que representa una disminución respecto al período anterior, en el que se habían reportado dos eventos (comparación con el período anterior (2026-11): 2 evento(s) registrados entonces vs. 1 en este período).\n\nEl único caso reportado corresponde a la urbanización La Goajira, quinta etapa, en la ciudad de Acarigua, municipio Páez, donde los habitantes denunciaron el 31 de diciembre que el suministro de agua presentaba una coloración marrón y contenía sedimentos, impidiéndoles usarla para cocinar y otras labores domésticas (Portuguesa Reporta). Además, señalaron que el servicio había sufrido interrupciones recurrentes antes de la aparición de esta nueva condición (Portuguesa Reporta).\n\nAnte la situación, los residentes de La Goajira expresaron su preocupación y exigieron una solución inmediata a las autoridades locales, al considerar que el agua no era apta para el consumo ni para actividades cotidianas (Portuguesa Reporta).",
+  "fuentes": [
+    {
+      "nombre": "Portuguesa Reporta",
+      "link": "https://portuguesareporta.com/regionales/acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo"
+    }
+  ]
+}
