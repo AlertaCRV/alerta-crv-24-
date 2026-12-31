@@ -49,6 +49,14 @@
   },
   {
     "periodo": "2026-12",
+    "tipo": "infraestructura_agua",
+    "tipo_label": "Falla de agua",
+    "cerrado": false,
+    "generado": "2026-12-31T19:48:26.314827+00:00",
+    "total_eventos": 1
+  },
+  {
+    "periodo": "2026-12",
     "tipo": "incendio",
     "tipo_label": "Incendio",
     "cerrado": false,
