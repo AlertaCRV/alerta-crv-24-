@@ -1,10 +1,10 @@
 {
-  "actualizado": "2027-01-01T00:59:39.399816+00:00",
+  "actualizado": "2027-01-01T08:05:35.142288+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-31T17:08:26+00:00"
+    "hasta": "2026-12-31T23:50:09+00:00"
   },
-  "total_eventos": 809,
+  "total_eventos": 810,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
@@ -14,7 +14,7 @@
     "orden_publico": 287,
     "salud_publica": 49,
     "crisis_migratoria": 7,
-    "incendio": 108,
+    "incendio": 109,
     "vialidad": 47,
     "sismo": 10,
     "escasez_combustible": 3,
@@ -196,6 +196,20 @@
       "severidad_mapa": "medio"
     },
     {
+      "estado": "Carabobo",
+      "total": 23,
+      "confirmados": 1,
+      "por_severidad": {
+        "alto": 7,
+        "bajo": 4,
+        "medio": 8,
+        "critico": 3,
+        "sin_clasificar": 1
+      },
+      "indice_gravedad": 2.41,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Anzoategui",
       "total": 23,
       "confirmados": 1,
@@ -207,20 +221,6 @@
         "sin_clasificar": 1
       },
       "indice_gravedad": 2.09,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Carabobo",
-      "total": 22,
-      "confirmados": 1,
-      "por_severidad": {
-        "alto": 6,
-        "bajo": 4,
-        "medio": 8,
-        "critico": 3,
-        "sin_clasificar": 1
-      },
-      "indice_gravedad": 2.38,
       "severidad_mapa": "medio"
     },
     {
@@ -362,7 +362,7 @@
       "infraestructura_electrica": 4,
       "inundacion": 4,
       "vialidad": 2,
-      "incendio": 1,
+      "incendio": 2,
       "accidente_transporte": 1,
       "deslizamiento": 1,
       "derrame_petrolero": 1
@@ -594,7 +594,7 @@
     }
   },
   "por_severidad": {
-    "alto": 197,
+    "alto": 198,
     "critico": 106,
     "medio": 265,
     "bajo": 205,
@@ -665,7 +665,7 @@
       "2026-09": 19,
       "2026-10": 20,
       "2026-11": 12,
-      "2026-12": 35
+      "2026-12": 36
     },
     "vialidad": {
       "2026-08": 10,

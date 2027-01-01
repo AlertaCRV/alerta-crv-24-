@@ -1,5 +1,31 @@
 [
   {
+    "tipo": "incendio",
+    "ubicacion": "Carabobo",
+    "municipio": "Guacara",
+    "parroquia": null,
+    "severidad": "alto",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Turimiquire (Sucre)",
+        "link": "https://turimiquire.net/2026/12/31/el-vertedero-de-basura-en-guacara-estado-carabobo-colapso/",
+        "fecha": "2026-12-31T23:50:09+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2026-12-31T23:50:09+00:00",
+    "fecha_evento_temprana": "2026-12-31T23:50:09+00:00",
+    "fecha_deteccion": "2027-01-01T08:05:26.761016+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "incendio::Carabobo::2026-12-31",
+    "titulo": "Incendio en Municipio Guacara, Carabobo",
+    "texto": "📌 Incendio en Municipio Guacara, Carabobo\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Guacara, Carabobo\n🕒 Hecho reportado: 31/12/2026, 7:50 p.m.\n🔎 Detectado por el sistema: 01/01/2027, 4:05 a.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Turimiquire (Sucre): https://turimiquire.net/2026/12/31/el-vertedero-de-basura-en-guacara-estado-carabobo-colapso/"
+  },
+  {
     "tipo": "infraestructura_agua",
     "ubicacion": "Portuguesa",
     "municipio": "Páez",
