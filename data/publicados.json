@@ -40,5 +40,12 @@
     "fecha_deteccion": "2027-01-01T00:59:38.773520+00:00",
     "fecha_evento_temprana": "2026-12-31T17:08:26+00:00",
     "municipio": "Páez"
+  },
+  "incendio::Carabobo::2026-12-31": {
+    "severidad": "alto",
+    "confirmado": false,
+    "fecha_deteccion": "2027-01-01T08:05:26.761016+00:00",
+    "fecha_evento_temprana": "2026-12-31T23:50:09+00:00",
+    "municipio": "Guacara"
   }
 }
