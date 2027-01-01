@@ -1,25 +1,4 @@
 {
-  "incendio::Tachira::2026-12-29": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-29T17:02:06.619827+00:00",
-    "fecha_evento_temprana": "2026-12-29T13:44:44+00:00",
-    "municipio": null
-  },
-  "vialidad::Portuguesa::2026-12-29": {
-    "severidad": "alto",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-29T17:02:10.407902+00:00",
-    "fecha_evento_temprana": "2026-12-29T15:05:23+00:00",
-    "municipio": null
-  },
-  "incendio::Merida::2026-12-29": {
-    "severidad": "medio",
-    "confirmado": false,
-    "fecha_deteccion": "2026-12-29T17:02:14.313545+00:00",
-    "fecha_evento_temprana": "2026-12-29T13:44:44+00:00",
-    "municipio": null
-  },
   "orden_publico::Miranda::2026-12-29": {
     "severidad": "medio",
     "confirmado": false,
@@ -49,9 +28,9 @@
     "municipio": "Guacara"
   },
   "orden_publico::Apure::2027-01-01": {
-    "severidad": "bajo",
+    "severidad": "medio",
     "confirmado": false,
-    "fecha_deteccion": "2027-01-01T16:38:03.438729+00:00",
+    "fecha_deteccion": "2027-01-01T22:29:06.529099+00:00",
     "fecha_evento_temprana": "2027-01-01T15:40:28+00:00",
     "municipio": null
   },
