@@ -4,7 +4,7 @@
     "ubicacion": "Portuguesa",
     "municipio": "Páez",
     "parroquia": null,
-    "severidad": "medio",
+    "severidad": "alto",
     "score": 0.65,
     "confirmado": false,
     "num_fuentes": 1,
@@ -19,11 +19,11 @@
     "resumen_consolidado": null,
     "fecha_evento": "2026-12-31T17:08:26+00:00",
     "fecha_evento_temprana": "2026-12-31T17:08:26+00:00",
-    "fecha_deteccion": "2026-12-31T19:47:10.268425+00:00",
+    "fecha_deteccion": "2027-01-01T00:59:38.773520+00:00",
     "estado_verificacion": "APROBADO_IA",
     "clave_dedup": "infraestructura_agua::Portuguesa::2026-12-31",
     "titulo": "Falla de agua en Municipio Páez, Portuguesa",
-    "texto": "📌 Falla de agua en Municipio Páez, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Municipio Páez, Portuguesa\n🕒 Hecho reportado: 31/12/2026, 1:08 p.m.\n🔎 Detectado por el sistema: 31/12/2026, 3:47 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Portuguesa Reporta: https://portuguesareporta.com/regionales/acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo"
+    "texto": "📌 Falla de agua en Municipio Páez, Portuguesa\n\n⚠️ SIN CONFIRMAR | 🟠 SEVERIDAD ALTA\n\n📍 Ubicación: Municipio Páez, Portuguesa\n🕒 Hecho reportado: 31/12/2026, 1:08 p.m.\n🔎 Detectado por el sistema: 31/12/2026, 8:59 p.m.\n📊 Fuentes independientes: 1 (score 0.65)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟠 SEVERIDAD ALTA: Se reportan heridos, evacuaciones, o daños severos.\n\nFuentes:\n  • Portuguesa Reporta: https://portuguesareporta.com/regionales/acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo/?utm_source=rss&utm_medium=rss&utm_campaign=acarigua-habitantes-de-la-goajira-exigen-solucion-ante-suministro-de-agua-no-apta-para-el-consumo"
   },
   {
     "tipo": "sequia",
