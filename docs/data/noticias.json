@@ -1,5 +1,57 @@
 [
   {
+    "tipo": "orden_publico",
+    "ubicacion": "Apure",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "bajo",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Primicia (Bolivar)",
+        "link": "https://primicia.com.ve/nacion/protestas-y-cierres-de-vias-por-falta-de-luz-en-carabobo-y-apure/",
+        "fecha": "2027-01-01T15:40:28+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2027-01-01T15:40:28+00:00",
+    "fecha_evento_temprana": "2027-01-01T15:40:28+00:00",
+    "fecha_deteccion": "2027-01-01T16:38:03.438729+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Apure::2027-01-01",
+    "titulo": "Orden público en Apure",
+    "texto": "📌 Orden público en Apure\n\n⚠️ SIN CONFIRMAR | 🟢 SEVERIDAD BAJA\n\n📍 Ubicación: Apure\n🕒 Hecho reportado: 01/01/2027, 11:40 a.m.\n🔎 Detectado por el sistema: 01/01/2027, 12:38 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟢 SEVERIDAD BAJA: Situación de precaución, sin daños significativos reportados.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/protestas-y-cierres-de-vias-por-falta-de-luz-en-carabobo-y-apure/"
+  },
+  {
+    "tipo": "orden_publico",
+    "ubicacion": "Carabobo",
+    "municipio": null,
+    "parroquia": null,
+    "severidad": "medio",
+    "score": 0.55,
+    "confirmado": false,
+    "num_fuentes": 1,
+    "fuentes": [
+      {
+        "nombre": "Primicia (Bolivar)",
+        "link": "https://primicia.com.ve/nacion/protestas-y-cierres-de-vias-por-falta-de-luz-en-carabobo-y-apure/",
+        "fecha": "2027-01-01T15:40:28+00:00"
+      }
+    ],
+    "es_reporte_filial": false,
+    "resumen_consolidado": null,
+    "fecha_evento": "2027-01-01T15:40:28+00:00",
+    "fecha_evento_temprana": "2027-01-01T15:40:28+00:00",
+    "fecha_deteccion": "2027-01-01T16:38:07.520744+00:00",
+    "estado_verificacion": "APROBADO_IA",
+    "clave_dedup": "orden_publico::Carabobo::2027-01-01",
+    "titulo": "Orden público en Carabobo",
+    "texto": "📌 Orden público en Carabobo\n\n⚠️ SIN CONFIRMAR | 🟡 SEVERIDAD MEDIA\n\n📍 Ubicación: Carabobo\n🕒 Hecho reportado: 01/01/2027, 11:40 a.m.\n🔎 Detectado por el sistema: 01/01/2027, 12:38 p.m.\n📊 Fuentes independientes: 1 (score 0.55)\n\nℹ️ ⚠️ SIN CONFIRMAR: Reportado hasta ahora por una sola fuente; aún no alcanza el nivel de corroboración cruzada del sistema.\nℹ️ 🟡 SEVERIDAD MEDIA: Se reportan daños materiales, sin heridos mencionados.\n\nFuentes:\n  • Primicia (Bolivar): https://primicia.com.ve/nacion/protestas-y-cierres-de-vias-por-falta-de-luz-en-carabobo-y-apure/"
+  },
+  {
     "tipo": "incendio",
     "ubicacion": "Carabobo",
     "municipio": "Guacara",

@@ -1,17 +1,17 @@
 {
-  "actualizado": "2027-01-01T08:05:35.142288+00:00",
+  "actualizado": "2027-01-01T16:38:08.379587+00:00",
   "periodo_cubierto": {
     "desde": "2026-07-07T16:00:00+00:00",
-    "hasta": "2026-12-31T23:50:09+00:00"
+    "hasta": "2027-01-01T15:40:28+00:00"
   },
-  "total_eventos": 810,
+  "total_eventos": 812,
   "por_tipo": {
     "tormenta_electrica": 6,
     "inundacion": 98,
     "infraestructura_electrica": 72,
     "deslizamiento": 47,
     "colapso_estructural": 6,
-    "orden_publico": 287,
+    "orden_publico": 289,
     "salud_publica": 49,
     "crisis_migratoria": 7,
     "incendio": 109,
@@ -197,16 +197,16 @@
     },
     {
       "estado": "Carabobo",
-      "total": 23,
+      "total": 24,
       "confirmados": 1,
       "por_severidad": {
         "alto": 7,
         "bajo": 4,
-        "medio": 8,
+        "medio": 9,
         "critico": 3,
         "sin_clasificar": 1
       },
-      "indice_gravedad": 2.41,
+      "indice_gravedad": 2.39,
       "severidad_mapa": "medio"
     },
     {
@@ -278,6 +278,20 @@
       "severidad_mapa": "bajo"
     },
     {
+      "estado": "Apure",
+      "total": 12,
+      "confirmados": 0,
+      "por_severidad": {
+        "alto": 4,
+        "bajo": 3,
+        "medio": 3,
+        "sin_clasificar": 1,
+        "critico": 1
+      },
+      "indice_gravedad": 2.27,
+      "severidad_mapa": "medio"
+    },
+    {
       "estado": "Nueva Esparta",
       "total": 12,
       "confirmados": 1,
@@ -288,20 +302,6 @@
         "critico": 1
       },
       "indice_gravedad": 1.83,
-      "severidad_mapa": "medio"
-    },
-    {
-      "estado": "Apure",
-      "total": 11,
-      "confirmados": 0,
-      "por_severidad": {
-        "alto": 4,
-        "bajo": 2,
-        "medio": 3,
-        "sin_clasificar": 1,
-        "critico": 1
-      },
-      "indice_gravedad": 2.4,
       "severidad_mapa": "medio"
     },
     {
@@ -358,7 +358,7 @@
   "cruce_estado_tipo": {
     "Carabobo": {
       "tormenta_electrica": 1,
-      "orden_publico": 7,
+      "orden_publico": 8,
       "infraestructura_electrica": 4,
       "inundacion": 4,
       "vialidad": 2,
@@ -441,7 +441,7 @@
     "Apure": {
       "crisis_migratoria": 1,
       "inundacion": 3,
-      "orden_publico": 1,
+      "orden_publico": 2,
       "infraestructura_agua": 2,
       "sequia": 1,
       "infraestructura_electrica": 2,
@@ -596,8 +596,8 @@
   "por_severidad": {
     "alto": 198,
     "critico": 106,
-    "medio": 265,
-    "bajo": 205,
+    "medio": 266,
+    "bajo": 206,
     "sin_clasificar": 36
   },
   "serie_mensual_por_tipo": {
@@ -644,7 +644,8 @@
       "2026-09": 76,
       "2026-10": 77,
       "2026-11": 67,
-      "2026-12": 21
+      "2026-12": 21,
+      "2027-01": 2
     },
     "salud_publica": {
       "2026-07": 1,

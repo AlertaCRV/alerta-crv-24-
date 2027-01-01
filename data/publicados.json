@@ -47,5 +47,19 @@
     "fecha_deteccion": "2027-01-01T08:05:26.761016+00:00",
     "fecha_evento_temprana": "2026-12-31T23:50:09+00:00",
     "municipio": "Guacara"
+  },
+  "orden_publico::Apure::2027-01-01": {
+    "severidad": "bajo",
+    "confirmado": false,
+    "fecha_deteccion": "2027-01-01T16:38:03.438729+00:00",
+    "fecha_evento_temprana": "2027-01-01T15:40:28+00:00",
+    "municipio": null
+  },
+  "orden_publico::Carabobo::2027-01-01": {
+    "severidad": "medio",
+    "confirmado": false,
+    "fecha_deteccion": "2027-01-01T16:38:07.520744+00:00",
+    "fecha_evento_temprana": "2027-01-01T15:40:28+00:00",
+    "municipio": null
   }
 }
